@@ -82,6 +82,7 @@ A["bk-close"] = el => { const p = S.paper.pos.find(x => x.id === el.dataset.id);
 A["bk-reset"] = el => arm(el, "bk", () => { S.paper = { start: S.paper.start, cash: S.paper.start, pos: [], journal: [] }; S.orders = S.orders.filter(o => !["approved", "refused"].includes(o.status)); save(); redraw(); });
 
 /* --- 9 Fiscalité --- */
+A["tx-demo"] = () => { const y = new Date(); const d = n => new Date(y - n * 864e5).toISOString().slice(0, 10); S.lots.push({ id: uid(), s: "AAPL", date: d(200), qty: 10, cost: 380, fees: 1 }, { id: uid(), s: "AAPL", date: d(40), qty: 5, cost: 330, fees: 1 }, { id: uid(), s: "NVDA", date: d(120), qty: 4, cost: 250, fees: 1 }); save(); render(); toast("Exemple chargé (fictif)"); };
 A["tx-add"] = () => { const l = { id: uid(), s: tick(val("tx-s")), date: val("tx-d"), qty: pnum(val("tx-q")), cost: pnum(val("tx-c")), fees: pnum(val("tx-f")) || 0 }; if (!l.s || !l.date || !(l.qty > 0) || !(l.cost >= 0)) return toast("Titre, date, quantité et coût valides requis"); S.lots.push(l); save(); redraw(); };
 A["tx-del"] = el => { S.lots = S.lots.filter(l => l.id !== el.dataset.id); save(); redraw(); };
 A["tx-min"] = () => { const v = pnum(val("tx-min")); if (v >= 0) S.taxMin = v; save(); redraw(); };

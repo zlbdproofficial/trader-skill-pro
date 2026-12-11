@@ -161,7 +161,7 @@ async function getSeries(sym, iv, n = 200, force = false) {
     d = a.map(x => ({ t: x[0], o: +x[1], h: +x[2], l: +x[3], c: +x[4], v: +x[5] }));
   } else {
     if (!S.key) throw new Error("Clé Twelve Data absente (Menu > Données). Les cryptos marchent sans clé.");
-    const j = await jget(`https://api.twelvedata.com/time_series?symbol=${encodeURIComponent(sym)}&interval=${iv}&outputsize=${n}&apikey=${encodeURIComponent(S.key)}`);
+    const j = await jget(`https://api.twelvedata.com/time_series?symbol=${encodeURIComponent(tdSym(sym))}&interval=${iv}&outputsize=${n}&apikey=${encodeURIComponent(S.key)}`);
     if (!j.values) throw new Error(j.message || "Aucune donnée pour " + sym);
     d = j.values.slice().reverse().map(x => ({ t: new Date(x.datetime.replace(" ", "T") + "Z").getTime(), o: +x.open, h: +x.high, l: +x.low, c: +x.close, v: +(x.volume || 0) }));
   }
@@ -172,9 +172,11 @@ async function getPrice(sym) {
   if (!S.real) { const d = demoSeries(sym, "1day", 30); return d.at(-1).c; }
   if (isCrypto(sym)) { const j = await jget(`https://api.binance.com/api/v3/ticker/price?symbol=${binSym(sym)}`); return +j.price; }
   if (!S.key) throw new Error("Clé Twelve Data absente");
-  const j = await jget(`https://api.twelvedata.com/price?symbol=${encodeURIComponent(sym)}&apikey=${encodeURIComponent(S.key)}`);
+  const j = await jget(`https://api.twelvedata.com/price?symbol=${encodeURIComponent(tdSym(sym))}&apikey=${encodeURIComponent(S.key)}`);
   if (!j.price) throw new Error(j.message || "Prix indisponible"); return +j.price;
 }
+const FXC = /^(EUR|USD|GBP|JPY|CHF|AUD|NZD|CAD|XAU|XAG|XPT|XPD)(EUR|USD|GBP|JPY|CHF|AUD|NZD|CAD)$/;
+const tdSym = s => { s = String(s).toUpperCase().replace(/\s/g, ""); return FXC.test(s) ? s.slice(0, 3) + "/" + s.slice(3) : s; };
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 async function refreshQuotes(list, force = false) {
   const syms = [...new Set(list)]; let err = null;
