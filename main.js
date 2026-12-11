@@ -36,6 +36,11 @@ A.reset = el => arm(el, "reset", () => { try { localStorage.removeItem(KEY); } c
 /* --- 1 Copycat --- */
 const cpHref = f => /^\d+$/.test(f.trim()) ? `https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=${f.trim()}&type=13F-HR&owner=include&count=10` : `https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=${encodeURIComponent(f.trim())}&type=13F-HR&owner=include&count=10`;
 A["cp-run"] = () => { S.copy = { filer: val("cp-f"), cur: val("cp-c"), prev: val("cp-p") }; S.copyN = Math.max(1, Math.min(50, parseInt(val("cp-n")) || 10)); save(); redraw(); };
+A["cpa-use"] = () => { const s = autoState("copycat"); if (!s.ok) return toast("Données 13F indisponibles"); const g = cpPick(s.d), rows = g.lignes.filter(x => x.ticker);
+  S.copy = { filer: g.nom_sec + " · CIK " + g.cik, cur: rows.map(x => x.ticker + " " + x.value).join("\n"), prev: "" }; save(); redraw(); toast(rows.length + " lignes copiées, " + (g.lignes.length - rows.length) + " sans symbole ignorées"); const c = $("#cp-c"); if (c) c.scrollIntoView({ block: "center" }); };
+A["mta-fill"] = () => { const s = autoState("analyst"); if (!s.ok) return; const c = anPick(s.d), y = c.exercices[0], y0 = c.exercices[1], m = v => v == null ? "" : String(Math.round(v / 1e4) / 100), set = (id, v) => { const e = document.getElementById(id); if (e) e.value = v ?? ""; };
+  set("mt-s", c.ticker); set("mt-r", m(y.ca)); set("mt-r0", y0 ? m(y0.ca) : ""); set("mt-n", m(y.resultat_net)); set("mt-e", y.bpa_dilue ?? ""); set("mt-e0", y0 ? (y0.bpa_dilue ?? "") : ""); set("mt-p", "");
+  const e = document.getElementById("mt-s"); if (e) e.scrollIntoView({ block: "center" }); toast("Exercice clos le " + y.fin + " (millions $). Vérifie, puis Enregistrer."); };
 A["cp-targets"] = () => { const top = parseHold(S.copy.cur).slice(0, S.copyN || 10), t = top.reduce((s, x) => s + x.w, 0); S.targets = top.map(x => ({ s: x.s, w: x.w / t * 100 })); save(); toast(S.targets.length + " cibles enregistrées"); go("tools", "budget"); };
 
 /* --- 3 Budget --- */
@@ -126,7 +131,9 @@ document.addEventListener("change", e => {
   else if (t.id === "an-c") { const s = tick(t.value); if (s) { S.an.s = s; save(); render(); } }
   else if (t.id === "nw-h") A["nw-h"](t);
   else if (t.id === "al-bell") A["al-bell"](t);
-  else if (t.id === "pl-q") { S.pelF = t.value; render(); }
+  else if (t.id === "pl-q") { S.pelF = t.value; redraw(); }
+  else if (t.id === "cpa-g") { S.cpAuto = +t.value; save(); redraw(); }
+  else if (t.id === "an-a") { S.anAuto = t.value; save(); redraw(); }
   else if (t.id === "cp-f") { S.copy.filer = t.value; save(); const a = $("#cp-a"); if (a) a.href = cpHref(t.value); }
   else if (t.id === "impf" && t.files[0]) t.files[0].text().then(importText);
 });
@@ -139,4 +146,5 @@ setInterval(() => {
 TS.wasOpen = NYSE.clock().open;
 window.addEventListener("resize", () => { clearTimeout(TS.rz); TS.rz = setTimeout(() => { if (TS.route === "analysis") postAnalysis(); }, 200); });
 render();
+loadAuto().then(() => { if (TS.route === "tools") redraw(); });
 if ("serviceWorker" in navigator && location.protocol.startsWith("http")) navigator.serviceWorker.register("./sw.js").catch(() => { });

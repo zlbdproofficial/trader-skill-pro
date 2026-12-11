@@ -16,8 +16,15 @@ DONNÉES RÉELLES (Menu > Données)
 - Actions/indices : clé Twelve Data gratuite (8 appels/min). La clé reste sur l'appareil, jamais exportée.
 - Désactiver "Mode démo" pour passer en réel. En démo, les prix sont fictifs (badge DÉMO).
 
-MANUEL (pas d'API gratuite fiable) : portefeuilles 13F (Copycat), transactions du Congrès (Pelosi),
-résultats (Analyste), actualités. Des liens officiels (SEC EDGAR, House) sont fournis.
+DONNÉES AUTOMATIQUES (v1.2, sans clé)
+- Chaque jour (06:30 UTC) GitHub Actions lit les sources officielles et écrit data/*.json :
+  Copycat = SEC EDGAR 13F-HR de 10 gérants (scripts/gerants.json, modifiable) ;
+  Analyste = SEC XBRL, CA / résultat net / BPA des 8 derniers trimestres (scripts/tickers.json) ;
+  Pelosi = Clerk de la Chambre, déclarations PTR des 45 derniers jours.
+- Chaque écran affiche "Source : ... — mis à jour le ...". Si le fichier manque, échoue
+  ou a plus de 3 jours : avertissement, et la saisie manuelle reste disponible.
+- Lancer à la main : GitHub > Actions > data > Run workflow.
+- Restent manuels : prévisions d'analystes, PDF scannés du Congrès, Sénat, actualités.
 
 LIMITES
 - Alertes : seulement pendant que la page est ouverte (pas de serveur).

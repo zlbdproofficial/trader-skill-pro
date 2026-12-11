@@ -20,13 +20,26 @@ function parseHold(text) {
 }
 
 /* 1 · Copycat */
+const musd = v => (v == null || !isFinite(v)) ? "—" : nf(v / 1e6, v >= 1e8 ? 0 : 1) + " M$";
+const cpPick = d => d.gerants[Math.min(S.cpAuto || 0, d.gerants.length - 1)];
+function copycatAuto() {
+  const s = autoState("copycat"); let h = `<div class="card"><h3>Données automatiques (13F)</h3>${autoBanner("copycat")}`;
+  if (!s.ok) return h + "</div>";
+  const G = s.d.gerants, g = cpPick(s.d), late = Math.round((new Date(g.depose_le) - new Date(g.periode)) / 864e5), known = g.lignes.filter(x => x.ticker).length;
+  return h + `<div class="f"><div class="full"><label for="cpa-g">Gérant</label><select id="cpa-g">${G.map((x, j) => `<option value="${j}" ${x === g ? "selected" : ""}>${esc(x.nom)}</option>`).join("")}</select></div></div>
+    <div class="tiny" style="margin-top:8px"><b>${esc(g.nom_sec)}</b> · CIK ${g.cik} · trimestre clos le ${esc(g.periode)} · déposé le ${esc(g.depose_le)} (${late} jours après ; délai légal : 45 jours) · ${g.nb_lignes} lignes · total ${musd(g.valeur_totale)} · <a href="${esc(g.lien)}" target="_blank" rel="noopener">dépôt SEC</a></div>
+    <div class="tiny">${esc(s.d.note)}</div>
+    <div style="margin-top:8px">${table(["Titre", "Symbole", "Valeur", "Actions", "% portef."], g.lignes.slice(0, 25).map(x => `<tr><td><b>${esc(x.name)}</b><div class="tiny">${esc(x.title)}${x.put_call ? " · " + esc(x.put_call) : ""}</div></td><td class="r">${x.ticker ? esc(x.ticker) : '<span class="mut">?</span>'}</td><td class="r">${musd(x.value)}</td><td class="r">${nf(x.shares, 0)}</td><td class="r">${nf(x.pct, 2)} %</td></tr>`), "Aucune ligne.")}</div>
+    <div class="tiny">25 premières lignes sur ${g.nb_lignes} (le fichier garde les ${g.lignes.length} plus grosses). « ? » = symbole pas trouvé avec certitude dans la liste officielle SEC.</div>
+    ${known ? `<button class="btn pri full" data-act="cpa-use">Copier les ${known} lignes avec symbole dans le calculateur ↓</button>` : ""}</div>`;
+}
 TS.tools.copycat = {
   title: "Copycat", sub: "Reproduire un portefeuille 13F", short: "Copycat", icon: "copy", desc: "Reproduire les portefeuilles", data: true,
   render() {
     const c = S.copy, cur = parseHold(c.cur), prev = parseHold(c.prev), n = Math.max(1, Math.min(50, S.copyN || 10)), top = cur.slice(0, n), tt = top.reduce((s, x) => s + x.w, 0);
     const pm = new Map(prev.map(x => [x.s, x.w])), cm = new Map(cur.map(x => [x.s, x.w]));
     const ch = [...cm].map(([s, w]) => { const p = pm.get(s); return !prev.length ? null : p == null ? [s, "Nouveau", w] : Math.abs(w - p) < 0.2 ? null : [s, w > p ? "Augmenté" : "Réduit", w - p]; }).filter(Boolean).concat([...pm].filter(([s]) => !cm.has(s)).map(([s, w]) => [s, "Vendu", -w]));
-    return `<div class="card"><div class="f"><div class="full"><label for="cp-f">Investisseur ou gestionnaire (nom ou CIK)</label><input id="cp-f" value="${esc(c.filer)}" placeholder="ex. Berkshire Hathaway · CIK 1067983"></div></div>
+    return copycatAuto() + `<div class="card"><h3>Saisie manuelle</h3><div class="f"><div class="full"><label for="cp-f">Investisseur ou gestionnaire (nom ou CIK)</label><input id="cp-f" value="${esc(c.filer)}" placeholder="ex. Berkshire Hathaway · CIK 1067983"></div></div>
     <div class="row" style="gap:8px;margin-top:10px;flex-wrap:wrap"><a class="btn sm" id="cp-a" style="text-decoration:none" target="_blank" rel="noopener" href="${esc(cpHref(c.filer || "13F"))}">Ouvrir SEC EDGAR (13F-HR)</a></div>
     <div class="tiny" style="margin-top:8px">Sur EDGAR, ouvre le dernier dépôt 13F-HR, puis recopie « ticker valeur » ligne par ligne. Le 13F est publié avec retard et ne contient que les positions longues cotées aux États-Unis : pas de ventes à découvert ni de liquidités.</div></div>
     <div class="card f"><div class="full"><label for="cp-c">Trimestre actuel (une ligne par titre : TICKER valeur ou poids)</label><textarea id="cp-c" placeholder="AAPL 91 000 000&#10;BAC 31 000 000">${esc(c.cur)}</textarea></div><div class="full"><label for="cp-p">Trimestre précédent (facultatif, pour voir les changements)</label><textarea id="cp-p">${esc(c.prev)}</textarea></div><div><label for="cp-n">Nombre de titres à copier</label><input id="cp-n" inputmode="numeric" value="${n}"></div><div style="display:flex;align-items:end"><button class="btn pri full" style="margin:0" data-act="cp-run">Calculer</button></div></div>
@@ -64,6 +77,18 @@ TS.tools.budget = {
 
 /* 4 · Pelosi */
 const RANGES = ["1 001 – 15 000 $", "15 001 – 50 000 $", "50 001 – 100 000 $", "100 001 – 250 000 $", "250 001 – 500 000 $", "500 001 – 1 000 000 $", "Plus de 1 000 000 $"];
+function pelosiAuto(f) {
+  const s = autoState("pelosi"); let h = `<div class="card"><h3>Données automatiques (Chambre)</h3>${autoBanner("pelosi")}`;
+  if (!s.ok) return h + "</div>";
+  const d = s.d, st = d.stats, q = f.trim().toLowerCase();
+  const tx = d.transactions.filter(t => !q || t.elu.toLowerCase().includes(q) || t.titre.toLowerCase() === q).sort((a, b) => b.depose_le.localeCompare(a.depose_le));
+  const rows = tx.slice(0, 80).map(t => { const delay = Math.round((new Date(t.depose_le) - new Date(t.date_transaction)) / 864e5);
+    return `<tr><td>${esc(t.elu)}</td><td><b>${esc(t.titre)}</b><div class="tiny">${esc(t.actif)}${t.proprietaire ? " · " + esc(t.proprietaire) : ""}</div></td><td>${esc(t.sens)}</td><td>${esc(t.tranche)}</td><td>${esc(t.date_transaction)}</td><td>${esc(t.depose_le)}</td><td class="r ${delay > 45 ? "dn" : ""}">${delay} j</td><td><a href="${esc(t.pdf)}" target="_blank" rel="noopener">PDF</a></td></tr>`; });
+  const todo = d.declarations.filter(x => !(x.transactions_trouvees > 0 && x.transactions_lues === x.transactions_trouvees)).filter(x => !q || x.elu.toLowerCase().includes(q));
+  return h + `<div class="tiny">Depuis le ${esc(d.depuis)} : ${st.declarations} déclarations, ${st.lignes_publiees} transactions lues sur ${st.lignes_trouvees} lignes trouvées, ${st.pdf_scannes} PDF scannés. ${esc(d.note)}</div>
+    <div style="margin-top:8px">${table(["Membre", "Titre", "Sens", "Tranche", "Transaction", "Déclaré", "Délai", ""], rows, "Aucune transaction lue pour ce filtre.")}</div>${tx.length > 80 ? `<div class="tiny">80 premières sur ${tx.length} : filtre par membre ou symbole.</div>` : ""}
+    <details style="margin-top:8px"><summary class="tiny">Déclarations à ouvrir soi-même (${todo.length}) : lignes non lues ou PDF scannés</summary>${todo.slice(0, 80).map(x => `<div class="tiny">${esc(x.depose_le)} · ${esc(x.elu)} · ${esc(x.lecture)} · <a href="${esc(x.pdf)}" target="_blank" rel="noopener">PDF</a></div>`).join("")}</details></div>`;
+}
 TS.tools.pelosi = {
   title: "Déclarations du Congrès", sub: "Transactions déclarées (PTR)", short: "Pelosi", icon: "gov", desc: "Suivre le Congrès", data: true,
   render() {
@@ -71,19 +96,34 @@ TS.tools.pelosi = {
       const delay = Math.round((new Date(p.filed) - new Date(p.traded)) / 864e5), isNew = (Date.now() - new Date(p.filed)) / 864e5 <= 7;
       return `<tr><td>${esc(p.m)}${isNew ? ' <span class="pill good">nouveau</span>' : ""}</td><td><b>${esc(p.s)}</b></td><td>${p.type}</td><td>${esc(p.amt)}</td><td>${p.traded}</td><td>${p.filed}</td><td class="r ${delay > 45 ? "dn" : ""}">${delay} j ${delay > 45 ? "(> 45 j)" : ""}</td><td><button class="btn sm red" data-act="pel-del" data-id="${p.id}" aria-label="Supprimer">×</button></td></tr>`; });
     return `<div class="card"><a class="btn pri full" style="display:block;text-align:center;text-decoration:none;margin:0" target="_blank" rel="noopener" href="https://disclosures-clerk.house.gov/FinancialDisclosure">Ouvrir les déclarations officielles (Chambre)</a>
-    <div class="tiny" style="margin-top:8px">La lecture automatique des PDF demande un serveur. Ouvre le dépôt officiel, puis saisis ici chaque transaction : l'application calcule le délai de déclaration (la loi STOCK Act prévoit 45 jours) et signale les dépôts récents. Les montants restent des tranches déclarées. Une déclaration n'est pas un signal d'achat.</div></div>
-    <div class="card f"><h3 class="full">Ajouter une transaction</h3><div><label for="pl-m">Membre</label><input id="pl-m" placeholder="Nom"></div><div><label for="pl-s">Titre</label><input id="pl-s" placeholder="NVDA" autocapitalize="characters"></div><div><label for="pl-t">Sens</label><select id="pl-t"><option>Achat</option><option>Vente</option></select></div><div><label for="pl-a">Tranche</label><select id="pl-a">${RANGES.map(r => `<option>${r}</option>`).join("")}</select></div><div><label for="pl-d">Date de la transaction</label><input id="pl-d" type="date"></div><div><label for="pl-f">Date de déclaration</label><input id="pl-f" type="date" value="${today()}"></div><button class="btn pri full" data-act="pel-add">Ajouter</button></div>
-    <div class="card"><div class="f"><div class="full"><label for="pl-q">Filtrer par membre</label><input id="pl-q" value="${esc(f)}" placeholder="Nom"></div></div><div style="margin-top:8px">${table(["Membre", "Titre", "Sens", "Tranche", "Transaction", "Déclaré", "Délai", ""], rows, "Aucune transaction saisie.")}</div></div>`;
+    <div class="tiny" style="margin-top:8px">Chaque jour, les déclarations électroniques des 45 derniers jours sont lues automatiquement (ci-dessous). Les PDF scannés et les lignes incertaines ne sont pas lus : ouvre le dépôt officiel et saisis-les ici. L'application calcule le délai de déclaration (la loi STOCK Act prévoit 45 jours) et signale les dépôts récents. Les montants restent des tranches déclarées. Une déclaration n'est pas un signal d'achat.</div></div>
+    <div class="card"><div class="f"><div class="full"><label for="pl-q">Filtrer par membre (ou symbole exact)</label><input id="pl-q" value="${esc(f)}" placeholder="Nom ou NVDA"></div></div></div>
+    ${pelosiAuto(f)}
+    <div class="card f"><h3 class="full">Ajouter une transaction (saisie manuelle)</h3><div><label for="pl-m">Membre</label><input id="pl-m" placeholder="Nom"></div><div><label for="pl-s">Titre</label><input id="pl-s" placeholder="NVDA" autocapitalize="characters"></div><div><label for="pl-t">Sens</label><select id="pl-t"><option>Achat</option><option>Vente</option></select></div><div><label for="pl-a">Tranche</label><select id="pl-a">${RANGES.map(r => `<option>${r}</option>`).join("")}</select></div><div><label for="pl-d">Date de la transaction</label><input id="pl-d" type="date"></div><div><label for="pl-f">Date de déclaration</label><input id="pl-f" type="date" value="${today()}"></div><button class="btn pri full" data-act="pel-add">Ajouter</button></div>
+    <div class="card"><h3>Mes saisies</h3>${table(["Membre", "Titre", "Sens", "Tranche", "Transaction", "Déclaré", "Délai", ""], rows, "Aucune transaction saisie.")}</div>`;
   }
 };
 
 /* 5 · Analyste */
+const anPick = d => d.societes.find(x => x.ticker === S.anAuto) || d.societes[0];
+function analystAuto() {
+  const s = autoState("analyst"); let h = `<div class="card"><h3>Données automatiques (SEC)</h3>${autoBanner("analyst")}`;
+  if (!s.ok) return h + "</div>";
+  const C = s.d.societes, c = anPick(s.d), M = v => v == null ? "—" : nf(v / 1e6, 0), E = v => v == null ? "—" : nf(v, 2), cm = b => b ? "<sup>c</sup>" : "";
+  return h + `<div class="f"><div class="full"><label for="an-a">Société</label><select id="an-a">${C.map(x => `<option value="${esc(x.ticker)}" ${x === c ? "selected" : ""}>${esc(x.ticker)} · ${esc(x.nom)}</option>`).join("")}</select></div></div>
+    <div class="tiny" style="margin-top:8px"><b>${esc(c.nom)}</b> · CIK ${c.cik} · <a href="${esc(c.lien)}" target="_blank" rel="noopener">dépôts SEC</a></div>
+    <div style="margin-top:8px">${table(["Trimestre clos", "CA (M$)", "Résultat net (M$)", "BPA dilué ($)"], c.trimestres.map(q => `<tr><td>${esc(q.fin)}<div class="tiny">${esc(q.form)} du ${esc(q.depose_le)}</div></td><td class="r">${M(q.ca)}${cm(q.ca_calcule)}</td><td class="r">${M(q.resultat_net)}${cm(q.rn_calcule)}</td><td class="r">${E(q.bpa_dilue)}</td></tr>`), "Aucun trimestre déposé.")}</div>
+    <div class="tiny">c = calculé : exercice annuel − 9 mois (les deux chiffres sont déposés). BPA du 4e trimestre vide quand la société ne le dépose pas (le BPA ne s'additionne pas).</div>
+    <div style="margin-top:8px">${table(["Exercice clos", "CA (M$)", "Résultat net (M$)", "BPA dilué ($)"], c.exercices.map(y => `<tr><td>${esc(y.fin)}</td><td class="r">${M(y.ca)}</td><td class="r">${M(y.resultat_net)}</td><td class="r">${E(y.bpa_dilue)}</td></tr>`), "Aucun exercice déposé.")}</div>
+    <div class="tiny">Prévisions d'analystes : non disponibles gratuitement, champ vide. Saisis-les à la main si tu les as.</div>
+    ${c.exercices.length ? `<button class="btn pri full" data-act="mta-fill">Pré-remplir le formulaire avec les 2 derniers exercices ↓</button>` : ""}</div>`;
+}
 TS.tools.analyst = {
   title: "Analyste résultats", sub: "Chiffres publiés d'une société", short: "Analyste", icon: "analyst", desc: "Analyser les résultats", data: true,
   render() {
     const rows = S.metrics.map(m => { const mg = m.ni / m.rev * 100, g = (m.rev / m.rev0 - 1) * 100, eg = m.eps0 ? (m.eps / m.eps0 - 1) * 100 : null, p = m.price || lastPx(m.s), pe = p && m.eps > 0 ? p / m.eps : null;
       return `<tr><td><b>${esc(m.s)}</b></td><td class="r">${nf(m.rev, 0)}</td><td class="r ${cls(g)}">${pct(g, 1)}</td><td class="r">${nf(mg, 1)} %</td><td class="r">${nf(m.eps, 2)}</td><td class="r ${cls(eg)}">${eg == null ? "—" : pct(eg, 1)}</td><td class="r">${pe ? nf(pe, 1) : "—"}</td><td><button class="btn sm red" data-act="mt-del" data-s="${esc(m.s)}" aria-label="Supprimer ${esc(m.s)}">×</button></td></tr>`; });
-    return `<div class="card"><div class="tiny">Les chiffres viennent des déclarations de la société (SEC, rapports trimestriels). L'extraction XBRL automatique demande un serveur : recopie ici les valeurs, l'application calcule marges, croissance et P/E. Unités libres, mais les mêmes pour toutes les lignes (ex. millions de $).</div><a class="btn sm" style="display:inline-block;margin-top:8px;text-decoration:none" target="_blank" rel="noopener" href="https://www.sec.gov/edgar/search/">Ouvrir SEC EDGAR</a></div>
+    return analystAuto() + `<div class="card"><div class="tiny">Saisie manuelle : recopie ici les valeurs (ou pré-remplis-les ci-dessus), l'application calcule marges, croissance et P/E. Unités libres, mais les mêmes pour toutes les lignes (le pré-remplissage utilise les millions de $).</div><a class="btn sm" style="display:inline-block;margin-top:8px;text-decoration:none" target="_blank" rel="noopener" href="https://www.sec.gov/edgar/search/">Ouvrir SEC EDGAR</a></div>
     <div class="card f"><h3 class="full">Ajouter une société</h3><div><label for="mt-s">Titre</label><input id="mt-s" placeholder="AAPL" autocapitalize="characters"></div><div><label for="mt-p">Cours ($, facultatif)</label><input id="mt-p" inputmode="decimal"></div><div><label for="mt-r">Chiffre d'affaires</label><input id="mt-r" inputmode="decimal"></div><div><label for="mt-r0">CA an précédent</label><input id="mt-r0" inputmode="decimal"></div><div><label for="mt-n">Résultat net</label><input id="mt-n" inputmode="decimal"></div><div><label for="mt-e">BPA dilué</label><input id="mt-e" inputmode="decimal"></div><div class="full"><label for="mt-e0">BPA an précédent</label><input id="mt-e0" inputmode="decimal"></div><button class="btn pri full" data-act="mt-add">Enregistrer</button></div>
     <div class="card"><h3>Comparatif</h3>${table(["Titre", "CA", "Crois.", "Marge nette", "BPA", "Crois. BPA", "P/E", ""], rows, "Aucune société.")}</div>`;
   }

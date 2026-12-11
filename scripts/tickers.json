@@ -1,0 +1,4 @@
+{
+ "_note": "Liste modifiable : symboles d'actions américaines (déposant SEC). Les ETF et cryptos n'ont pas de comptes XBRL.",
+ "tickers": ["AAPL", "MSFT", "NVDA", "AMZN", "GOOGL", "META", "TSLA", "AMD", "NFLX", "KO"]
+}

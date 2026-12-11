@@ -81,3 +81,4 @@ td.r,th.r{text-align:right}
 .empty{padding:14px;text-align:center;color:var(--mut);font-size:13px}
 .toast{position:fixed;left:50%;bottom:calc(92px + env(safe-area-inset-bottom));transform:translateX(-50%);background:#15304f;border:1px solid #2b4a70;border-radius:12px;padding:10px 14px;font-size:13px;z-index:60;max-width:90%;box-shadow:0 8px 30px #0008}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.mod em.a{background:#123a5e;color:#9fd0ff}

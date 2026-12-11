@@ -140,7 +140,7 @@ function viewPortfolio() {
 const ORDER = ["copycat", "news", "budget", "pelosi", "analyst", "screener", "risk", "broker", "tax", "alerts", "rebalance"];
 function viewTools() {
   return `<div class="sec" style="margin-top:4px"><h2>11 compétences</h2><span>${S.orders.length} ordre(s) dans le circuit</span></div>
-  <div class="mods">${ORDER.map((k, i) => { const t = TS.tools[k]; return `<button class="mod" data-go="tools" data-sub="${k}">${svg(t.icon)}<b>${i + 1}. ${esc(t.short)}</b><small>${esc(t.desc)}</small><em class="${t.data ? "m" : ""}">${t.data ? "données à saisir" : "calcul local"}</em></button>`; }).join("")}</div>
+  <div class="mods">${ORDER.map((k, i) => { const t = TS.tools[k]; return `<button class="mod" data-go="tools" data-sub="${k}">${svg(t.icon)}<b>${i + 1}. ${esc(t.short)}</b><small>${esc(t.desc)}</small><em class="${t.data ? (autoOn(k) ? "a" : "m") : ""}">${t.data ? (autoOn(k) ? "automatique" : "données à saisir") : "calcul local"}</em></button>`; }).join("")}</div>
   <div class="card" style="margin-top:12px"><h3>Circuits</h3><div class="flow"><b>Copycat</b>›<b>Budget</b>›<b>Risque</b>›<b>Broker</b></div><div class="flow" style="margin-top:8px"><b>Analyste</b>›<b>Screener</b>›<b>Budget</b>›<b>Risque</b>›<b>Broker</b></div><div class="flow" style="margin-top:8px"><b>Rééquilibrage</b>›<b>Risque</b>›<b>Broker</b></div>
   <div class="tiny" style="margin-top:8px">Aucun ordre n'existe tant que tu n'as pas tapé OUI dans le Broker. Mode simulation uniquement.</div></div>`;
 }

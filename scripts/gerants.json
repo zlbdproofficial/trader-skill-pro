@@ -1,0 +1,15 @@
+{
+ "_note": "Liste modifiable : nom affiché + CIK SEC (numéro EDGAR). Le nom officiel est relu sur la SEC à chaque mise à jour.",
+ "gerants": [
+  {"nom": "Berkshire Hathaway (Warren Buffett)", "cik": 1067983},
+  {"nom": "Pershing Square (Bill Ackman)", "cik": 1336528},
+  {"nom": "Bridgewater Associates (Ray Dalio)", "cik": 1350694},
+  {"nom": "Renaissance Technologies", "cik": 1037389},
+  {"nom": "Baupost Group (Seth Klarman)", "cik": 1061768},
+  {"nom": "Third Point (Dan Loeb)", "cik": 1040273},
+  {"nom": "Greenlight Capital (David Einhorn)", "cik": 1079114},
+  {"nom": "Tiger Global Management", "cik": 1167483},
+  {"nom": "Duquesne Family Office (Stanley Druckenmiller)", "cik": 1536411},
+  {"nom": "Appaloosa (David Tepper)", "cik": 1656456}
+ ]
+}

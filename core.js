@@ -191,3 +191,41 @@ async function refreshQuotes(list, force = false) {
   return err;
 }
 const lastPx = s => TS.q[s] ? TS.q[s].p : null;
+
+/* ---------- Données automatiques (v1.2) ----------
+   data/*.json du même site, mis à jour 1 fois par jour par GitHub Actions depuis les sources officielles
+   (SEC, Clerk de la Chambre). Aucune clé. Si un fichier manque, échoue ou a plus de 3 jours : avertissement,
+   et la saisie manuelle reste disponible. */
+TS.auto = {};
+const AUTO = {
+  copycat: { f: "copycat.json", src: "SEC EDGAR (13F-HR)", has: d => d.gerants && d.gerants.length },
+  pelosi: { f: "congres.json", src: "Clerk de la Chambre (PTR)", has: d => d.declarations && d.declarations.length },
+  analyst: { f: "analyste.json", src: "SEC XBRL (10-Q / 10-K)", has: d => d.societes && d.societes.length }
+};
+async function loadAuto() {
+  await Promise.all(Object.entries(AUTO).map(async ([k, a]) => {
+    try {
+      const r = await fetch("data/" + a.f, { cache: "no-cache" });
+      if (!r.ok) throw new Error("fichier " + a.f + " absent (HTTP " + r.status + ")");
+      TS.auto[k] = { d: await r.json() };
+    } catch (e) { TS.auto[k] = { err: e.message || "lecture impossible" }; }
+  }));
+}
+const frDate = iso => { const d = new Date(iso); return isNaN(d) ? "—" : d.toLocaleString("fr-FR", { day: "2-digit", month: "2-digit", year: "numeric", hour: "2-digit", minute: "2-digit" }); };
+function autoState(k) {
+  const a = TS.auto[k], cfg = AUTO[k];
+  if (!a) return { ok: false, msg: "Chargement des données automatiques…" };
+  if (a.err) return { ok: false, msg: "Données automatiques indisponibles : " + a.err + "." };
+  const d = a.d;
+  if (!d.updated || !cfg.has(d)) return { ok: false, msg: "Aucune mise à jour réussie de " + cfg.src + (d.last_error ? " (" + d.last_error + ")" : "") + "." };
+  const age = (Date.now() - Date.parse(d.updated)) / 864e5;
+  return { ok: true, fresh: age <= 3, age, d };
+}
+const autoOn = k => { const s = autoState(k); return s.ok && s.fresh; };
+function autoBanner(k) {
+  const s = autoState(k), src = AUTO[k].src;
+  if (!s.ok) return `<div class="notice">${esc(s.msg)} La saisie manuelle ci-dessous reste disponible.</div>`;
+  const fail = s.d.last_error ? `<div class="tiny">Dernière tentative ${frDate(s.d.last_attempt)} : ${esc(s.d.last_error)}</div>` : "";
+  if (!s.fresh) return `<div class="notice">Source : ${esc(src)} — mis à jour le ${frDate(s.d.updated)}, il y a ${Math.floor(s.age)} jours (plus de 3 jours). Vérifie la source officielle ; la saisie manuelle reste disponible.${fail}</div>`;
+  return `<div class="notice ok">Source : ${esc(src)} — mis à jour le ${frDate(s.d.updated)}${fail}</div>`;
+}
