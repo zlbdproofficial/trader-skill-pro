@@ -3,13 +3,46 @@
  "note": "Déclarations des 45 derniers jours. Une transaction n'est publiée que si toute la ligne a été lue (titre avec symbole, sens, dates, tranche). Les autres lignes (obligations, fonds, PDF scannés) : ouvrir le PDF officiel. Sénat non inclus.",
  "depuis": "2026-10-27",
  "stats": {
-  "declarations": 72,
-  "pdf_texte": 57,
-  "pdf_scannes": 15,
-  "lignes_trouvees": 531,
-  "lignes_publiees": 452
+  "declarations": 75,
+  "pdf_texte": 59,
+  "pdf_scannes": 16,
+  "lignes_trouvees": 536,
+  "lignes_publiees": 457
  },
  "declarations": [
+  {
+   "elu": "Hon. Jake Auchincloss",
+   "circonscription": "MA04",
+   "depose_le": "2026-12-10",
+   "doc_id": "20036867",
+   "annee": 2026,
+   "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036867.pdf",
+   "lecture": "1 / 1 lignes lues",
+   "transactions_lues": 1,
+   "transactions_trouvees": 1
+  },
+  {
+   "elu": "Hon. Rohit Khanna",
+   "circonscription": "CA17",
+   "depose_le": "2026-12-10",
+   "doc_id": "9116437",
+   "annee": 2026,
+   "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116437.pdf",
+   "lecture": "PDF scanné ou illisible : ouvrir le PDF",
+   "transactions_lues": 0,
+   "transactions_trouvees": 0
+  },
+  {
+   "elu": "Hon. David J. Taylor",
+   "circonscription": "OH02",
+   "depose_le": "2026-12-10",
+   "doc_id": "20038015",
+   "annee": 2026,
+   "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038015.pdf",
+   "lecture": "4 / 4 lignes lues",
+   "transactions_lues": 4,
+   "transactions_trouvees": 4
+  },
   {
    "elu": "Hon. Steve Cohen",
    "circonscription": "TN09",
@@ -804,6 +837,76 @@
   }
  ],
  "transactions": [
+  {
+   "titre": "STT",
+   "actif": "State Street Corporation Common Stock",
+   "type_actif": "ST",
+   "proprietaire": "SP",
+   "sens": "Vente partielle",
+   "date_transaction": "2026-11-17",
+   "date_notification": "2026-11-17",
+   "tranche": "$50,001 - $100,000",
+   "elu": "Hon. Jake Auchincloss",
+   "circonscription": "MA04",
+   "depose_le": "2026-12-10",
+   "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036867.pdf"
+  },
+  {
+   "titre": "T",
+   "actif": "AT&T Inc.",
+   "type_actif": "ST",
+   "proprietaire": null,
+   "sens": "Vente",
+   "date_transaction": "2026-12-09",
+   "date_notification": "2026-12-10",
+   "tranche": "$1,001 - $15,000",
+   "elu": "Hon. David J. Taylor",
+   "circonscription": "OH02",
+   "depose_le": "2026-12-10",
+   "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038015.pdf"
+  },
+  {
+   "titre": "T",
+   "actif": "AT&T Inc.",
+   "type_actif": "ST",
+   "proprietaire": null,
+   "sens": "Vente",
+   "date_transaction": "2026-12-09",
+   "date_notification": "2026-12-10",
+   "tranche": "$1,001 - $15,000",
+   "elu": "Hon. David J. Taylor",
+   "circonscription": "OH02",
+   "depose_le": "2026-12-10",
+   "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038015.pdf"
+  },
+  {
+   "titre": "JPM",
+   "actif": "JP Morgan Chase & Co. Common Stock",
+   "type_actif": "ST",
+   "proprietaire": null,
+   "sens": "Achat",
+   "date_transaction": "2026-12-09",
+   "date_notification": "2026-12-10",
+   "tranche": "$1,001 - $15,000",
+   "elu": "Hon. David J. Taylor",
+   "circonscription": "OH02",
+   "depose_le": "2026-12-10",
+   "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038015.pdf"
+  },
+  {
+   "titre": "JPM",
+   "actif": "JP Morgan Chase & Co. Common Stock",
+   "type_actif": "ST",
+   "proprietaire": null,
+   "sens": "Achat",
+   "date_transaction": "2026-12-09",
+   "date_notification": "2026-12-10",
+   "tranche": "$1,001 - $15,000",
+   "elu": "Hon. David J. Taylor",
+   "circonscription": "OH02",
+   "depose_le": "2026-12-10",
+   "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038015.pdf"
+  },
   {
    "titre": "AMZN",
    "actif": "Amazon.com, Inc. - Common Stock",
@@ -7133,7 +7236,7 @@
    "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035563.pdf"
   }
  ],
- "updated": "2026-12-11T06:25:53Z",
- "last_attempt": "2026-12-11T06:25:53Z",
+ "updated": "2026-12-11T23:50:41Z",
+ "last_attempt": "2026-12-11T23:50:41Z",
  "last_error": null
 }
