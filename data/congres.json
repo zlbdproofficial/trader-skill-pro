@@ -1,13 +1,13 @@
 {
  "source": "Clerk de la Chambre des représentants (disclosures-clerk.house.gov), déclarations PTR",
  "note": "Déclarations des 45 derniers jours. Une transaction n'est publiée que si toute la ligne a été lue (titre avec symbole, sens, dates, tranche). Les autres lignes (obligations, fonds, PDF scannés) : ouvrir le PDF officiel. Sénat non inclus.",
- "depuis": "2026-11-01",
+ "depuis": "2026-11-02",
  "stats": {
-  "declarations": 70,
-  "pdf_texte": 58,
+  "declarations": 68,
+  "pdf_texte": 56,
   "pdf_scannes": 12,
-  "lignes_trouvees": 587,
-  "lignes_publiees": 506
+  "lignes_trouvees": 582,
+  "lignes_publiees": 502
  },
  "declarations": [
   {
@@ -757,28 +757,6 @@
    "lecture": "0 / 1 lignes lues",
    "transactions_lues": 0,
    "transactions_trouvees": 1
-  },
-  {
-   "elu": "Hon. Donald Sternoff Beyer Jr",
-   "circonscription": "VA08",
-   "depose_le": "2026-11-01",
-   "doc_id": "20035743",
-   "annee": 2026,
-   "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035743.pdf",
-   "lecture": "0 / 1 lignes lues",
-   "transactions_lues": 0,
-   "transactions_trouvees": 1
-  },
-  {
-   "elu": "Hon. John J Mr McGuire III",
-   "circonscription": "VA05",
-   "depose_le": "2026-11-01",
-   "doc_id": "20035484",
-   "annee": 2026,
-   "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035484.pdf",
-   "lecture": "4 / 4 lignes lues",
-   "transactions_lues": 4,
-   "transactions_trouvees": 4
   }
  ],
  "transactions": [
@@ -7809,65 +7787,9 @@
    "circonscription": "OH05",
    "depose_le": "2026-11-03",
    "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035763.pdf"
-  },
-  {
-   "titre": "AVGO",
-   "actif": "Broadcom Inc. - Common Stock",
-   "type_actif": "ST",
-   "proprietaire": "SP",
-   "sens": "Vente partielle",
-   "date_transaction": "2026-09-24",
-   "date_notification": "2026-10-02",
-   "tranche": "$1,001 - $15,000",
-   "elu": "Hon. John J Mr McGuire III",
-   "circonscription": "VA05",
-   "depose_le": "2026-11-01",
-   "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035484.pdf"
-  },
-  {
-   "titre": "MU",
-   "actif": "Micron Technology, Inc. - Common Stock",
-   "type_actif": "ST",
-   "proprietaire": "SP",
-   "sens": "Achat",
-   "date_transaction": "2026-09-24",
-   "date_notification": "2026-10-02",
-   "tranche": "$1,001 - $15,000",
-   "elu": "Hon. John J Mr McGuire III",
-   "circonscription": "VA05",
-   "depose_le": "2026-11-01",
-   "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035484.pdf"
-  },
-  {
-   "titre": "MU",
-   "actif": "Micron Technology, Inc. - Common Stock",
-   "type_actif": "ST",
-   "proprietaire": "SP",
-   "sens": "Achat",
-   "date_transaction": "2026-09-25",
-   "date_notification": "2026-10-02",
-   "tranche": "$1,001 - $15,000",
-   "elu": "Hon. John J Mr McGuire III",
-   "circonscription": "VA05",
-   "depose_le": "2026-11-01",
-   "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035484.pdf"
-  },
-  {
-   "titre": "MU",
-   "actif": "Micron Technology, Inc. - Common Stock",
-   "type_actif": "ST",
-   "proprietaire": "SP",
-   "sens": "Achat",
-   "date_transaction": "2026-10-01",
-   "date_notification": "2026-10-02",
-   "tranche": "$1,001 - $15,000",
-   "elu": "Hon. John J Mr McGuire III",
-   "circonscription": "VA05",
-   "depose_le": "2026-11-01",
-   "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035484.pdf"
   }
  ],
- "updated": "2026-12-16T17:29:05Z",
- "last_attempt": "2026-12-16T17:29:05Z",
+ "updated": "2026-12-17T13:38:40Z",
+ "last_attempt": "2026-12-17T13:38:40Z",
  "last_error": null
 }
