@@ -1,15 +1,48 @@
 {
  "source": "Clerk de la Chambre des représentants (disclosures-clerk.house.gov), déclarations PTR",
  "note": "Déclarations des 45 derniers jours. Une transaction n'est publiée que si toute la ligne a été lue (titre avec symbole, sens, dates, tranche). Les autres lignes (obligations, fonds, PDF scannés) : ouvrir le PDF officiel. Sénat non inclus.",
- "depuis": "2026-11-02",
+ "depuis": "2026-11-03",
  "stats": {
-  "declarations": 68,
-  "pdf_texte": 56,
+  "declarations": 70,
+  "pdf_texte": 58,
   "pdf_scannes": 12,
-  "lignes_trouvees": 582,
-  "lignes_publiees": 502
+  "lignes_trouvees": 591,
+  "lignes_publiees": 506
  },
  "declarations": [
+  {
+   "elu": "Hon. Grace Meng",
+   "circonscription": "NY06",
+   "depose_le": "2026-12-16",
+   "doc_id": "20021826",
+   "annee": 2026,
+   "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20021826.pdf",
+   "lecture": "3 / 3 lignes lues",
+   "transactions_lues": 3,
+   "transactions_trouvees": 3
+  },
+  {
+   "elu": "Hon. Mark Messmer",
+   "circonscription": "IN08",
+   "depose_le": "2026-12-16",
+   "doc_id": "20037968",
+   "annee": 2026,
+   "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037968.pdf",
+   "lecture": "1 / 1 lignes lues",
+   "transactions_lues": 1,
+   "transactions_trouvees": 1
+  },
+  {
+   "elu": "Hon. Scott H. Peters",
+   "circonscription": "CA50",
+   "depose_le": "2026-12-16",
+   "doc_id": "20038024",
+   "annee": 2026,
+   "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038024.pdf",
+   "lecture": "0 / 6 lignes lues",
+   "transactions_lues": 0,
+   "transactions_trouvees": 6
+  },
   {
    "elu": "Hon. Gilbert Cisneros",
    "circonscription": "CA31",
@@ -746,20 +779,65 @@
    "lecture": "1 / 1 lignes lues",
    "transactions_lues": 1,
    "transactions_trouvees": 1
-  },
-  {
-   "elu": "Hon. Ann Wagner",
-   "circonscription": "MO02",
-   "depose_le": "2026-11-02",
-   "doc_id": "20035751",
-   "annee": 2026,
-   "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035751.pdf",
-   "lecture": "0 / 1 lignes lues",
-   "transactions_lues": 0,
-   "transactions_trouvees": 1
   }
  ],
  "transactions": [
+  {
+   "titre": "GOOGL",
+   "actif": "Alphabet Inc. - Class A Common Stock",
+   "type_actif": "ST",
+   "proprietaire": "DC",
+   "sens": "Achat",
+   "date_transaction": "2026-11-20",
+   "date_notification": "2026-11-20",
+   "tranche": "$1,001 - $15,000",
+   "elu": "Hon. Grace Meng",
+   "circonscription": "NY06",
+   "depose_le": "2026-12-16",
+   "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20021826.pdf"
+  },
+  {
+   "titre": "GOOGL",
+   "actif": "Alphabet Inc. - Class A Common Stock",
+   "type_actif": "ST",
+   "proprietaire": "JT",
+   "sens": "Achat",
+   "date_transaction": "2026-11-20",
+   "date_notification": "2026-11-20",
+   "tranche": "$1,001 - $15,000",
+   "elu": "Hon. Grace Meng",
+   "circonscription": "NY06",
+   "depose_le": "2026-12-16",
+   "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20021826.pdf"
+  },
+  {
+   "titre": "LHX",
+   "actif": "L3Harris Technologies, Inc. Common Stock",
+   "type_actif": "ST",
+   "proprietaire": "SP",
+   "sens": "Vente",
+   "date_transaction": "2026-11-16",
+   "date_notification": "2026-11-16",
+   "tranche": "$1,001 - $15,000",
+   "elu": "Hon. Grace Meng",
+   "circonscription": "NY06",
+   "depose_le": "2026-12-16",
+   "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20021826.pdf"
+  },
+  {
+   "titre": "SVBT",
+   "actif": "SVB&T CORP",
+   "type_actif": "ST",
+   "proprietaire": null,
+   "sens": "Vente",
+   "date_transaction": "2026-11-20",
+   "date_notification": "2026-11-20",
+   "tranche": "$1,001 - $15,000",
+   "elu": "Hon. Mark Messmer",
+   "circonscription": "IN08",
+   "depose_le": "2026-12-16",
+   "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037968.pdf"
+  },
   {
    "titre": "ACN",
    "actif": "Accenture plc Class A Ordinary Shares",
@@ -7789,7 +7867,7 @@
    "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035763.pdf"
   }
  ],
- "updated": "2026-12-17T13:38:40Z",
- "last_attempt": "2026-12-17T13:38:40Z",
+ "updated": "2026-12-18T13:12:33Z",
+ "last_attempt": "2026-12-18T13:12:33Z",
  "last_error": null
 }
