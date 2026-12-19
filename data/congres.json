@@ -1,15 +1,37 @@
 {
  "source": "Clerk de la Chambre des représentants (disclosures-clerk.house.gov), déclarations PTR",
  "note": "Déclarations des 45 derniers jours. Une transaction n'est publiée que si toute la ligne a été lue (titre avec symbole, sens, dates, tranche). Les autres lignes (obligations, fonds, PDF scannés) : ouvrir le PDF officiel. Sénat non inclus.",
- "depuis": "2026-11-03",
+ "depuis": "2026-11-04",
  "stats": {
-  "declarations": 70,
-  "pdf_texte": 58,
+  "declarations": 71,
+  "pdf_texte": 59,
   "pdf_scannes": 12,
-  "lignes_trouvees": 591,
-  "lignes_publiees": 506
+  "lignes_trouvees": 598,
+  "lignes_publiees": 512
  },
  "declarations": [
+  {
+   "elu": "Hon. Steve Cohen",
+   "circonscription": "TN09",
+   "depose_le": "2026-12-17",
+   "doc_id": "20038013",
+   "annee": 2026,
+   "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038013.pdf",
+   "lecture": "0 / 1 lignes lues",
+   "transactions_lues": 0,
+   "transactions_trouvees": 1
+  },
+  {
+   "elu": "Hon. Thomas H. Kean Jr",
+   "circonscription": "NJ07",
+   "depose_le": "2026-12-17",
+   "doc_id": "20038047",
+   "annee": 2026,
+   "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038047.pdf",
+   "lecture": "7 / 7 lignes lues",
+   "transactions_lues": 7,
+   "transactions_trouvees": 7
+  },
   {
    "elu": "Hon. Grace Meng",
    "circonscription": "NY06",
@@ -768,20 +790,107 @@
    "lecture": "0 / 2 lignes lues",
    "transactions_lues": 0,
    "transactions_trouvees": 2
-  },
-  {
-   "elu": "Hon. Robert E. Latta",
-   "circonscription": "OH05",
-   "depose_le": "2026-11-03",
-   "doc_id": "20035763",
-   "annee": 2026,
-   "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035763.pdf",
-   "lecture": "1 / 1 lignes lues",
-   "transactions_lues": 1,
-   "transactions_trouvees": 1
   }
  ],
  "transactions": [
+  {
+   "titre": "AKAM",
+   "actif": "Akamai Technologies, Inc. - Common Stock",
+   "type_actif": "ST",
+   "proprietaire": null,
+   "sens": "Achat",
+   "date_transaction": "2026-11-25",
+   "date_notification": "2026-12-02",
+   "tranche": "$1,001 - $15,000",
+   "elu": "Hon. Thomas H. Kean Jr",
+   "circonscription": "NJ07",
+   "depose_le": "2026-12-17",
+   "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038047.pdf"
+  },
+  {
+   "titre": "ESAB",
+   "actif": "ESAB Corporation Common Stock",
+   "type_actif": "ST",
+   "proprietaire": null,
+   "sens": "Vente partielle",
+   "date_transaction": "2026-11-12",
+   "date_notification": "2026-12-02",
+   "tranche": "$1,001 - $15,000",
+   "elu": "Hon. Thomas H. Kean Jr",
+   "circonscription": "NJ07",
+   "depose_le": "2026-12-17",
+   "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038047.pdf"
+  },
+  {
+   "titre": "FIS",
+   "actif": "Fidelity National Information Services, Inc. Common Stock",
+   "type_actif": "ST",
+   "proprietaire": null,
+   "sens": "Vente",
+   "date_transaction": "2026-11-10",
+   "date_notification": "2026-12-02",
+   "tranche": "$1,001 - $15,000",
+   "elu": "Hon. Thomas H. Kean Jr",
+   "circonscription": "NJ07",
+   "depose_le": "2026-12-17",
+   "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038047.pdf"
+  },
+  {
+   "titre": "MTZ",
+   "actif": "MasTec, Inc. Common Stock",
+   "type_actif": "ST",
+   "proprietaire": null,
+   "sens": "Achat",
+   "date_transaction": "2026-11-03",
+   "date_notification": "2026-12-02",
+   "tranche": "$1,001 - $15,000",
+   "elu": "Hon. Thomas H. Kean Jr",
+   "circonscription": "NJ07",
+   "depose_le": "2026-12-17",
+   "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038047.pdf"
+  },
+  {
+   "titre": "NVT",
+   "actif": "nVent Electric plc Ordinary Shares",
+   "type_actif": "ST",
+   "proprietaire": null,
+   "sens": "Vente partielle",
+   "date_transaction": "2026-11-03",
+   "date_notification": "2026-12-02",
+   "tranche": "$1,001 - $15,000",
+   "elu": "Hon. Thomas H. Kean Jr",
+   "circonscription": "NJ07",
+   "depose_le": "2026-12-17",
+   "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038047.pdf"
+  },
+  {
+   "titre": "SYK",
+   "actif": "Stryker Corporation Common Stock",
+   "type_actif": "ST",
+   "proprietaire": null,
+   "sens": "Vente partielle",
+   "date_transaction": "2026-11-30",
+   "date_notification": "2026-12-15",
+   "tranche": "$1,001 - $15,000",
+   "elu": "Hon. Thomas H. Kean Jr",
+   "circonscription": "NJ07",
+   "depose_le": "2026-12-17",
+   "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038047.pdf"
+  },
+  {
+   "titre": "TLN",
+   "actif": "Talen Energy Corporation",
+   "type_actif": "ST",
+   "proprietaire": null,
+   "sens": "Achat",
+   "date_transaction": "2026-11-10",
+   "date_notification": "2026-12-02",
+   "tranche": "$1,001 - $15,000",
+   "elu": "Hon. Thomas H. Kean Jr",
+   "circonscription": "NJ07",
+   "depose_le": "2026-12-17",
+   "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038047.pdf"
+  },
   {
    "titre": "GOOGL",
    "actif": "Alphabet Inc. - Class A Common Stock",
@@ -7851,23 +7960,9 @@
    "circonscription": "FL27",
    "depose_le": "2026-11-05",
    "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035778.pdf"
-  },
-  {
-   "titre": "FMAO",
-   "actif": "Farmers & Merchants Bancorp, Inc.",
-   "type_actif": "ST",
-   "proprietaire": "SP",
-   "sens": "Achat",
-   "date_transaction": "2026-10-20",
-   "date_notification": "2026-10-20",
-   "tranche": "$1,001 - $15,000",
-   "elu": "Hon. Robert E. Latta",
-   "circonscription": "OH05",
-   "depose_le": "2026-11-03",
-   "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035763.pdf"
   }
  ],
- "updated": "2026-12-18T13:12:33Z",
- "last_attempt": "2026-12-18T13:12:33Z",
+ "updated": "2026-12-19T12:40:08Z",
+ "last_attempt": "2026-12-19T12:40:08Z",
  "last_error": null
 }
