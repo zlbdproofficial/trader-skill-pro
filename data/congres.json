@@ -1,12 +1,12 @@
 {
  "source": "Clerk de la Chambre des représentants (disclosures-clerk.house.gov), déclarations PTR",
  "note": "Déclarations des 45 derniers jours. Une transaction n'est publiée que si toute la ligne a été lue (titre avec symbole, sens, dates, tranche). Les autres lignes (obligations, fonds, PDF scannés) : ouvrir le PDF officiel. Sénat non inclus.",
- "depuis": "2026-11-04",
+ "depuis": "2026-11-05",
  "stats": {
-  "declarations": 71,
-  "pdf_texte": 59,
+  "declarations": 70,
+  "pdf_texte": 58,
   "pdf_scannes": 12,
-  "lignes_trouvees": 598,
+  "lignes_trouvees": 596,
   "lignes_publiees": 512
  },
  "declarations": [
@@ -779,17 +779,6 @@
    "lecture": "5 / 5 lignes lues",
    "transactions_lues": 5,
    "transactions_trouvees": 5
-  },
-  {
-   "elu": "Hon. Mike Kelly",
-   "circonscription": "PA16",
-   "depose_le": "2026-11-04",
-   "doc_id": "20035765",
-   "annee": 2026,
-   "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035765.pdf",
-   "lecture": "0 / 2 lignes lues",
-   "transactions_lues": 0,
-   "transactions_trouvees": 2
   }
  ],
  "transactions": [
@@ -7962,7 +7951,7 @@
    "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035778.pdf"
   }
  ],
- "updated": "2026-12-19T12:40:08Z",
- "last_attempt": "2026-12-19T12:40:08Z",
+ "updated": "2026-12-20T12:45:29Z",
+ "last_attempt": "2026-12-20T12:45:29Z",
  "last_error": null
 }
