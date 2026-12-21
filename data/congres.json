@@ -1,13 +1,13 @@
 {
  "source": "Clerk de la Chambre des représentants (disclosures-clerk.house.gov), déclarations PTR",
  "note": "Déclarations des 45 derniers jours. Une transaction n'est publiée que si toute la ligne a été lue (titre avec symbole, sens, dates, tranche). Les autres lignes (obligations, fonds, PDF scannés) : ouvrir le PDF officiel. Sénat non inclus.",
- "depuis": "2026-11-05",
+ "depuis": "2026-11-06",
  "stats": {
-  "declarations": 70,
-  "pdf_texte": 58,
-  "pdf_scannes": 12,
-  "lignes_trouvees": 596,
-  "lignes_publiees": 512
+  "declarations": 66,
+  "pdf_texte": 55,
+  "pdf_scannes": 11,
+  "lignes_trouvees": 587,
+  "lignes_publiees": 503
  },
  "declarations": [
   {
@@ -735,50 +735,6 @@
    "lecture": "1 / 1 lignes lues",
    "transactions_lues": 1,
    "transactions_trouvees": 1
-  },
-  {
-   "elu": "Hon. Josh Gottheimer",
-   "circonscription": "NJ05",
-   "depose_le": "2026-11-05",
-   "doc_id": "20035770",
-   "annee": 2026,
-   "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035770.pdf",
-   "lecture": "3 / 3 lignes lues",
-   "transactions_lues": 3,
-   "transactions_trouvees": 3
-  },
-  {
-   "elu": "Hon. Rohit Khanna",
-   "circonscription": "CA17",
-   "depose_le": "2026-11-05",
-   "doc_id": "9116399",
-   "annee": 2026,
-   "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
-   "lecture": "PDF scanné ou illisible : ouvrir le PDF",
-   "transactions_lues": 0,
-   "transactions_trouvees": 0
-  },
-  {
-   "elu": "Hon. Daniel Meuser",
-   "circonscription": "PA09",
-   "depose_le": "2026-11-05",
-   "doc_id": "20035662",
-   "annee": 2026,
-   "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035662.pdf",
-   "lecture": "1 / 1 lignes lues",
-   "transactions_lues": 1,
-   "transactions_trouvees": 1
-  },
-  {
-   "elu": "Hon. Maria Elvira Salazar",
-   "circonscription": "FL27",
-   "depose_le": "2026-11-05",
-   "doc_id": "20035778",
-   "annee": 2026,
-   "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035778.pdf",
-   "lecture": "5 / 5 lignes lues",
-   "transactions_lues": 5,
-   "transactions_trouvees": 5
   }
  ],
  "transactions": [
@@ -7823,135 +7779,9 @@
    "circonscription": "CA11",
    "depose_le": "2026-11-06",
    "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035780.pdf"
-  },
-  {
-   "titre": "AMAT",
-   "actif": "Applied Materials, Inc. - Common Stock",
-   "type_actif": "ST",
-   "proprietaire": "JT",
-   "sens": "Achat",
-   "date_transaction": "2026-10-26",
-   "date_notification": "2026-11-04",
-   "tranche": "$1,001 - $15,000",
-   "elu": "Hon. Josh Gottheimer",
-   "circonscription": "NJ05",
-   "depose_le": "2026-11-05",
-   "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035770.pdf"
-  },
-  {
-   "titre": "BHE",
-   "actif": "Benchmark Electronics, Inc. Common Stock",
-   "type_actif": "ST",
-   "proprietaire": "JT",
-   "sens": "Achat",
-   "date_transaction": "2026-10-12",
-   "date_notification": "2026-11-04",
-   "tranche": "$1,001 - $15,000",
-   "elu": "Hon. Josh Gottheimer",
-   "circonscription": "NJ05",
-   "depose_le": "2026-11-05",
-   "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035770.pdf"
-  },
-  {
-   "titre": "TLK",
-   "actif": "PT Telekomunikasi Indonesia, Tbk",
-   "type_actif": "ST",
-   "proprietaire": "JT",
-   "sens": "Vente",
-   "date_transaction": "2026-10-15",
-   "date_notification": "2026-11-04",
-   "tranche": "$1,001 - $15,000",
-   "elu": "Hon. Josh Gottheimer",
-   "circonscription": "NJ05",
-   "depose_le": "2026-11-05",
-   "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035770.pdf"
-  },
-  {
-   "titre": "NVDA",
-   "actif": "NVIDIA Corporation - Common Stock",
-   "type_actif": "ST",
-   "proprietaire": "SP",
-   "sens": "Vente partielle",
-   "date_transaction": "2026-09-25",
-   "date_notification": "2026-10-14",
-   "tranche": "$1,001 - $15,000",
-   "elu": "Hon. Daniel Meuser",
-   "circonscription": "PA09",
-   "depose_le": "2026-11-05",
-   "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035662.pdf"
-  },
-  {
-   "titre": "CSCO",
-   "actif": "Cisco Systems, Inc. - Common Stock",
-   "type_actif": "ST",
-   "proprietaire": null,
-   "sens": "Vente",
-   "date_transaction": "2026-10-23",
-   "date_notification": "2026-11-01",
-   "tranche": "$1,001 - $15,000",
-   "elu": "Hon. Maria Elvira Salazar",
-   "circonscription": "FL27",
-   "depose_le": "2026-11-05",
-   "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035778.pdf"
-  },
-  {
-   "titre": "NVDA",
-   "actif": "NVIDIA Corporation - Common Stock",
-   "type_actif": "ST",
-   "proprietaire": null,
-   "sens": "Achat",
-   "date_transaction": "2026-10-23",
-   "date_notification": "2026-11-01",
-   "tranche": "$1,001 - $15,000",
-   "elu": "Hon. Maria Elvira Salazar",
-   "circonscription": "FL27",
-   "depose_le": "2026-11-05",
-   "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035778.pdf"
-  },
-  {
-   "titre": "NVDA",
-   "actif": "NVIDIA Corporation - Common Stock",
-   "type_actif": "ST",
-   "proprietaire": null,
-   "sens": "Achat",
-   "date_transaction": "2026-10-23",
-   "date_notification": "2026-11-01",
-   "tranche": "$1,001 - $15,000",
-   "elu": "Hon. Maria Elvira Salazar",
-   "circonscription": "FL27",
-   "depose_le": "2026-11-05",
-   "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035778.pdf"
-  },
-  {
-   "titre": "PG",
-   "actif": "Procter & Gamble Company",
-   "type_actif": "ST",
-   "proprietaire": null,
-   "sens": "Achat",
-   "date_transaction": "2026-10-23",
-   "date_notification": "2026-11-01",
-   "tranche": "$1,001 - $15,000",
-   "elu": "Hon. Maria Elvira Salazar",
-   "circonscription": "FL27",
-   "depose_le": "2026-11-05",
-   "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035778.pdf"
-  },
-  {
-   "titre": "PG",
-   "actif": "Procter & Gamble Company",
-   "type_actif": "ST",
-   "proprietaire": null,
-   "sens": "Achat",
-   "date_transaction": "2026-10-23",
-   "date_notification": "2026-11-01",
-   "tranche": "$1,001 - $15,000",
-   "elu": "Hon. Maria Elvira Salazar",
-   "circonscription": "FL27",
-   "depose_le": "2026-11-05",
-   "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035778.pdf"
   }
  ],
- "updated": "2026-12-20T12:45:29Z",
- "last_attempt": "2026-12-20T12:45:29Z",
+ "updated": "2026-12-21T15:57:38Z",
+ "last_attempt": "2026-12-21T15:57:38Z",
  "last_error": null
 }
