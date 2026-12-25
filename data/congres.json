@@ -1,15 +1,26 @@
 {
  "source": "Clerk de la Chambre des représentants (disclosures-clerk.house.gov), déclarations PTR",
  "note": "Déclarations des 45 derniers jours. Une transaction n'est publiée que si toute la ligne a été lue (titre avec symbole, sens, dates, tranche). Les autres lignes (obligations, fonds, PDF scannés) : ouvrir le PDF officiel. Sénat non inclus.",
- "depuis": "2026-11-09",
+ "depuis": "2026-11-10",
  "stats": {
-  "declarations": 75,
-  "pdf_texte": 59,
+  "declarations": 74,
+  "pdf_texte": 58,
   "pdf_scannes": 16,
-  "lignes_trouvees": 3709,
+  "lignes_trouvees": 3707,
   "lignes_publiees": 3536
  },
  "declarations": [
+  {
+   "elu": "Hon. Dwight Evans",
+   "circonscription": "PA03",
+   "depose_le": "2026-12-23",
+   "doc_id": "20038106",
+   "annee": 2026,
+   "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038106.pdf",
+   "lecture": "1 / 1 lignes lues",
+   "transactions_lues": 1,
+   "transactions_trouvees": 1
+  },
   {
    "elu": "Hon. Byron Donalds",
    "circonscription": "FL19",
@@ -812,31 +823,23 @@
    "lecture": "1 / 1 lignes lues",
    "transactions_lues": 1,
    "transactions_trouvees": 1
-  },
-  {
-   "elu": "Hon. David Kustoff",
-   "circonscription": "TN08",
-   "depose_le": "2026-11-09",
-   "doc_id": "20024921",
-   "annee": 2026,
-   "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20024921.pdf",
-   "lecture": "1 / 1 lignes lues",
-   "transactions_lues": 1,
-   "transactions_trouvees": 1
-  },
-  {
-   "elu": "Hon. Thomas Suozzi",
-   "circonscription": "NY03",
-   "depose_le": "2026-11-09",
-   "doc_id": "20035014",
-   "annee": 2026,
-   "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035014.pdf",
-   "lecture": "0 / 2 lignes lues",
-   "transactions_lues": 0,
-   "transactions_trouvees": 2
   }
  ],
  "transactions": [
+  {
+   "titre": "NVDA",
+   "actif": "NVIDIA Corporation - Common Stock",
+   "type_actif": "ST",
+   "proprietaire": null,
+   "sens": "Vente",
+   "date_transaction": "2026-12-11",
+   "date_notification": "2026-12-14",
+   "tranche": "$1,001 - $15,000",
+   "elu": "Hon. Dwight Evans",
+   "circonscription": "PA03",
+   "depose_le": "2026-12-23",
+   "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038106.pdf"
+  },
   {
    "titre": "DXCM",
    "actif": "DexCom, Inc. - Common Stock",
@@ -50326,23 +50329,9 @@
    "circonscription": "TX32",
    "depose_le": "2026-11-10",
    "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035806.pdf"
-  },
-  {
-   "titre": "WBD",
-   "actif": "Warner Bros. Discovery, Inc. - Series A Common Stock",
-   "type_actif": "ST",
-   "proprietaire": "JT",
-   "sens": "Vente",
-   "date_transaction": "2026-10-07",
-   "date_notification": "2026-10-12",
-   "tranche": "$1,001 - $15,000",
-   "elu": "Hon. David Kustoff",
-   "circonscription": "TN08",
-   "depose_le": "2026-11-09",
-   "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20024921.pdf"
   }
  ],
- "updated": "2026-12-24T14:14:58Z",
- "last_attempt": "2026-12-24T14:14:58Z",
+ "updated": "2026-12-25T14:11:36Z",
+ "last_attempt": "2026-12-25T14:11:36Z",
  "last_error": null
 }
