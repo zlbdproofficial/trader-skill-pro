@@ -8,8 +8,8 @@
    "type": "eco",
    "ticker": null,
    "url": "https://www.federalreserve.gov/feeds/press_all.xml",
-   "updated": "2026-12-30T12:15:07Z",
-   "last_attempt": "2026-12-30T12:15:07Z",
+   "updated": "2026-12-30T12:18:52Z",
+   "last_attempt": "2026-12-30T12:18:52Z",
    "erreur": null,
    "nb": 15
   },
@@ -19,8 +19,8 @@
    "type": "eco",
    "ticker": null,
    "url": "https://www.ecb.europa.eu/rss/press.html",
-   "updated": "2026-12-30T12:15:07Z",
-   "last_attempt": "2026-12-30T12:15:07Z",
+   "updated": "2026-12-30T12:18:52Z",
+   "last_attempt": "2026-12-30T12:18:52Z",
    "erreur": null,
    "nb": 15
   },
@@ -30,8 +30,8 @@
    "type": "eco",
    "ticker": null,
    "url": "https://apps.bea.gov/rss/rss.xml",
-   "updated": "2026-12-30T12:15:08Z",
-   "last_attempt": "2026-12-30T12:15:08Z",
+   "updated": "2026-12-30T12:18:53Z",
+   "last_attempt": "2026-12-30T12:18:53Z",
    "erreur": null,
    "nb": 9
   },
@@ -41,8 +41,8 @@
    "type": "eco",
    "ticker": null,
    "url": "https://www.eia.gov/rss/press_rss.xml",
-   "updated": "2026-12-30T12:15:08Z",
-   "last_attempt": "2026-12-30T12:15:08Z",
+   "updated": "2026-12-30T12:18:53Z",
+   "last_attempt": "2026-12-30T12:18:53Z",
    "erreur": null,
    "nb": 2
   },
@@ -52,8 +52,8 @@
    "type": "societe",
    "ticker": "AAPL",
    "url": "https://www.apple.com/newsroom/rss-feed.rss",
-   "updated": "2026-12-30T12:15:09Z",
-   "last_attempt": "2026-12-30T12:15:09Z",
+   "updated": "2026-12-30T12:18:53Z",
+   "last_attempt": "2026-12-30T12:18:53Z",
    "erreur": null,
    "nb": 15
   },
@@ -63,8 +63,8 @@
    "type": "societe",
    "ticker": "NVDA",
    "url": "https://nvidianews.nvidia.com/releases.xml",
-   "updated": "2026-12-30T12:15:09Z",
-   "last_attempt": "2026-12-30T12:15:09Z",
+   "updated": "2026-12-30T12:18:54Z",
+   "last_attempt": "2026-12-30T12:18:54Z",
    "erreur": null,
    "nb": 15
   },
@@ -74,8 +74,8 @@
    "type": "societe",
    "ticker": "MSFT",
    "url": "https://news.microsoft.com/source/feed/",
-   "updated": "2026-12-30T12:15:09Z",
-   "last_attempt": "2026-12-30T12:15:09Z",
+   "updated": "2026-12-30T12:18:54Z",
+   "last_attempt": "2026-12-30T12:18:54Z",
    "erreur": null,
    "nb": 10
   },
@@ -85,8 +85,8 @@
    "type": "societe",
    "ticker": "GOOGL",
    "url": "https://blog.google/rss/",
-   "updated": "2026-12-30T12:15:10Z",
-   "last_attempt": "2026-12-30T12:15:10Z",
+   "updated": "2026-12-30T12:18:55Z",
+   "last_attempt": "2026-12-30T12:18:55Z",
    "erreur": null,
    "nb": 15
   },
@@ -96,8 +96,8 @@
    "type": "societe",
    "ticker": "META",
    "url": "https://about.fb.com/news/feed/",
-   "updated": "2026-12-30T12:15:10Z",
-   "last_attempt": "2026-12-30T12:15:10Z",
+   "updated": "2026-12-30T12:18:55Z",
+   "last_attempt": "2026-12-30T12:18:55Z",
    "erreur": null,
    "nb": 10
   },
@@ -107,8 +107,8 @@
    "type": "societe",
    "ticker": "AMD",
    "url": "https://ir.amd.com/news-events/press-releases/rss",
-   "updated": "2026-12-30T12:15:11Z",
-   "last_attempt": "2026-12-30T12:15:11Z",
+   "updated": "2026-12-30T12:18:56Z",
+   "last_attempt": "2026-12-30T12:18:56Z",
    "erreur": null,
    "nb": 7
   },
@@ -118,8 +118,8 @@
    "type": "societe",
    "ticker": "KO",
    "url": "https://investors.coca-colacompany.com/news-events/press-releases/rss",
-   "updated": "2026-12-30T12:15:11Z",
-   "last_attempt": "2026-12-30T12:15:11Z",
+   "updated": "2026-12-30T12:18:56Z",
+   "last_attempt": "2026-12-30T12:18:56Z",
    "erreur": null,
    "nb": 5
   },
@@ -129,8 +129,8 @@
    "type": "societe",
    "ticker": null,
    "url": "https://www.sec.gov/edgar/search/",
-   "updated": "2026-12-30T12:15:12Z",
-   "last_attempt": "2026-12-30T12:15:12Z",
+   "updated": "2026-12-30T12:18:57Z",
+   "last_attempt": "2026-12-30T12:18:57Z",
    "erreur": null,
    "nb": 25
   }
@@ -1138,7 +1138,7 @@
    "lien": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000024/0000320193-26-000024-index.htm"
   }
  ],
- "updated": "2026-12-30T12:15:13Z",
- "last_attempt": "2026-12-30T12:15:13Z",
+ "updated": "2026-12-30T12:18:58Z",
+ "last_attempt": "2026-12-30T12:18:58Z",
  "last_error": null
 }
