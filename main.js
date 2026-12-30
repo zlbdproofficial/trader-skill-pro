@@ -117,6 +117,7 @@ A["al-bell"] = el => { S.bell = el.checked; save(); };
 /* --- 11 Rééquilibrage --- */
 A["rb-save"] = () => { const b = pnum(val("rb-b")); if (!(b >= 0 && b < 100)) return toast("Seuil entre 0 et 99"); S.rebal.band = b; save(); redraw(); };
 A["rb-send"] = () => { const L = drift().filter(r => r.out).map(r => { const p = r.p ?? priceOf(r.s), amt = Math.abs(r.usdT), side = r.usdT > 0 ? "BUY" : "SELL"; return mkOrder(r.s, side, amt, "rebalance", p); }); setOrders("rebalance", L); go("tools", "risk"); toast(L.length + " ordre(s) envoyé(s) au contrôle de risque"); };
+A["nw-s"] = el => { S.news.scope = el.dataset.k; save(); redraw(); };
 A["nw-h"] = el => { S.news.hours = +el.value; save(); redraw(); };
 
 /* --- Opportunités --- */

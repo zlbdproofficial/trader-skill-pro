@@ -40,7 +40,7 @@ const defaults = () => ({
   paper: { start: 10000, cash: 10000, pos: [], journal: [] },
   limits: { budget: 10000, buffer: 10, cap: 25, maxOrder: 20, blocked: "", riskPct: 1 },
   pelosi: [], metrics: [], rules: { minGrowth: 5, minMargin: 10, maxPE: 35, minEPS: 0 },
-  lots: [], alerts: [], copy: { filer: "", cur: "", prev: "" }, rebal: { band: 5 }, news: { hours: 24 }, opps: opDefaults(),
+  lots: [], alerts: [], copy: { filer: "", cur: "", prev: "" }, rebal: { band: 5 }, news: { hours: 168, scope: "all" }, opps: opDefaults(),
   an: { s: "AAPL", iv: "1day" }
 });
 function loadState() {
@@ -211,12 +211,13 @@ const lastPx = s => TS.q[s] ? TS.q[s].p : null;
 
 /* ---------- Données automatiques (v1.2) ----------
    data/*.json du même site, mis à jour 1 fois par jour par GitHub Actions depuis les sources officielles
-   (SEC, Clerk de la Chambre). Aucune clé. Si un fichier manque, échoue ou a plus de 3 jours : avertissement,
+   (SEC, Clerk de la Chambre, flux de presse officiels). Aucune clé. Si un fichier manque, échoue ou a plus de 3 jours : avertissement,
    et la saisie manuelle reste disponible. */
 TS.auto = {};
 const AUTO = {
   copycat: { f: "copycat.json", src: "SEC EDGAR (13F-HR)", has: d => d.gerants && d.gerants.length },
   pelosi: { f: "congres.json", src: "Clerk de la Chambre (PTR)", has: d => d.declarations && d.declarations.length },
+  news: { f: "actualites.json", src: "flux officiels", alt: "Les liens manuels ci-dessous restent disponibles.", has: d => d.articles && d.articles.length },
   analyst: { f: "analyste.json", src: "SEC XBRL (10-Q / 10-K)", has: d => d.societes && d.societes.length }
 };
 async function loadAuto() {
@@ -241,8 +242,8 @@ function autoState(k) {
 const autoOn = k => { const s = autoState(k); return s.ok && s.fresh; };
 function autoBanner(k) {
   const s = autoState(k), src = AUTO[k].src;
-  if (!s.ok) return `<div class="notice">${esc(s.msg)} La saisie manuelle ci-dessous reste disponible.</div>`;
+  if (!s.ok) return `<div class="notice">${esc(s.msg)} ${AUTO[k].alt || "La saisie manuelle ci-dessous reste disponible."}</div>`;
   const fail = s.d.last_error ? `<div class="tiny">Dernière tentative ${frDate(s.d.last_attempt)} : ${esc(s.d.last_error)}</div>` : "";
-  if (!s.fresh) return `<div class="notice">Source : ${esc(src)} — mis à jour le ${frDate(s.d.updated)}, il y a ${Math.floor(s.age)} jours (plus de 3 jours). Vérifie la source officielle ; la saisie manuelle reste disponible.${fail}</div>`;
+  if (!s.fresh) return `<div class="notice">Source : ${esc(src)} — mis à jour le ${frDate(s.d.updated)}, il y a ${Math.floor(s.age)} jours (plus de 3 jours). Vérifie la source officielle. ${AUTO[k].alt || "La saisie manuelle reste disponible."}${fail}</div>`;
   return `<div class="notice ok">Source : ${esc(src)} — mis à jour le ${frDate(s.d.updated)}${fail}</div>`;
 }

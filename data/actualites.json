@@ -1,0 +1,969 @@
+{
+ "source": "Flux officiels (Fed, BCE, BEA, EIA, sociétés) et dépôts 8-K de la SEC",
+ "note": "Titres dans la langue de la source, avec le lien officiel. Un communiqué d'entreprise est écrit par l'entreprise elle-même : ce n'est pas une analyse indépendante.",
+ "sources": [
+  {
+   "id": "fed",
+   "nom": "Réserve fédérale (Fed)",
+   "type": "eco",
+   "ticker": null,
+   "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+   "updated": "2026-12-30T12:01:17Z",
+   "last_attempt": "2026-12-30T12:01:17Z",
+   "erreur": null,
+   "nb": 15
+  },
+  {
+   "id": "bce",
+   "nom": "Banque centrale européenne (BCE)",
+   "type": "eco",
+   "ticker": null,
+   "url": "https://www.ecb.europa.eu/rss/press.html",
+   "updated": "2026-12-30T12:01:18Z",
+   "last_attempt": "2026-12-30T12:01:18Z",
+   "erreur": null,
+   "nb": 15
+  },
+  {
+   "id": "bea",
+   "nom": "BEA (PIB et revenus, États-Unis)",
+   "type": "eco",
+   "ticker": null,
+   "url": "https://apps.bea.gov/rss/rss.xml",
+   "updated": "2026-12-30T12:01:18Z",
+   "last_attempt": "2026-12-30T12:01:18Z",
+   "erreur": null,
+   "nb": 9
+  },
+  {
+   "id": "eia",
+   "nom": "EIA (énergie, États-Unis)",
+   "type": "eco",
+   "ticker": null,
+   "url": "https://www.eia.gov/rss/press_rss.xml",
+   "updated": "2026-12-30T12:01:19Z",
+   "last_attempt": "2026-12-30T12:01:19Z",
+   "erreur": null,
+   "nb": 2
+  },
+  {
+   "id": "aapl",
+   "nom": "Apple Newsroom",
+   "type": "societe",
+   "ticker": "AAPL",
+   "url": "https://www.apple.com/newsroom/rss-feed.rss",
+   "updated": "2026-12-30T12:01:20Z",
+   "last_attempt": "2026-12-30T12:01:20Z",
+   "erreur": null,
+   "nb": 15
+  },
+  {
+   "id": "nvda",
+   "nom": "NVIDIA Newsroom",
+   "type": "societe",
+   "ticker": "NVDA",
+   "url": "https://nvidianews.nvidia.com/releases.xml",
+   "updated": "2026-12-30T12:01:20Z",
+   "last_attempt": "2026-12-30T12:01:20Z",
+   "erreur": null,
+   "nb": 15
+  },
+  {
+   "id": "msft",
+   "nom": "Microsoft Source",
+   "type": "societe",
+   "ticker": "MSFT",
+   "url": "https://news.microsoft.com/source/feed/",
+   "updated": "2026-12-30T12:01:21Z",
+   "last_attempt": "2026-12-30T12:01:21Z",
+   "erreur": null,
+   "nb": 10
+  },
+  {
+   "id": "googl",
+   "nom": "Google, The Keyword",
+   "type": "societe",
+   "ticker": "GOOGL",
+   "url": "https://blog.google/rss/",
+   "updated": "2026-12-30T12:01:21Z",
+   "last_attempt": "2026-12-30T12:01:21Z",
+   "erreur": null,
+   "nb": 15
+  },
+  {
+   "id": "meta",
+   "nom": "Meta Newsroom",
+   "type": "societe",
+   "ticker": "META",
+   "url": "https://about.fb.com/news/feed/",
+   "updated": "2026-12-30T12:01:22Z",
+   "last_attempt": "2026-12-30T12:01:22Z",
+   "erreur": null,
+   "nb": 10
+  },
+  {
+   "id": "amd",
+   "nom": "AMD, relations investisseurs",
+   "type": "societe",
+   "ticker": "AMD",
+   "url": "https://ir.amd.com/news-events/press-releases/rss",
+   "updated": "2026-12-30T12:01:22Z",
+   "last_attempt": "2026-12-30T12:01:22Z",
+   "erreur": null,
+   "nb": 7
+  },
+  {
+   "id": "ko",
+   "nom": "Coca-Cola, relations investisseurs",
+   "type": "societe",
+   "ticker": "KO",
+   "url": "https://investors.coca-colacompany.com/news-events/press-releases/rss",
+   "updated": "2026-12-30T12:01:23Z",
+   "last_attempt": "2026-12-30T12:01:23Z",
+   "erreur": null,
+   "nb": 5
+  },
+  {
+   "id": "sec8k",
+   "nom": "SEC EDGAR (dépôts 8-K)",
+   "type": "societe",
+   "ticker": null,
+   "url": "https://www.sec.gov/edgar/search/",
+   "updated": null,
+   "last_attempt": "2026-12-30T12:01:27Z",
+   "erreur": "HTTP 403 on https://www.sec.gov/files/company_tickers.json (accès refusé par la SEC, secret SEC_CONTACT non configuré)",
+   "nb": 0
+  }
+ ],
+ "articles": [
+  {
+   "source": "msft",
+   "ticker": "MSFT",
+   "titre": "The people and traditions that give XBOX Studios their personalities",
+   "lien": "https://news.xbox.com/en-us/2026/12/29/behind-closed-doors-the-unique-personalities-of-xbox-studios/",
+   "date": "2026-12-29T20:24:44Z"
+  },
+  {
+   "source": "fed",
+   "ticker": null,
+   "titre": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+   "lien": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+   "date": "2026-12-29T19:00:00Z"
+  },
+  {
+   "source": "googl",
+   "ticker": "GOOGL",
+   "titre": "60 of our biggest announcements in 2026",
+   "lien": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+   "date": "2026-12-29T15:00:00Z"
+  },
+  {
+   "source": "googl",
+   "ticker": "GOOGL",
+   "titre": "The latest AI news we announced in December 2026",
+   "lien": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+   "date": "2026-12-29T15:00:00Z"
+  },
+  {
+   "source": "googl",
+   "ticker": "GOOGL",
+   "titre": "Unauthorized exfiltration from a testing environment",
+   "lien": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+   "date": "2026-12-29T14:00:00Z"
+  },
+  {
+   "source": "msft",
+   "ticker": "MSFT",
+   "titre": "Microsoft researchers test whether AI coding agents can reject unnecessary advice",
+   "lien": "https://commandline.microsoft.com/software-factory-experiment-learning-loop-vs-conversation-loop/",
+   "date": "2026-12-28T19:51:28Z"
+  },
+  {
+   "source": "googl",
+   "ticker": "GOOGL",
+   "titre": "6 ways to stick to your 2027 resolutions with Search",
+   "lien": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+   "date": "2026-12-28T16:00:00Z"
+  },
+  {
+   "source": "bce",
+   "ticker": null,
+   "titre": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
+   "lien": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
+   "date": "2026-12-24T07:00:00Z"
+  },
+  {
+   "source": "bea",
+   "ticker": null,
+   "titre": "Personal Income and Outlays, November 2026",
+   "lien": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+   "date": "2026-12-23T13:30:00Z"
+  },
+  {
+   "source": "bea",
+   "ticker": null,
+   "titre": "GDP, (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026",
+   "lien": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+   "date": "2026-12-23T13:30:00Z"
+  },
+  {
+   "source": "googl",
+   "ticker": "GOOGL",
+   "titre": "How we’re partnering with Japan’s creative community to build AI responsibly",
+   "lien": "https://blog.google/company-news/inside-google/around-the-globe/google-asia/japan-creative-community-ai-responsible-2026/",
+   "date": "2026-12-23T02:00:00Z"
+  },
+  {
+   "source": "msft",
+   "ticker": "MSFT",
+   "titre": "Simple tools, endless imagination: The creations that surprised game makers",
+   "lien": "https://news.xbox.com/en-us/2026/12/22/simple-tools-impossible-creations/",
+   "date": "2026-12-22T21:52:57Z"
+  },
+  {
+   "source": "googl",
+   "ticker": "GOOGL",
+   "titre": "How we got Gemini back to the frontier",
+   "lien": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+   "date": "2026-12-22T19:20:00Z"
+  },
+  {
+   "source": "googl",
+   "ticker": "GOOGL",
+   "titre": "GM is building its new in-car OnStar assistant with Google Cloud and Gemini",
+   "lien": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/",
+   "date": "2026-12-22T16:00:00Z"
+  },
+  {
+   "source": "googl",
+   "ticker": "GOOGL",
+   "titre": "Bringing real-time security oversight to AI agents",
+   "lien": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/",
+   "date": "2026-12-22T14:30:00Z"
+  },
+  {
+   "source": "fed",
+   "ticker": null,
+   "titre": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+   "lien": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+   "date": "2026-12-21T21:00:00Z"
+  },
+  {
+   "source": "meta",
+   "ticker": "META",
+   "titre": "Muse Network: Connect Your Muses and Get More Done Together",
+   "lien": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+   "date": "2026-12-21T20:20:58Z"
+  },
+  {
+   "source": "googl",
+   "ticker": "GOOGL",
+   "titre": "Spot market shifts faster with Google Trends in Ask Advisor.",
+   "lien": "https://blog.google/products/marketingplatform/analytics/google-trends-ask-advisor/",
+   "date": "2026-12-21T17:00:00Z"
+  },
+  {
+   "source": "googl",
+   "ticker": "GOOGL",
+   "titre": "70 of our most helpful tips and prompts of 2026",
+   "lien": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+   "date": "2026-12-21T16:00:00Z"
+  },
+  {
+   "source": "msft",
+   "ticker": "MSFT",
+   "titre": "Meet GPT-Ada, an AI model designed to keep working on tough problems",
+   "lien": "https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/",
+   "date": "2026-12-21T15:55:46Z"
+  },
+  {
+   "source": "bce",
+   "ticker": null,
+   "titre": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+   "lien": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
+   "date": "2026-12-21T11:00:00Z"
+  },
+  {
+   "source": "bce",
+   "ticker": null,
+   "titre": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
+   "lien": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html",
+   "date": "2026-12-21T11:00:00Z"
+  },
+  {
+   "source": "bce",
+   "ticker": null,
+   "titre": "Philip R. Lane: The December 2026 monetary policy decision",
+   "lien": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
+   "date": "2026-12-21T00:00:00Z"
+  },
+  {
+   "source": "meta",
+   "ticker": "META",
+   "titre": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
+   "lien": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/",
+   "date": "2026-12-18T20:00:47Z"
+  },
+  {
+   "source": "msft",
+   "ticker": "MSFT",
+   "titre": "Strengthening security through modernization",
+   "lien": "https://azure.microsoft.com/en-us/blog/strengthening-security-through-modernization/",
+   "date": "2026-12-18T16:43:00Z"
+  },
+  {
+   "source": "googl",
+   "ticker": "GOOGL",
+   "titre": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+   "lien": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+   "date": "2026-12-18T16:00:00Z"
+  },
+  {
+   "source": "googl",
+   "ticker": "GOOGL",
+   "titre": "Introducing Gemini Helium",
+   "lien": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "date": "2026-12-18T16:00:00Z"
+  },
+  {
+   "source": "msft",
+   "ticker": "MSFT",
+   "titre": "3.5 ounces of fun: The making of the XBOX Nano Controller",
+   "lien": "https://news.xbox.com/en-us/2026/12/18/xbox-nano-controller-making-of/",
+   "date": "2026-12-18T15:27:04Z"
+  },
+  {
+   "source": "bce",
+   "ticker": null,
+   "titre": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+   "lien": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
+   "date": "2026-12-18T14:00:00Z"
+  },
+  {
+   "source": "bea",
+   "ticker": null,
+   "titre": "U.S. International Transactions and Investment Position, 3rd Quarter 2026",
+   "lien": "https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026",
+   "date": "2026-12-18T13:30:00Z"
+  },
+  {
+   "source": "bce",
+   "ticker": null,
+   "titre": "ECB wage tracker at 2.7% in 2027",
+   "lien": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
+   "date": "2026-12-18T09:00:00Z"
+  },
+  {
+   "source": "fed",
+   "ticker": null,
+   "titre": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+   "lien": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+   "date": "2026-12-17T20:30:00Z"
+  },
+  {
+   "source": "msft",
+   "ticker": "MSFT",
+   "titre": "When propaganda becomes entertainment: How AI is changing foreign influence operations",
+   "lien": "https://blogs.microsoft.com/on-the-issues/2026/12/17/when-propaganda-becomes-entertainment-how-ai-is-changing-foreign-influence-operations/",
+   "date": "2026-12-17T20:02:21Z"
+  },
+  {
+   "source": "googl",
+   "ticker": "GOOGL",
+   "titre": "Here’s how we help cities time traffic lights to cut emissions.",
+   "lien": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-ask-a-scientist-video/",
+   "date": "2026-12-17T17:00:00Z"
+  },
+  {
+   "source": "googl",
+   "ticker": "GOOGL",
+   "titre": "Google.org supports pediatric literacy in Georgia.",
+   "lien": "https://blog.google/company-news/outreach-and-initiatives/google-org/wellstar-small-talk-georgia-literacy/",
+   "date": "2026-12-17T17:00:00Z"
+  },
+  {
+   "source": "googl",
+   "ticker": "GOOGL",
+   "titre": "Inside our project to curb stop-and-go traffic",
+   "lien": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-traffic-reduction/",
+   "date": "2026-12-17T17:00:00Z"
+  },
+  {
+   "source": "fed",
+   "ticker": null,
+   "titre": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+   "lien": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+   "date": "2026-12-17T16:00:00Z"
+  },
+  {
+   "source": "fed",
+   "ticker": null,
+   "titre": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+   "lien": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+   "date": "2026-12-17T16:00:00Z"
+  },
+  {
+   "source": "aapl",
+   "ticker": "AAPL",
+   "titre": "Watch the 2026 MLS Cup live on Apple TV",
+   "lien": "https://www.apple.com/newsroom/2026/12/watch-the-2026-mls-cup-live-on-apple-tv/",
+   "date": "2026-12-17T14:59:13Z"
+  },
+  {
+   "source": "bce",
+   "ticker": null,
+   "titre": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
+   "lien": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+   "date": "2026-12-17T14:00:00Z"
+  },
+  {
+   "source": "bce",
+   "ticker": null,
+   "titre": "Monetary policy decisions",
+   "lien": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+   "date": "2026-12-17T13:15:00Z"
+  },
+  {
+   "source": "msft",
+   "ticker": "MSFT",
+   "titre": "Five concerns about AI and work, and what the evidence shows so far",
+   "lien": "https://microsoft.github.io/nfw-reader/posts/five-concerns-ai-work",
+   "date": "2026-12-17T00:15:00Z"
+  },
+  {
+   "source": "msft",
+   "ticker": "MSFT",
+   "titre": "How to customize an XBOX controller, from colors to engraving‌",
+   "lien": "https://news.xbox.com/en-us/2026/12/16/xbox-design-lab-how-to-build-controller-2026/",
+   "date": "2026-12-16T19:48:39Z"
+  },
+  {
+   "source": "aapl",
+   "ticker": "AAPL",
+   "titre": "Micron and Apple expand partnership with American-made memory",
+   "lien": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+   "date": "2026-12-16T14:15:02Z"
+  },
+  {
+   "source": "aapl",
+   "ticker": "AAPL",
+   "titre": "Apple Home Collection available starting today",
+   "lien": "https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/",
+   "date": "2026-12-16T13:59:05Z"
+  },
+  {
+   "source": "meta",
+   "ticker": "META",
+   "titre": "Introducing the Strongest Standard for Teens on Instagram and Facebook — And Asking Our Peers to Join Us",
+   "lien": "https://about.fb.com/news/2026/12/introducing-strongest-standard-teens-instagram-and-facebook/",
+   "date": "2026-12-16T13:30:06Z"
+  },
+  {
+   "source": "meta",
+   "ticker": "META",
+   "titre": "Disrupting the Connectivity Behind Myanmar-Based Scam Centers",
+   "lien": "https://about.fb.com/news/2026/12/disrupting-the-connectivity-behind-myanmar-based-scam-center/",
+   "date": "2026-12-16T11:00:12Z"
+  },
+  {
+   "source": "meta",
+   "ticker": "META",
+   "titre": "Tell Your Story With New Muse Image and Video Features",
+   "lien": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+   "date": "2026-12-16T10:00:38Z"
+  },
+  {
+   "source": "meta",
+   "ticker": "META",
+   "titre": "Muse is Now in India and Connects People with the Brands they Love and Use Daily",
+   "lien": "https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily/",
+   "date": "2026-12-16T05:24:13Z"
+  },
+  {
+   "source": "meta",
+   "ticker": "META",
+   "titre": "Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone",
+   "lien": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/",
+   "date": "2026-12-16T05:16:27Z"
+  },
+  {
+   "source": "msft",
+   "ticker": "MSFT",
+   "titre": "Giving an XBOX this holiday? Here’s how to set up a safer experience for your kids",
+   "lien": "https://news.xbox.com/en-us/2026/12/15/xbox-family-settings-holiday-2026/",
+   "date": "2026-12-15T21:45:00Z"
+  },
+  {
+   "source": "aapl",
+   "ticker": "AAPL",
+   "titre": "Apple Music introduces Selfie Sing",
+   "lien": "https://www.apple.com/newsroom/2026/12/apple-music-introduces-selfie-sing/",
+   "date": "2026-12-15T14:59:07Z"
+  },
+  {
+   "source": "aapl",
+   "ticker": "AAPL",
+   "titre": "Apple begins Mac mini final assembly in Houston",
+   "lien": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
+   "date": "2026-12-15T12:00:05Z"
+  },
+  {
+   "source": "meta",
+   "ticker": "META",
+   "titre": "Meta’s ‘Scam se Bacho’ Goes Musical as Adnan Sami Takes On Adnan Scammy",
+   "lien": "https://about.fb.com/news/2026/12/metas-scam-se-bacho-goes-musical-as-adnan-sami-takes-on-adnan-scammy/",
+   "date": "2026-12-15T11:50:31Z"
+  },
+  {
+   "source": "aapl",
+   "ticker": "AAPL",
+   "titre": "Apple expands Siri AI to be even more helpful with 27.3 software updates",
+   "lien": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
+   "date": "2026-12-14T18:17:32Z"
+  },
+  {
+   "source": "aapl",
+   "ticker": "AAPL",
+   "titre": "10 things to try with Siri AI",
+   "lien": "https://www.apple.com/newsroom/2026/12/things-to-try-with-siri-ai/",
+   "date": "2026-12-14T18:16:52Z"
+  },
+  {
+   "source": "aapl",
+   "ticker": "AAPL",
+   "titre": "The redesigned Apple Health app is now available",
+   "lien": "https://www.apple.com/newsroom/2026/12/the-redesigned-apple-health-app-is-now-available/",
+   "date": "2026-12-14T18:16:05Z"
+  },
+  {
+   "source": "nvda",
+   "ticker": "NVDA",
+   "titre": "What Should Companies Invest in When AI Models Keep Getting Better?",
+   "lien": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+   "date": "2026-12-14T17:00:57Z"
+  },
+  {
+   "source": "bce",
+   "ticker": null,
+   "titre": "ECB selects design for new euro banknotes",
+   "lien": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
+   "date": "2026-12-14T16:40:00Z"
+  },
+  {
+   "source": "bce",
+   "ticker": null,
+   "titre": "ECB adopts opinions on appointment of its future President and two Executive Board members",
+   "lien": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
+   "date": "2026-12-14T15:00:00Z"
+  },
+  {
+   "source": "fed",
+   "ticker": null,
+   "titre": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+   "lien": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+   "date": "2026-12-11T16:00:00Z"
+  },
+  {
+   "source": "fed",
+   "ticker": null,
+   "titre": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+   "lien": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+   "date": "2026-12-10T16:45:00Z"
+  },
+  {
+   "source": "meta",
+   "ticker": "META",
+   "titre": "Less busywork, more room to grow: Muse for Small Business launches in Australia",
+   "lien": "https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/",
+   "date": "2026-12-10T16:00:49Z"
+  },
+  {
+   "source": "bea",
+   "ticker": null,
+   "titre": "Real Personal Consumption Expenditures by State and Real Personal Income by State, 2025",
+   "lien": "https://www.bea.gov/news/2026/real-personal-consumption-expenditures-state-and-real-personal-income-state-2025",
+   "date": "2026-12-10T13:30:00Z"
+  },
+  {
+   "source": "meta",
+   "ticker": "META",
+   "titre": "Instagram Launches a Real-Time Microdrama, Celebrating the Connections Behind Creative Collaboration",
+   "lien": "https://about.fb.com/news/2026/12/instagram-launches-a-real-time-microdrama-celebrating-the-connections-behind-creative-collaboration/",
+   "date": "2026-12-10T13:03:47Z"
+  },
+  {
+   "source": "bce",
+   "ticker": null,
+   "titre": "Frank Elderson: Interview with Milano Finanza",
+   "lien": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
+   "date": "2026-12-10T07:00:00Z"
+  },
+  {
+   "source": "ko",
+   "ticker": "KO",
+   "titre": "Board of Directors of The Coca-Cola Company Elects New Officer",
+   "lien": "https://investors.coca-colacompany.com/news-events/press-releases/detail/1181/board-of-directors-of-the-coca-cola-company-elects-new-officer",
+   "date": "2026-12-09T20:15:00Z"
+  },
+  {
+   "source": "ko",
+   "ticker": "KO",
+   "titre": "Howard G. Buffett to Rejoin Board of Directors of The Coca-Cola Company",
+   "lien": "https://investors.coca-colacompany.com/news-events/press-releases/detail/1180/howard-g-buffett-to-rejoin-board-of-directors-of-the-coca-cola-company",
+   "date": "2026-12-09T19:15:00Z"
+  },
+  {
+   "source": "fed",
+   "ticker": null,
+   "titre": "Federal Reserve issues FOMC statement",
+   "lien": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "date": "2026-12-09T19:00:00Z"
+  },
+  {
+   "source": "fed",
+   "ticker": null,
+   "titre": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+   "lien": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+   "date": "2026-12-09T19:00:00Z"
+  },
+  {
+   "source": "bce",
+   "ticker": null,
+   "titre": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
+   "lien": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
+   "date": "2026-12-09T17:30:00Z"
+  },
+  {
+   "source": "amd",
+   "ticker": "AMD",
+   "titre": "AMD Announces Executive Appointments and Leadership Transitions to Support Next Phase of Growth",
+   "lien": "https://ir.amd.com/news-events/press-releases/detail/1309/amd-announces-executive-appointments-and-leadership-transitions-to-support-next-phase-of-growth",
+   "date": "2026-12-08T21:05:00Z"
+  },
+  {
+   "source": "eia",
+   "ticker": null,
+   "titre": "EIA sees global oil stocks increasing amidst shifting dynamics for global oil trade",
+   "lien": "https://www.eia.gov/pressroom/releases/press595.php",
+   "date": "2026-12-08T17:00:00Z"
+  },
+  {
+   "source": "nvda",
+   "ticker": "NVDA",
+   "titre": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+   "lien": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+   "date": "2026-12-08T16:12:03Z"
+  },
+  {
+   "source": "aapl",
+   "ticker": "AAPL",
+   "titre": "Apple Arcade unwraps a festive holiday surprise for Sneaky Sasquatch",
+   "lien": "https://www.apple.com/newsroom/2026/12/apple-arcade-unwraps-a-festive-holiday-surprise-for-sneaky-sasquatch/",
+   "date": "2026-12-08T14:59:21Z"
+  },
+  {
+   "source": "bea",
+   "ticker": null,
+   "titre": "U.S. International Trade in Goods and Services, October 2026",
+   "lien": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
+   "date": "2026-12-08T13:30:00Z"
+  },
+  {
+   "source": "bce",
+   "ticker": null,
+   "titre": "Philip R. Lane: Interview with Le Monde",
+   "lien": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
+   "date": "2026-12-08T07:30:00Z"
+  },
+  {
+   "source": "nvda",
+   "ticker": "NVDA",
+   "titre": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+   "lien": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+   "date": "2026-12-07T23:05:46Z"
+  },
+  {
+   "source": "nvda",
+   "ticker": "NVDA",
+   "titre": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+   "lien": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+   "date": "2026-12-07T22:09:17Z"
+  },
+  {
+   "source": "fed",
+   "ticker": null,
+   "titre": "Federal Reserve Board announces approval of application by First Bancorp",
+   "lien": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+   "date": "2026-12-04T21:30:00Z"
+  },
+  {
+   "source": "bce",
+   "ticker": null,
+   "titre": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
+   "lien": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
+   "date": "2026-12-04T13:00:00Z"
+  },
+  {
+   "source": "bce",
+   "ticker": null,
+   "titre": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
+   "lien": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+   "date": "2026-12-04T08:15:00Z"
+  },
+  {
+   "source": "nvda",
+   "ticker": "NVDA",
+   "titre": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+   "lien": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+   "date": "2026-12-03T23:53:06Z"
+  },
+  {
+   "source": "nvda",
+   "ticker": "NVDA",
+   "titre": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+   "lien": "https://blogs.nvidia.com/blog/grid-data-centers/",
+   "date": "2026-12-03T23:41:53Z"
+  },
+  {
+   "source": "nvda",
+   "ticker": "NVDA",
+   "titre": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+   "lien": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+   "date": "2026-12-03T17:43:50Z"
+  },
+  {
+   "source": "nvda",
+   "ticker": "NVDA",
+   "titre": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+   "lien": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+   "date": "2026-12-03T16:00:33Z"
+  },
+  {
+   "source": "aapl",
+   "ticker": "AAPL",
+   "titre": "Apple reveals the winners of the 2026 App Store Awards",
+   "lien": "https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/",
+   "date": "2026-12-03T13:59:23Z"
+  },
+  {
+   "source": "nvda",
+   "ticker": "NVDA",
+   "titre": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+   "lien": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+   "date": "2026-12-02T21:58:18Z"
+  },
+  {
+   "source": "nvda",
+   "ticker": "NVDA",
+   "titre": "Jensen Huang Joins Agent Safety Panel at GTC Washington, DC",
+   "lien": "https://blogs.nvidia.com/blog/jensen-huang-agent-safety-panel-gtc-dc/",
+   "date": "2026-12-02T19:50:00Z"
+  },
+  {
+   "source": "bea",
+   "ticker": null,
+   "titre": "GDP by County and Personal Income by County, 2025",
+   "lien": "https://www.bea.gov/news/2026/gdp-county-and-personal-income-county-2025",
+   "date": "2026-12-02T13:30:00Z"
+  },
+  {
+   "source": "amd",
+   "ticker": "AMD",
+   "titre": "AMD and HPE Accelerate AI Deployment and Enterprise Modernization for Customers",
+   "lien": "https://ir.amd.com/news-events/press-releases/detail/1308/amd-and-hpe-accelerate-ai-deployment-and-enterprise-modernization-for-customers",
+   "date": "2026-12-02T09:00:00Z"
+  },
+  {
+   "source": "nvda",
+   "ticker": "NVDA",
+   "titre": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+   "lien": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+   "date": "2026-12-02T01:19:00Z"
+  },
+  {
+   "source": "nvda",
+   "ticker": "NVDA",
+   "titre": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+   "lien": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+   "date": "2026-12-01T23:13:57Z"
+  },
+  {
+   "source": "nvda",
+   "ticker": "NVDA",
+   "titre": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+   "lien": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+   "date": "2026-12-01T22:23:50Z"
+  },
+  {
+   "source": "nvda",
+   "ticker": "NVDA",
+   "titre": "NVIDIA’s Ian Buck: America’s SI Factories Are Being Built at Home, and Headed to Orbit",
+   "lien": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+   "date": "2026-12-01T22:12:59Z"
+  },
+  {
+   "source": "fed",
+   "ticker": null,
+   "titre": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+   "lien": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+   "date": "2026-12-01T21:00:00Z"
+  },
+  {
+   "source": "nvda",
+   "ticker": "NVDA",
+   "titre": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+   "lien": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+   "date": "2026-12-01T18:00:22Z"
+  },
+  {
+   "source": "aapl",
+   "ticker": "AAPL",
+   "titre": "Apple Podcasts reveals the top shows of 2026 and introduces Replay",
+   "lien": "https://www.apple.com/newsroom/2026/11/apple-podcasts-reveals-the-top-shows-of-2026-and-introduces-replay/",
+   "date": "2026-11-30T15:59:04Z"
+  },
+  {
+   "source": "aapl",
+   "ticker": "AAPL",
+   "titre": "Apple Music Replay launches redesigned highlight reel and all-time view",
+   "lien": "https://www.apple.com/newsroom/2026/11/apple-music-replay-launches-redesigned-highlight-reel-and-all-time-view/",
+   "date": "2026-11-30T15:29:05Z"
+  },
+  {
+   "source": "aapl",
+   "ticker": "AAPL",
+   "titre": "Apple partnerships expand access to news content in Siri AI responses",
+   "lien": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
+   "date": "2026-11-30T13:59:02Z"
+  },
+  {
+   "source": "aapl",
+   "ticker": "AAPL",
+   "titre": "Apple unveils all-new (RED) collection of products",
+   "lien": "https://www.apple.com/newsroom/2026/11/apple-unveils-all-new-red-collection-of-products/",
+   "date": "2026-11-30T12:59:11Z"
+  },
+  {
+   "source": "ko",
+   "ticker": "KO",
+   "titre": "The Coca-Cola Company and Gutsche Family Investments Close on Sale of Controlling Interest in Coca-Cola Beverages Africa to Coca-Cola HBC AG",
+   "lien": "https://investors.coca-colacompany.com/news-events/press-releases/detail/1179/the-coca-cola-company-and-gutsche-family-investments-close-on-sale-of-controlling-interest-in-coca-cola-beverages-africa-to-coca-cola-hbc-ag",
+   "date": "2026-11-27T07:51:00Z"
+  },
+  {
+   "source": "fed",
+   "ticker": null,
+   "titre": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+   "lien": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+   "date": "2026-11-25T20:00:00Z"
+  },
+  {
+   "source": "fed",
+   "ticker": null,
+   "titre": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+   "lien": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+   "date": "2026-11-25T20:00:00Z"
+  },
+  {
+   "source": "bea",
+   "ticker": null,
+   "titre": "Personal Income and Outlays, October 2026",
+   "lien": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
+   "date": "2026-11-25T13:30:00Z"
+  },
+  {
+   "source": "fed",
+   "ticker": null,
+   "titre": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+   "lien": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
+   "date": "2026-11-24T19:00:00Z"
+  },
+  {
+   "source": "ko",
+   "ticker": "KO",
+   "titre": "The Coca-Cola Company Names David Elkins as Incoming Chief Financial Officer",
+   "lien": "https://investors.coca-colacompany.com/news-events/press-releases/detail/1178/the-coca-cola-company-names-david-elkins-as-incoming-chief-financial-officer",
+   "date": "2026-11-23T21:30:00Z"
+  },
+  {
+   "source": "fed",
+   "ticker": null,
+   "titre": "Federal Reserve announces College Fed Challenge winners",
+   "lien": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
+   "date": "2026-11-20T21:15:00Z"
+  },
+  {
+   "source": "bea",
+   "ticker": null,
+   "titre": "Activities of U.S. Multinational Enterprises, 2024",
+   "lien": "https://www.bea.gov/news/2026/activities-us-multinational-enterprises-2024",
+   "date": "2026-11-20T13:30:00Z"
+  },
+  {
+   "source": "aapl",
+   "ticker": "AAPL",
+   "titre": "Apple TV becomes the new U.S. home of F1 ACADEMY™, the all-female racing series",
+   "lien": "https://www.apple.com/newsroom/2026/11/apple-tv-becomes-the-new-us-home-of-f1-academy-the-all-female-racing-series/",
+   "date": "2026-11-19T15:59:07Z"
+  },
+  {
+   "source": "bea",
+   "ticker": null,
+   "titre": "Outdoor Recreation Economic Statistics, U.S. and States, 2025",
+   "lien": "https://www.bea.gov/news/2026/outdoor-recreation-economic-statistics-us-and-states-2025",
+   "date": "2026-11-18T15:00:00Z"
+  },
+  {
+   "source": "amd",
+   "ticker": "AMD",
+   "titre": "AMD-Powered Lux Supercomputer Opens to Scientific Users at Oak Ridge, Becoming First AI Factory for DOE’s Genesis Mission",
+   "lien": "https://ir.amd.com/news-events/press-releases/detail/1307/amd-powered-lux-supercomputer-opens-to-scientific-users-at-oak-ridge-becoming-first-ai-factory-for-does-genesis-mission",
+   "date": "2026-11-16T19:00:00Z"
+  },
+  {
+   "source": "amd",
+   "ticker": "AMD",
+   "titre": "AMD Completes Acquisition of World Labs",
+   "lien": "https://ir.amd.com/news-events/press-releases/detail/1306/amd-completes-acquisition-of-world-labs",
+   "date": "2026-11-16T14:05:00Z"
+  },
+  {
+   "source": "ko",
+   "ticker": "KO",
+   "titre": "The Coca-Cola Company Announces Participation in Morgan Stanley Global Consumer & Retail Conference",
+   "lien": "https://investors.coca-colacompany.com/news-events/press-releases/detail/1177/the-coca-cola-company-announces-participation-in-morgan-stanley-global-consumer-retail-conference",
+   "date": "2026-11-11T15:00:00Z"
+  },
+  {
+   "source": "eia",
+   "ticker": null,
+   "titre": "EIA raises November natural gas storage forecast after warm start to month",
+   "lien": "https://www.eia.gov/pressroom/releases/press594.php",
+   "date": "2026-11-10T17:00:00Z"
+  },
+  {
+   "source": "amd",
+   "ticker": "AMD",
+   "titre": "AMD Showcases 6th Gen AMD EPYC Processors to Lead Next Era of AI and Enterprise Computing",
+   "lien": "https://ir.amd.com/news-events/press-releases/detail/1305/amd-showcases-6th-gen-amd-epyc-processors-to-lead-next-era-of-ai-and-enterprise-computing",
+   "date": "2026-11-10T17:00:00Z"
+  },
+  {
+   "source": "amd",
+   "ticker": "AMD",
+   "titre": "AMD EPYC Expands Its Leadership at the Foundation of AI",
+   "lien": "https://ir.amd.com/news-events/press-releases/detail/1304/amd-epyc-expands-its-leadership-at-the-foundation-of-ai",
+   "date": "2026-11-09T13:00:00Z"
+  },
+  {
+   "source": "amd",
+   "ticker": "AMD",
+   "titre": "AMD Reports Third Quarter 2026 Financial Results",
+   "lien": "https://ir.amd.com/news-events/press-releases/detail/1303/amd-reports-third-quarter-2026-financial-results",
+   "date": "2026-11-03T21:15:00Z"
+  }
+ ],
+ "updated": "2026-12-30T12:01:34Z",
+ "last_attempt": "2026-12-30T12:01:34Z",
+ "last_error": "Sans réponse : SEC EDGAR (dépôts 8-K)"
+}

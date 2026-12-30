@@ -1,6 +1,7 @@
 name: data
 
-# Once a day (06:30 UTC) + manual run. Official sources only (SEC, House Clerk). No secret needed.
+# Once a day (06:30 UTC) + manual run. Official sources only.
+# Optional secret SEC_CONTACT = contact e-mail declared to the SEC (sent to sec.gov only, never written).
 on:
   schedule:
     - cron: "30 6 * * *"
@@ -25,13 +26,22 @@ jobs:
       - run: pip install -r scripts/requirements.txt
       - name: Copycat (SEC 13F)
         working-directory: scripts
+        env:
+          SEC_CONTACT: ${{ secrets.SEC_CONTACT }}
         run: python copycat.py || echo "::warning::copycat.py failed (error written in data/copycat.json)"
       - name: Analyste (SEC XBRL)
         working-directory: scripts
+        env:
+          SEC_CONTACT: ${{ secrets.SEC_CONTACT }}
         run: python analyste.py || echo "::warning::analyste.py failed (error written in data/analyste.json)"
       - name: Pelosi (House Clerk PTR)
         working-directory: scripts
         run: python pelosi.py || echo "::warning::pelosi.py failed (error written in data/congres.json)"
+      - name: Actualités (official feeds + SEC 8-K)
+        working-directory: scripts
+        env:
+          SEC_CONTACT: ${{ secrets.SEC_CONTACT }}
+        run: python actualites.py || echo "::warning::actualites.py failed (error written in data/actualites.json)"
       - name: Commit data
         run: |
           git config user.name "github-actions[bot]"

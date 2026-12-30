@@ -87,3 +87,4 @@ td.r,th.r{text-align:right}
 .op{overflow-wrap:anywhere}.op h3{margin:0;min-width:0}.op .pill{flex:none}.op p{margin:2px 0 10px;font-size:14px}.op>.row:first-child{margin-bottom:10px}.op .src{margin-top:8px}.op .act{margin-top:12px}.op .act .btn{min-height:40px;padding:7px 14px}
 .opf textarea{font-family:inherit;font-size:15px}
 .mod em.a{background:#123a5e;color:#9fd0ff}
+.nw .nm b{font-size:14px;line-height:1.35;overflow-wrap:anywhere}.nw .pill{flex:none}.nws{margin-top:8px;overflow-wrap:anywhere}details summary{min-height:32px;display:flex;align-items:center;cursor:pointer}

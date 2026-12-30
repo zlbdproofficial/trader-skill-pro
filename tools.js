@@ -50,13 +50,31 @@ TS.tools.copycat = {
 };
 
 /* 2 · News */
+const NWS = { all: "Tout", mine: "Mes titres", eco: "Économie" };
+const mySyms = () => [...new Set([...S.holdings.map(h => h.s), ...S.watch.map(w => w.s)])].filter(s => !isCrypto(s) && !s.includes("/"));
+const nwLink = u => /^https:\/\//.test(u || "") ? u : "#";
+function newsAuto() {
+  const s = autoState("news"); let h = `<div class="card"><h3>Actualités officielles</h3>${autoBanner("news")}`;
+  if (!s.ok) return h + "</div>";
+  const src = new Map(s.d.sources.map(x => [x.id, x])), mine = mySyms(), sc = NWS[S.news.scope] ? S.news.scope : "all", hrs = S.news.hours, min = Date.now() - hrs * 36e5;
+  const inScope = s.d.articles.filter(a => src.has(a.source) && (sc === "all" || (sc === "mine" ? mine.includes(a.ticker) : src.get(a.source).type === "eco")));
+  const L = inScope.filter(a => Date.parse(a.date) >= min), show = L.length ? L.slice(0, 40) : inScope.slice(0, 5);
+  const row = a => { const o = src.get(a.source); return `<a class="mk nw" href="${esc(nwLink(a.lien))}" target="_blank" rel="noopener noreferrer"><div class="nm"><b>${esc(a.titre)}</b><span>${esc(o.nom)} · ${frDate(a.date)}</span></div><span class="pill">${a.ticker ? esc(a.ticker) : "Éco"}</span></a>`; };
+  const st = x => `<div class="nws"><b>${esc(x.nom)}</b> : ${x.updated ? `lu le ${frDate(x.updated)}, ${x.nb} titre(s)` : "aucune lecture réussie"}${x.erreur ? `<br><span class="dn">${esc(x.erreur)}</span>` : ""}</div>`;
+  return h + `<div class="chips">${Object.entries(NWS).map(([k, l]) => `<button class="chip ${k === sc ? "on" : ""}" data-act="nw-s" data-k="${k}" aria-pressed="${k === sc}">${l}</button>`).join("")}</div>
+    ${!L.length && show.length ? '<div class="tiny">Rien dans la période choisie. Voici les derniers titres, plus anciens :</div>' : ""}
+    ${show.map(row).join("") || '<div class="empty">Aucun titre officiel pour ce choix.</div>'}
+    ${L.length > show.length ? `<div class="tiny">${show.length} titres affichés sur ${L.length}.</div>` : ""}
+    <div class="tiny" style="margin-top:8px">${esc(s.d.note)} Lecture une fois par jour : ce n'est pas du temps réel.</div>
+    <details class="tiny" style="margin-top:8px"><summary>État des ${s.d.sources.length} sources</summary>${s.d.sources.map(st).join("")}</details></div>`;
+}
 TS.tools.news = {
-  title: "Actualités", sub: "Titres et dépôts 8-K de tes titres", short: "Actualités", icon: "news", desc: "Suivre l'actualité", data: true,
+  title: "Actualités", sub: "Sources officielles et dépôts 8-K", short: "Actualités", icon: "news", desc: "Suivre l'actualité", data: true,
   render() {
-    const list = [...new Set([...S.holdings.map(h => h.s), ...S.watch.map(w => w.s)])].filter(s => !isCrypto(s) && !s.includes("/")), hrs = S.news.hours;
-    return `<div class="card"><div class="f"><div class="full"><label for="nw-h">Fenêtre</label><select id="nw-h" data-act="nw-h"><option value="6" ${hrs == 6 ? "selected" : ""}>6 heures</option><option value="24" ${hrs == 24 ? "selected" : ""}>24 heures</option><option value="72" ${hrs == 72 ? "selected" : ""}>3 jours</option><option value="168" ${hrs == 168 ? "selected" : ""}>7 jours</option></select></div></div>
-    <div class="tiny" style="margin-top:8px">Pas de flux automatique dans une application sans serveur : chaque ligne ouvre la recherche d'actualités et la liste des dépôts 8-K de la SEC. Aucun chemin vers un ordre.</div></div>
-    <div class="card" style="padding:4px 12px">${list.map(s => `<div class="mk"><div class="av">${esc(avTxt(s))}</div><div class="nm"><b>${esc(s)}</b></div><a class="btn sm" target="_blank" rel="noopener" href="https://news.google.com/search?q=${encodeURIComponent(s + " when:" + hrs + "h")}">Actualités</a><a class="btn sm" target="_blank" rel="noopener" href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=${encodeURIComponent(s)}&type=8-K&owner=include&count=10">8-K</a></div>`).join("") || '<div class="empty">Ajoute des actions à ton portefeuille ou à ta liste de suivi.</div>'}</div>`;
+    const list = mySyms(), hrs = S.news.hours;
+    return `<div class="card"><div class="f"><div class="full"><label for="nw-h">Période</label><select id="nw-h" data-act="nw-h"><option value="6" ${hrs == 6 ? "selected" : ""}>6 heures</option><option value="24" ${hrs == 24 ? "selected" : ""}>24 heures</option><option value="72" ${hrs == 72 ? "selected" : ""}>3 jours</option><option value="168" ${hrs == 168 ? "selected" : ""}>7 jours</option><option value="720" ${hrs == 720 ? "selected" : ""}>30 jours</option></select></div></div></div>
+    ${newsAuto()}
+    <div class="card"><h3>Recherche manuelle</h3><div class="tiny">Chaque ligne ouvre la recherche d'actualités et la liste des dépôts 8-K de la SEC. Aucun chemin vers un ordre.</div>${list.map(s => `<div class="mk"><div class="av">${esc(avTxt(s))}</div><div class="nm"><b>${esc(s)}</b></div><a class="btn sm" target="_blank" rel="noopener" href="https://news.google.com/search?q=${encodeURIComponent(s + " when:" + hrs + "h")}">Actualités</a><a class="btn sm" target="_blank" rel="noopener" href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=${encodeURIComponent(s)}&type=8-K&owner=include&count=10">8-K</a></div>`).join("") || '<div class="empty">Ajoute des actions à ton portefeuille ou à ta liste de suivi.</div>'}</div>`;
   }
 };
 

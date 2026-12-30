@@ -1,0 +1,16 @@
+{
+ "_note": "Liste modifiable. Flux RSS / Atom officiels seulement (institutions publiques, salles de presse des sociétés). type : eco ou societe. Une source en panne garde ses derniers titres et sa propre date.",
+ "sources": [
+  {"id": "fed", "nom": "Réserve fédérale (Fed)", "type": "eco", "url": "https://www.federalreserve.gov/feeds/press_all.xml"},
+  {"id": "bce", "nom": "Banque centrale européenne (BCE)", "type": "eco", "url": "https://www.ecb.europa.eu/rss/press.html"},
+  {"id": "bea", "nom": "BEA (PIB et revenus, États-Unis)", "type": "eco", "url": "https://apps.bea.gov/rss/rss.xml"},
+  {"id": "eia", "nom": "EIA (énergie, États-Unis)", "type": "eco", "url": "https://www.eia.gov/rss/press_rss.xml"},
+  {"id": "aapl", "nom": "Apple Newsroom", "type": "societe", "ticker": "AAPL", "url": "https://www.apple.com/newsroom/rss-feed.rss"},
+  {"id": "nvda", "nom": "NVIDIA Newsroom", "type": "societe", "ticker": "NVDA", "url": "https://nvidianews.nvidia.com/releases.xml"},
+  {"id": "msft", "nom": "Microsoft Source", "type": "societe", "ticker": "MSFT", "url": "https://news.microsoft.com/source/feed/"},
+  {"id": "googl", "nom": "Google, The Keyword", "type": "societe", "ticker": "GOOGL", "url": "https://blog.google/rss/"},
+  {"id": "meta", "nom": "Meta Newsroom", "type": "societe", "ticker": "META", "url": "https://about.fb.com/news/feed/"},
+  {"id": "amd", "nom": "AMD, relations investisseurs", "type": "societe", "ticker": "AMD", "url": "https://ir.amd.com/news-events/press-releases/rss"},
+  {"id": "ko", "nom": "Coca-Cola, relations investisseurs", "type": "societe", "ticker": "KO", "url": "https://investors.coca-colacompany.com/news-events/press-releases/rss"}
+ ]
+}
