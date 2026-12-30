@@ -14,6 +14,21 @@ const uid = () => Math.random().toString(36).slice(2, 9);
 const num = v => { const n = parseFloat(String(v).replace(",", ".")); return isFinite(n) ? n : NaN; };
 const today = () => new Date().toISOString().slice(0, 10);
 
+/* ---------- Opportunités : fiches à étudier (exemples tant qu'il n'y a pas de source) ---------- */
+const OPC = { a: "Actions", c: "Cryptos", b: "Idées de commerce" };
+const OPL = { f: ["Faible", "good"], m: ["Moyen", "warn"], e: ["Élevé", "bad"] };
+const opSrc = s => { try { const u = new URL(String(s || "").trim()); return /^https?:$/.test(u.protocol) && u.hostname.includes(".") ? u.href : ""; } catch (e) { return ""; } };
+const opDefaults = () => [
+  { cat: "a", n: "Apple (AAPL)", why: "Grande entreprise cotée qui publie ses comptes : utile pour apprendre à lire un chiffre d'affaires, une marge et un bénéfice par action.", risk: "Le cours peut baisser longtemps. Forte dépendance à quelques produits. Risque de change si ton argent n'est pas en dollars.", lvl: "m" },
+  { cat: "a", n: "NVIDIA (NVDA)", why: "Permet d'étudier comment les attentes des investisseurs sur un secteur (les puces) influencent un cours.", risk: "Variations très fortes. Les attentes peuvent être déçues. Concurrence et règles d'exportation.", lvl: "e" },
+  { cat: "c", n: "Bitcoin (BTC)", why: "Pour comprendre l'offre limitée, la conservation des clés et le rôle des plateformes.", risk: "Perte possible de tout l'argent placé. Vol ou perte des clés. Règles différentes selon les pays : à vérifier avant tout.", lvl: "e" },
+  { cat: "c", n: "Ethereum (ETH)", why: "Pour étudier les contrats intelligents et les frais de réseau.", risk: "Prix très instable. Erreurs dans les contrats, arnaques fréquentes. Règles locales à vérifier.", lvl: "e" },
+  { cat: "b", n: "Traduction de documents", why: "Peu de matériel au départ. Permet d'étudier la demande locale, les prix pratiqués et les délais.", risk: "Concurrence, clients irréguliers, erreurs de traduction. Certains documents exigent un traducteur agréé.", lvl: "f" },
+  { cat: "b", n: "Vente en ligne de produits artisanaux", why: "Permet d'étudier la marge après livraison, emballage, publicité et retours.", risk: "Stock invendu, retours, coûts de livraison sous-estimés, démarches administratives.", lvl: "m" }
+].map((x, i) => ({ id: "ex" + (i + 1), ...x, date: "2026-12-30", src: "" }));
+/* remet en ordre des fiches venues d'une sauvegarde */
+const opClean = l => (Array.isArray(l) ? l : []).filter(x => x && typeof x === "object" && OPC[x.cat] && x.n).slice(0, 500).map(x => ({ id: String(x.id || uid()), cat: x.cat, n: String(x.n).slice(0, 80), why: String(x.why || "").slice(0, 600), risk: String(x.risk || "").slice(0, 600), lvl: OPL[x.lvl] ? x.lvl : "e", date: /^\d{4}-\d{2}-\d{2}$/.test(x.date) ? x.date : today(), src: opSrc(x.src) }));
+
 /* ---------- État ---------- */
 const KEY = "tspro3";
 const defaults = () => ({
@@ -25,14 +40,14 @@ const defaults = () => ({
   paper: { start: 10000, cash: 10000, pos: [], journal: [] },
   limits: { budget: 10000, buffer: 10, cap: 25, maxOrder: 20, blocked: "", riskPct: 1 },
   pelosi: [], metrics: [], rules: { minGrowth: 5, minMargin: 10, maxPE: 35, minEPS: 0 },
-  lots: [], alerts: [], copy: { filer: "", cur: "", prev: "" }, rebal: { band: 5 }, news: { hours: 24 },
+  lots: [], alerts: [], copy: { filer: "", cur: "", prev: "" }, rebal: { band: 5 }, news: { hours: 24 }, opps: opDefaults(),
   an: { s: "AAPL", iv: "1day" }
 });
 function loadState() {
   let d = defaults();
   try {
     const raw = localStorage.getItem(KEY);
-    if (raw) { const s = JSON.parse(raw); d = { ...d, ...s }; for (const k of ["paper", "limits", "rules", "copy", "rebal", "news", "an"]) d[k] = { ...defaults()[k], ...(s[k] || {}) }; }
+    if (raw) { const s = JSON.parse(raw); d = { ...d, ...s }; for (const k of ["paper", "limits", "rules", "copy", "rebal", "news", "an"]) d[k] = { ...defaults()[k], ...(s[k] || {}) }; if (s.opps) d.opps = opClean(s.opps); }
     else {
       const old = JSON.parse(localStorage.getItem("tspro_complete_v1") || "null");
       if (old) {
@@ -46,7 +61,7 @@ function loadState() {
   return d;
 }
 let S = loadState();
-function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { } }
+function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); return true; } catch (e) { return false; } }
 
 /* ---------- Indicateurs ---------- */
 const IND = {
@@ -177,6 +192,8 @@ async function getPrice(sym) {
 }
 const FXC = /^(EUR|USD|GBP|JPY|CHF|AUD|NZD|CAD|XAU|XAG|XPT|XPD)(EUR|USD|GBP|JPY|CHF|AUD|NZD|CAD)$/;
 const tdSym = s => { s = String(s).toUpperCase().replace(/\s/g, ""); return FXC.test(s) ? s.slice(0, 3) + "/" + s.slice(3) : s; };
+/* texte de la pastille ronde : XAUUSD et XAU/USD donnent XAU */
+const avTxt = s => tdSym(s).split("/")[0].slice(0, 4);
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 async function refreshQuotes(list, force = false) {
   const syms = [...new Set(list)]; let err = null;

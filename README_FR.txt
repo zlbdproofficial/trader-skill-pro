@@ -26,6 +26,11 @@ DONNÉES AUTOMATIQUES (v1.2, sans clé)
 - Lancer à la main : GitHub > Actions > data > Run workflow.
 - Restent manuels : prévisions d'analystes, PDF scannés du Congrès, Sénat, actualités.
 
+OPPORTUNITÉS (v1.3)
+- Ouvrir depuis la carte de l'Accueil ou depuis Menu. Trois sections : Actions, Cryptos, Idées de commerce.
+- Ajouter, modifier ou retirer des fiches ; elles restent sur le téléphone (et dans Menu > Sauvegarde).
+- Une fiche sans adresse de source est marquée « exemple ». Ce sont des sujets à étudier, pas des conseils d'achat.
+
 LIMITES
 - Alertes : seulement pendant que la page est ouverte (pas de serveur).
 - Calendrier NYSE calculé localement (jours fériés, séances écourtées).

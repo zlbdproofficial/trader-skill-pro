@@ -29,7 +29,7 @@ A["watch-del"] = el => { S.watch = S.watch.filter(w => w.s !== el.dataset.s); sa
 const exportJSON = () => { const d = { ...S }; delete d.key; return JSON.stringify(d, null, 2); };
 A.export = () => { try { const u = URL.createObjectURL(new Blob([exportJSON()], { type: "application/json" })), a = document.createElement("a"); a.href = u; a.download = "trader-skill-sauvegarde.json"; a.click(); setTimeout(() => URL.revokeObjectURL(u), 3000); toast("Sauvegarde créée (sans la clé API)"); } catch (e) { A["copy-json"](); } };
 A["copy-json"] = async () => { try { await navigator.clipboard.writeText(exportJSON()); toast("JSON copié (sans la clé API)"); } catch (e) { const t = $("#imp"); if (t) { t.value = exportJSON(); t.select(); toast("Copie manuelle : le JSON est dans la zone de texte"); } } };
-const importText = txt => { try { const d = JSON.parse(txt); if (typeof d !== "object" || !d) throw 0; const k = S.key; S = { ...defaults(), ...d, key: k }; save(); render(); toast("Sauvegarde importée"); } catch (e) { toast("JSON invalide"); } };
+const importText = txt => { try { const d = JSON.parse(txt); if (typeof d !== "object" || !d) throw 0; const k = S.key; const mine = S.opps; S = { ...defaults(), ...d, key: k }; S.opps = Array.isArray(d.opps) ? opClean(d.opps) : mine; save(); render(); toast("Sauvegarde importée"); } catch (e) { toast("JSON invalide"); } };
 A.import = () => importText(val("imp"));
 A.reset = el => arm(el, "reset", () => { try { localStorage.removeItem(KEY); } catch (e) { } S = defaults(); TS.q = {}; TS.cache = {}; render(); toast("Données effacées"); });
 
@@ -118,6 +118,23 @@ A["al-bell"] = el => { S.bell = el.checked; save(); };
 A["rb-save"] = () => { const b = pnum(val("rb-b")); if (!(b >= 0 && b < 100)) return toast("Seuil entre 0 et 99"); S.rebal.band = b; save(); redraw(); };
 A["rb-send"] = () => { const L = drift().filter(r => r.out).map(r => { const p = r.p ?? priceOf(r.s), amt = Math.abs(r.usdT), side = r.usdT > 0 ? "BUY" : "SELL"; return mkOrder(r.s, side, amt, "rebalance", p); }); setOrders("rebalance", L); go("tools", "risk"); toast(L.length + " ordre(s) envoyé(s) au contrôle de risque"); };
 A["nw-h"] = el => { S.news.hours = +el.value; save(); redraw(); };
+
+/* --- Opportunités --- */
+A["op-cat"] = el => { S.opCat = el.dataset.k; save(); redraw(); };
+A["op-new"] = () => { TS.opEdit = "new"; render(); window.scrollTo(0, 0); };
+A["op-edit"] = el => { TS.opY = window.scrollY; TS.opEdit = el.dataset.id; render(); window.scrollTo(0, 0); };
+A["op-cancel"] = () => { const y = TS.opEdit === "new" ? 0 : TS.opY || 0; TS.opEdit = null; render(); window.scrollTo(0, y); };
+A["op-save"] = () => {
+  const t = id => val(id).trim(), f = { cat: val("op-k"), n: t("op-n"), why: t("op-w"), risk: t("op-r"), lvl: val("op-l"), date: val("op-d"), src: opSrc(val("op-s")) };
+  if (!f.n || !f.why || !f.risk) return toast("Nom, pourquoi l'étudier et risques requis");
+  if (!f.lvl || !f.date) return toast("Niveau de risque et date requis");
+  if (t("op-s") && !f.src) return toast("Source : adresse web complète requise (https://…), ou laisse vide");
+  const old = S.opps, cat = S.opCat, i = old.findIndex(x => x.id === TS.opEdit);
+  S.opps = i >= 0 ? old.map((x, j) => j === i ? { id: x.id, ...f } : x) : [{ id: uid(), ...f }, ...old]; S.opCat = f.cat;
+  if (!save()) { S.opps = old; S.opCat = cat; return toast("Enregistrement impossible sur cet appareil (mémoire pleine ou bloquée)"); }
+  A["op-cancel"](); toast("Fiche enregistrée sur ce téléphone");
+};
+A["op-del"] = el => arm(el, "op-" + el.dataset.id, () => { S.opps = S.opps.filter(x => x.id !== el.dataset.id); save(); redraw(); toast("Fiche retirée"); });
 
 /* --- Événements --- */
 document.addEventListener("click", e => {
