@@ -8,8 +8,8 @@
    "type": "eco",
    "ticker": null,
    "url": "https://www.federalreserve.gov/feeds/press_all.xml",
-   "updated": "2026-12-30T12:01:17Z",
-   "last_attempt": "2026-12-30T12:01:17Z",
+   "updated": "2026-12-30T12:07:40Z",
+   "last_attempt": "2026-12-30T12:07:40Z",
    "erreur": null,
    "nb": 15
   },
@@ -19,8 +19,8 @@
    "type": "eco",
    "ticker": null,
    "url": "https://www.ecb.europa.eu/rss/press.html",
-   "updated": "2026-12-30T12:01:18Z",
-   "last_attempt": "2026-12-30T12:01:18Z",
+   "updated": "2026-12-30T12:07:40Z",
+   "last_attempt": "2026-12-30T12:07:40Z",
    "erreur": null,
    "nb": 15
   },
@@ -30,8 +30,8 @@
    "type": "eco",
    "ticker": null,
    "url": "https://apps.bea.gov/rss/rss.xml",
-   "updated": "2026-12-30T12:01:18Z",
-   "last_attempt": "2026-12-30T12:01:18Z",
+   "updated": "2026-12-30T12:07:42Z",
+   "last_attempt": "2026-12-30T12:07:42Z",
    "erreur": null,
    "nb": 9
   },
@@ -41,8 +41,8 @@
    "type": "eco",
    "ticker": null,
    "url": "https://www.eia.gov/rss/press_rss.xml",
-   "updated": "2026-12-30T12:01:19Z",
-   "last_attempt": "2026-12-30T12:01:19Z",
+   "updated": "2026-12-30T12:07:42Z",
+   "last_attempt": "2026-12-30T12:07:42Z",
    "erreur": null,
    "nb": 2
   },
@@ -52,8 +52,8 @@
    "type": "societe",
    "ticker": "AAPL",
    "url": "https://www.apple.com/newsroom/rss-feed.rss",
-   "updated": "2026-12-30T12:01:20Z",
-   "last_attempt": "2026-12-30T12:01:20Z",
+   "updated": "2026-12-30T12:07:42Z",
+   "last_attempt": "2026-12-30T12:07:42Z",
    "erreur": null,
    "nb": 15
   },
@@ -63,8 +63,8 @@
    "type": "societe",
    "ticker": "NVDA",
    "url": "https://nvidianews.nvidia.com/releases.xml",
-   "updated": "2026-12-30T12:01:20Z",
-   "last_attempt": "2026-12-30T12:01:20Z",
+   "updated": "2026-12-30T12:07:43Z",
+   "last_attempt": "2026-12-30T12:07:43Z",
    "erreur": null,
    "nb": 15
   },
@@ -74,8 +74,8 @@
    "type": "societe",
    "ticker": "MSFT",
    "url": "https://news.microsoft.com/source/feed/",
-   "updated": "2026-12-30T12:01:21Z",
-   "last_attempt": "2026-12-30T12:01:21Z",
+   "updated": "2026-12-30T12:07:43Z",
+   "last_attempt": "2026-12-30T12:07:43Z",
    "erreur": null,
    "nb": 10
   },
@@ -85,8 +85,8 @@
    "type": "societe",
    "ticker": "GOOGL",
    "url": "https://blog.google/rss/",
-   "updated": "2026-12-30T12:01:21Z",
-   "last_attempt": "2026-12-30T12:01:21Z",
+   "updated": "2026-12-30T12:07:44Z",
+   "last_attempt": "2026-12-30T12:07:44Z",
    "erreur": null,
    "nb": 15
   },
@@ -96,8 +96,8 @@
    "type": "societe",
    "ticker": "META",
    "url": "https://about.fb.com/news/feed/",
-   "updated": "2026-12-30T12:01:22Z",
-   "last_attempt": "2026-12-30T12:01:22Z",
+   "updated": "2026-12-30T12:07:44Z",
+   "last_attempt": "2026-12-30T12:07:44Z",
    "erreur": null,
    "nb": 10
   },
@@ -107,8 +107,8 @@
    "type": "societe",
    "ticker": "AMD",
    "url": "https://ir.amd.com/news-events/press-releases/rss",
-   "updated": "2026-12-30T12:01:22Z",
-   "last_attempt": "2026-12-30T12:01:22Z",
+   "updated": "2026-12-30T12:07:45Z",
+   "last_attempt": "2026-12-30T12:07:45Z",
    "erreur": null,
    "nb": 7
   },
@@ -118,8 +118,8 @@
    "type": "societe",
    "ticker": "KO",
    "url": "https://investors.coca-colacompany.com/news-events/press-releases/rss",
-   "updated": "2026-12-30T12:01:23Z",
-   "last_attempt": "2026-12-30T12:01:23Z",
+   "updated": "2026-12-30T12:07:45Z",
+   "last_attempt": "2026-12-30T12:07:45Z",
    "erreur": null,
    "nb": 5
   },
@@ -130,7 +130,7 @@
    "ticker": null,
    "url": "https://www.sec.gov/edgar/search/",
    "updated": null,
-   "last_attempt": "2026-12-30T12:01:27Z",
+   "last_attempt": "2026-12-30T12:07:46Z",
    "erreur": "HTTP 403 on https://www.sec.gov/files/company_tickers.json (accès refusé par la SEC, secret SEC_CONTACT non configuré)",
    "nb": 0
   }
@@ -963,7 +963,7 @@
    "date": "2026-11-03T21:15:00Z"
   }
  ],
- "updated": "2026-12-30T12:01:34Z",
- "last_attempt": "2026-12-30T12:01:34Z",
+ "updated": "2026-12-30T12:07:46Z",
+ "last_attempt": "2026-12-30T12:07:46Z",
  "last_error": "Sans réponse : SEC EDGAR (dépôts 8-K)"
 }

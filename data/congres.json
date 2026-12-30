@@ -1,15 +1,37 @@
 {
  "source": "Clerk de la Chambre des représentants (disclosures-clerk.house.gov), déclarations PTR",
  "note": "Déclarations des 45 derniers jours. Une transaction n'est publiée que si toute la ligne a été lue (titre avec symbole, sens, dates, tranche). Les autres lignes (obligations, fonds, PDF scannés) : ouvrir le PDF officiel. Sénat non inclus.",
- "depuis": "2026-11-14",
+ "depuis": "2026-11-15",
  "stats": {
-  "declarations": 64,
-  "pdf_texte": 49,
+  "declarations": 66,
+  "pdf_texte": 51,
   "pdf_scannes": 15,
-  "lignes_trouvees": 3598,
-  "lignes_publiees": 3452
+  "lignes_trouvees": 3601,
+  "lignes_publiees": 3453
  },
  "declarations": [
+  {
+   "elu": "Hon. Suzan K. DelBene",
+   "circonscription": "WA01",
+   "depose_le": "2026-12-28",
+   "doc_id": "20038077",
+   "annee": 2026,
+   "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038077.pdf",
+   "lecture": "0 / 2 lignes lues",
+   "transactions_lues": 0,
+   "transactions_trouvees": 2
+  },
+  {
+   "elu": "Hon. David J. Taylor",
+   "circonscription": "OH02",
+   "depose_le": "2026-12-28",
+   "doc_id": "20038113",
+   "annee": 2026,
+   "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038113.pdf",
+   "lecture": "1 / 1 lignes lues",
+   "transactions_lues": 1,
+   "transactions_trouvees": 1
+  },
   {
    "elu": "Hon. Dwight Evans",
    "circonscription": "PA03",
@@ -716,6 +738,20 @@
   }
  ],
  "transactions": [
+  {
+   "titre": "MPC",
+   "actif": "Marathon Petroleum Corporation Common Stock",
+   "type_actif": "ST",
+   "proprietaire": null,
+   "sens": "Achat",
+   "date_transaction": "2026-12-21",
+   "date_notification": "2026-12-24",
+   "tranche": "$1,001 - $15,000",
+   "elu": "Hon. David J. Taylor",
+   "circonscription": "OH02",
+   "depose_le": "2026-12-28",
+   "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038113.pdf"
+  },
   {
    "titre": "NVDA",
    "actif": "NVIDIA Corporation - Common Stock",
@@ -49045,7 +49081,7 @@
    "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035811.pdf"
   }
  ],
- "updated": "2026-12-29T15:20:27Z",
- "last_attempt": "2026-12-29T15:20:27Z",
+ "updated": "2026-12-30T12:07:40Z",
+ "last_attempt": "2026-12-30T12:07:40Z",
  "last_error": null
 }
