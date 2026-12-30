@@ -8,8 +8,8 @@
    "type": "eco",
    "ticker": null,
    "url": "https://www.federalreserve.gov/feeds/press_all.xml",
-   "updated": "2026-12-30T12:07:40Z",
-   "last_attempt": "2026-12-30T12:07:40Z",
+   "updated": "2026-12-30T12:15:07Z",
+   "last_attempt": "2026-12-30T12:15:07Z",
    "erreur": null,
    "nb": 15
   },
@@ -19,8 +19,8 @@
    "type": "eco",
    "ticker": null,
    "url": "https://www.ecb.europa.eu/rss/press.html",
-   "updated": "2026-12-30T12:07:40Z",
-   "last_attempt": "2026-12-30T12:07:40Z",
+   "updated": "2026-12-30T12:15:07Z",
+   "last_attempt": "2026-12-30T12:15:07Z",
    "erreur": null,
    "nb": 15
   },
@@ -30,8 +30,8 @@
    "type": "eco",
    "ticker": null,
    "url": "https://apps.bea.gov/rss/rss.xml",
-   "updated": "2026-12-30T12:07:42Z",
-   "last_attempt": "2026-12-30T12:07:42Z",
+   "updated": "2026-12-30T12:15:08Z",
+   "last_attempt": "2026-12-30T12:15:08Z",
    "erreur": null,
    "nb": 9
   },
@@ -41,8 +41,8 @@
    "type": "eco",
    "ticker": null,
    "url": "https://www.eia.gov/rss/press_rss.xml",
-   "updated": "2026-12-30T12:07:42Z",
-   "last_attempt": "2026-12-30T12:07:42Z",
+   "updated": "2026-12-30T12:15:08Z",
+   "last_attempt": "2026-12-30T12:15:08Z",
    "erreur": null,
    "nb": 2
   },
@@ -52,8 +52,8 @@
    "type": "societe",
    "ticker": "AAPL",
    "url": "https://www.apple.com/newsroom/rss-feed.rss",
-   "updated": "2026-12-30T12:07:42Z",
-   "last_attempt": "2026-12-30T12:07:42Z",
+   "updated": "2026-12-30T12:15:09Z",
+   "last_attempt": "2026-12-30T12:15:09Z",
    "erreur": null,
    "nb": 15
   },
@@ -63,8 +63,8 @@
    "type": "societe",
    "ticker": "NVDA",
    "url": "https://nvidianews.nvidia.com/releases.xml",
-   "updated": "2026-12-30T12:07:43Z",
-   "last_attempt": "2026-12-30T12:07:43Z",
+   "updated": "2026-12-30T12:15:09Z",
+   "last_attempt": "2026-12-30T12:15:09Z",
    "erreur": null,
    "nb": 15
   },
@@ -74,8 +74,8 @@
    "type": "societe",
    "ticker": "MSFT",
    "url": "https://news.microsoft.com/source/feed/",
-   "updated": "2026-12-30T12:07:43Z",
-   "last_attempt": "2026-12-30T12:07:43Z",
+   "updated": "2026-12-30T12:15:09Z",
+   "last_attempt": "2026-12-30T12:15:09Z",
    "erreur": null,
    "nb": 10
   },
@@ -85,8 +85,8 @@
    "type": "societe",
    "ticker": "GOOGL",
    "url": "https://blog.google/rss/",
-   "updated": "2026-12-30T12:07:44Z",
-   "last_attempt": "2026-12-30T12:07:44Z",
+   "updated": "2026-12-30T12:15:10Z",
+   "last_attempt": "2026-12-30T12:15:10Z",
    "erreur": null,
    "nb": 15
   },
@@ -96,8 +96,8 @@
    "type": "societe",
    "ticker": "META",
    "url": "https://about.fb.com/news/feed/",
-   "updated": "2026-12-30T12:07:44Z",
-   "last_attempt": "2026-12-30T12:07:44Z",
+   "updated": "2026-12-30T12:15:10Z",
+   "last_attempt": "2026-12-30T12:15:10Z",
    "erreur": null,
    "nb": 10
   },
@@ -107,8 +107,8 @@
    "type": "societe",
    "ticker": "AMD",
    "url": "https://ir.amd.com/news-events/press-releases/rss",
-   "updated": "2026-12-30T12:07:45Z",
-   "last_attempt": "2026-12-30T12:07:45Z",
+   "updated": "2026-12-30T12:15:11Z",
+   "last_attempt": "2026-12-30T12:15:11Z",
    "erreur": null,
    "nb": 7
   },
@@ -118,8 +118,8 @@
    "type": "societe",
    "ticker": "KO",
    "url": "https://investors.coca-colacompany.com/news-events/press-releases/rss",
-   "updated": "2026-12-30T12:07:45Z",
-   "last_attempt": "2026-12-30T12:07:45Z",
+   "updated": "2026-12-30T12:15:11Z",
+   "last_attempt": "2026-12-30T12:15:11Z",
    "erreur": null,
    "nb": 5
   },
@@ -129,10 +129,10 @@
    "type": "societe",
    "ticker": null,
    "url": "https://www.sec.gov/edgar/search/",
-   "updated": null,
-   "last_attempt": "2026-12-30T12:07:46Z",
-   "erreur": "HTTP 403 on https://www.sec.gov/files/company_tickers.json (accès refusé par la SEC, secret SEC_CONTACT non configuré)",
-   "nb": 0
+   "updated": "2026-12-30T12:15:12Z",
+   "last_attempt": "2026-12-30T12:15:12Z",
+   "erreur": null,
+   "nb": 25
   }
  ],
  "articles": [
@@ -163,6 +163,13 @@
    "titre": "The latest AI news we announced in December 2026",
    "lien": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
    "date": "2026-12-29T15:00:00Z"
+  },
+  {
+   "source": "sec8k",
+   "ticker": "GOOGL",
+   "titre": "GOOGL · 8-K : incident de cybersécurité",
+   "date": "2026-12-29T14:24:27Z",
+   "lien": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/0001652044-26-000091-index.htm"
   },
   {
    "source": "googl",
@@ -515,6 +522,13 @@
    "date": "2026-12-15T11:50:31Z"
   },
   {
+   "source": "sec8k",
+   "ticker": "KO",
+   "titre": "KO · 8-K : dirigeants ou administrateurs",
+   "date": "2026-12-14T21:38:59Z",
+   "lien": "https://www.sec.gov/Archives/edgar/data/21344/000155278126000573/0001552781-26-000573-index.htm"
+  },
+  {
    "source": "aapl",
    "ticker": "AAPL",
    "titre": "Apple expands Siri AI to be even more helpful with 27.3 software updates",
@@ -599,6 +613,20 @@
    "date": "2026-12-10T07:00:00Z"
   },
   {
+   "source": "sec8k",
+   "ticker": "NVDA",
+   "titre": "NVDA · 8-K : dirigeants ou administrateurs",
+   "date": "2026-12-09T21:39:34Z",
+   "lien": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/0001045810-26-000100-index.htm"
+  },
+  {
+   "source": "sec8k",
+   "ticker": "MSFT",
+   "titre": "MSFT · 8-K : votes des actionnaires",
+   "date": "2026-12-09T21:11:18Z",
+   "lien": "https://www.sec.gov/Archives/edgar/data/789019/000119312526492053/0001193125-26-492053-index.htm"
+  },
+  {
    "source": "ko",
    "ticker": "KO",
    "titre": "Board of Directors of The Coca-Cola Company Elects New Officer",
@@ -632,6 +660,20 @@
    "titre": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
    "lien": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
    "date": "2026-12-09T17:30:00Z"
+  },
+  {
+   "source": "sec8k",
+   "ticker": "META",
+   "titre": "META · 8-K : dirigeants ou administrateurs",
+   "date": "2026-12-08T21:38:52Z",
+   "lien": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026077948/0001628280-26-077948-index.htm"
+  },
+  {
+   "source": "sec8k",
+   "ticker": "AMD",
+   "titre": "AMD · 8-K : dirigeants ou administrateurs",
+   "date": "2026-12-08T21:09:08Z",
+   "lien": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000223/0000002488-26-000223-index.htm"
   },
   {
    "source": "amd",
@@ -690,6 +732,20 @@
    "date": "2026-12-07T22:09:17Z"
   },
   {
+   "source": "sec8k",
+   "ticker": "TSLA",
+   "titre": "TSLA · 8-K : autre événement",
+   "date": "2026-12-07T11:45:20Z",
+   "lien": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/0001628280-26-077532-index.htm"
+  },
+  {
+   "source": "sec8k",
+   "ticker": "AMZN",
+   "titre": "AMZN · 8-K : autre événement",
+   "date": "2026-12-04T22:05:07Z",
+   "lien": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/0001104659-26-134848-index.htm"
+  },
+  {
    "source": "fed",
    "ticker": null,
    "titre": "Federal Reserve Board announces approval of application by First Bancorp",
@@ -709,6 +765,13 @@
    "titre": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
    "lien": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
    "date": "2026-12-04T08:15:00Z"
+  },
+  {
+   "source": "sec8k",
+   "ticker": "TSLA",
+   "titre": "TSLA · 8-K : votes des actionnaires",
+   "date": "2026-12-04T02:36:52Z",
+   "lien": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077324/0001628280-26-077324-index.htm"
   },
   {
    "source": "nvda",
@@ -872,6 +935,13 @@
    "date": "2026-11-25T13:30:00Z"
   },
   {
+   "source": "sec8k",
+   "ticker": "GOOGL",
+   "titre": "GOOGL · 8-K : autre événement",
+   "date": "2026-11-24T21:49:44Z",
+   "lien": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526475973/0001193125-26-475973-index.htm"
+  },
+  {
    "source": "fed",
    "ticker": null,
    "titre": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
@@ -879,11 +949,39 @@
    "date": "2026-11-24T19:00:00Z"
   },
   {
+   "source": "sec8k",
+   "ticker": "META",
+   "titre": "META · 8-K : autre événement",
+   "date": "2026-11-23T21:54:12Z",
+   "lien": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026075541/0001628280-26-075541-index.htm"
+  },
+  {
+   "source": "sec8k",
+   "ticker": "KO",
+   "titre": "KO · 8-K : dirigeants ou administrateurs",
+   "date": "2026-11-23T21:35:42Z",
+   "lien": "https://www.sec.gov/Archives/edgar/data/21344/000155278126000567/0001552781-26-000567-index.htm"
+  },
+  {
    "source": "ko",
    "ticker": "KO",
    "titre": "The Coca-Cola Company Names David Elkins as Incoming Chief Financial Officer",
    "lien": "https://investors.coca-colacompany.com/news-events/press-releases/detail/1178/the-coca-cola-company-names-david-elkins-as-incoming-chief-financial-officer",
    "date": "2026-11-23T21:30:00Z"
+  },
+  {
+   "source": "sec8k",
+   "ticker": "NVDA",
+   "titre": "NVDA · 8-K : dirigeants ou administrateurs",
+   "date": "2026-11-23T13:57:54Z",
+   "lien": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/0001045810-26-000090-index.htm"
+  },
+  {
+   "source": "sec8k",
+   "ticker": "AMD",
+   "titre": "AMD · 8-K : statuts modifiés",
+   "date": "2026-11-20T21:19:32Z",
+   "lien": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000218/0000002488-26-000218-index.htm"
   },
   {
    "source": "fed",
@@ -914,6 +1012,13 @@
    "date": "2026-11-18T15:00:00Z"
   },
   {
+   "source": "sec8k",
+   "ticker": "NVDA",
+   "titre": "NVDA · 8-K : résultats publiés",
+   "date": "2026-11-17T21:20:51Z",
+   "lien": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/0001045810-26-000088-index.htm"
+  },
+  {
    "source": "amd",
    "ticker": "AMD",
    "titre": "AMD-Powered Lux Supercomputer Opens to Scientific Users at Oak Ridge, Becoming First AI Factory for DOE’s Genesis Mission",
@@ -921,11 +1026,32 @@
    "date": "2026-11-16T19:00:00Z"
   },
   {
+   "source": "sec8k",
+   "ticker": "AMD",
+   "titre": "AMD · 8-K/A : vente d'actions non enregistrée",
+   "date": "2026-11-16T14:12:55Z",
+   "lien": "https://www.sec.gov/Archives/edgar/data/2488/000119312526462340/0001193125-26-462340-index.htm"
+  },
+  {
    "source": "amd",
    "ticker": "AMD",
    "titre": "AMD Completes Acquisition of World Labs",
    "lien": "https://ir.amd.com/news-events/press-releases/detail/1306/amd-completes-acquisition-of-world-labs",
    "date": "2026-11-16T14:05:00Z"
+  },
+  {
+   "source": "sec8k",
+   "ticker": "META",
+   "titre": "META · 8-K : autre événement",
+   "date": "2026-11-12T21:27:49Z",
+   "lien": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526458525/0001193125-26-458525-index.htm"
+  },
+  {
+   "source": "sec8k",
+   "ticker": "NVDA",
+   "titre": "NVDA · 8-K : dirigeants ou administrateurs",
+   "date": "2026-11-12T13:52:41Z",
+   "lien": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/0001045810-26-000082-index.htm"
   },
   {
    "source": "ko",
@@ -949,6 +1075,13 @@
    "date": "2026-11-10T17:00:00Z"
   },
   {
+   "source": "sec8k",
+   "ticker": "AAPL",
+   "titre": "AAPL · 8-K : autre événement",
+   "date": "2026-11-09T21:30:40Z",
+   "lien": "https://www.sec.gov/Archives/edgar/data/320193/000114036126042798/0001140361-26-042798-index.htm"
+  },
+  {
    "source": "amd",
    "ticker": "AMD",
    "titre": "AMD EPYC Expands Its Leadership at the Foundation of AI",
@@ -956,14 +1089,56 @@
    "date": "2026-11-09T13:00:00Z"
   },
   {
+   "source": "sec8k",
+   "ticker": "META",
+   "titre": "META · 8-K : autre événement",
+   "date": "2026-11-05T21:58:46Z",
+   "lien": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526450074/0001193125-26-450074-index.htm"
+  },
+  {
+   "source": "sec8k",
+   "ticker": "GOOGL",
+   "titre": "GOOGL · 8-K : autre événement",
+   "date": "2026-11-05T21:10:44Z",
+   "lien": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526449835/0001193125-26-449835-index.htm"
+  },
+  {
+   "source": "sec8k",
+   "ticker": "MSFT",
+   "titre": "MSFT · 8-K : dirigeants ou administrateurs",
+   "date": "2026-11-05T11:01:52Z",
+   "lien": "https://www.sec.gov/Archives/edgar/data/789019/000119312526448357/0001193125-26-448357-index.htm"
+  },
+  {
+   "source": "sec8k",
+   "ticker": "MSFT",
+   "titre": "MSFT · 8-K : autre événement",
+   "date": "2026-11-04T21:01:27Z",
+   "lien": "https://www.sec.gov/Archives/edgar/data/789019/000119312526447173/0001193125-26-447173-index.htm"
+  },
+  {
+   "source": "sec8k",
+   "ticker": "AMD",
+   "titre": "AMD · 8-K : résultats publiés, information Regulation FD",
+   "date": "2026-11-03T21:16:27Z",
+   "lien": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/0000002488-26-000188-index.htm"
+  },
+  {
    "source": "amd",
    "ticker": "AMD",
    "titre": "AMD Reports Third Quarter 2026 Financial Results",
    "lien": "https://ir.amd.com/news-events/press-releases/detail/1303/amd-reports-third-quarter-2026-financial-results",
    "date": "2026-11-03T21:15:00Z"
+  },
+  {
+   "source": "sec8k",
+   "ticker": "AAPL",
+   "titre": "AAPL · 8-K : résultats publiés",
+   "date": "2026-11-02T21:30:23Z",
+   "lien": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000024/0000320193-26-000024-index.htm"
   }
  ],
- "updated": "2026-12-30T12:07:46Z",
- "last_attempt": "2026-12-30T12:07:46Z",
- "last_error": "Sans réponse : SEC EDGAR (dépôts 8-K)"
+ "updated": "2026-12-30T12:15:13Z",
+ "last_attempt": "2026-12-30T12:15:13Z",
+ "last_error": null
 }

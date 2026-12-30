@@ -1,5 +1,1310 @@
 {
- "updated": null,
- "last_attempt": "2026-12-30T12:07:02Z",
- "last_error": "SEC company_tickers.json: HTTP 403 on https://www.sec.gov/files/company_tickers.json (accès refusé par la SEC, secret SEC_CONTACT non configuré)"
+ "source": "SEC XBRL companyfacts (chiffres déposés 10-Q / 10-K)",
+ "unite": "dollars US (BPA en $ par action)",
+ "note": "T4 : CA et résultat net calculés = exercice - 9 mois (marqués « calculé »). BPA du T4 vide s'il n'est pas déposé. Prévisions d'analystes : non disponibles gratuitement, à saisir à la main.",
+ "societes": [
+  {
+   "ticker": "AAPL",
+   "cik": 320193,
+   "nom": "Apple Inc.",
+   "concepts": {
+    "ca": "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "resultat_net": "NetIncomeLoss",
+    "bpa": "EarningsPerShareDiluted"
+   },
+   "trimestres": [
+    {
+     "debut": "2026-06-28",
+     "fin": "2026-09-26",
+     "ca": 114477000000,
+     "ca_calcule": true,
+     "resultat_net": 30711000000,
+     "rn_calcule": true,
+     "bpa_dilue": null,
+     "depot": "0000320193-26-000026",
+     "form": "10-K",
+     "depose_le": "2026-11-03"
+    },
+    {
+     "debut": "2026-03-29",
+     "fin": "2026-06-27",
+     "ca": 109417000000,
+     "ca_calcule": false,
+     "resultat_net": 29789000000,
+     "rn_calcule": false,
+     "bpa_dilue": 2.02,
+     "depot": "0000320193-26-000020",
+     "form": "10-Q",
+     "depose_le": "2026-07-31"
+    },
+    {
+     "debut": "2025-12-28",
+     "fin": "2026-03-28",
+     "ca": 111184000000,
+     "ca_calcule": false,
+     "resultat_net": 29578000000,
+     "rn_calcule": false,
+     "bpa_dilue": 2.01,
+     "depot": "0000320193-26-000013",
+     "form": "10-Q",
+     "depose_le": "2026-05-01"
+    },
+    {
+     "debut": "2025-09-28",
+     "fin": "2025-12-27",
+     "ca": 143756000000,
+     "ca_calcule": false,
+     "resultat_net": 42097000000,
+     "rn_calcule": false,
+     "bpa_dilue": 2.84,
+     "depot": "0000320193-26-000006",
+     "form": "10-Q",
+     "depose_le": "2026-01-30"
+    },
+    {
+     "debut": "2025-06-29",
+     "fin": "2025-09-27",
+     "ca": 102466000000,
+     "ca_calcule": true,
+     "resultat_net": 27466000000,
+     "rn_calcule": true,
+     "bpa_dilue": null,
+     "depot": "0000320193-26-000026",
+     "form": "10-K",
+     "depose_le": "2026-11-03"
+    },
+    {
+     "debut": "2025-03-30",
+     "fin": "2025-06-28",
+     "ca": 94036000000,
+     "ca_calcule": false,
+     "resultat_net": 23434000000,
+     "rn_calcule": false,
+     "bpa_dilue": 1.57,
+     "depot": "0000320193-26-000020",
+     "form": "10-Q",
+     "depose_le": "2026-07-31"
+    },
+    {
+     "debut": "2024-12-29",
+     "fin": "2025-03-29",
+     "ca": 95359000000,
+     "ca_calcule": false,
+     "resultat_net": 24780000000,
+     "rn_calcule": false,
+     "bpa_dilue": 1.65,
+     "depot": "0000320193-26-000013",
+     "form": "10-Q",
+     "depose_le": "2026-05-01"
+    },
+    {
+     "debut": "2024-09-29",
+     "fin": "2024-12-28",
+     "ca": 124300000000,
+     "ca_calcule": false,
+     "resultat_net": 36330000000,
+     "rn_calcule": false,
+     "bpa_dilue": 2.4,
+     "depot": "0000320193-26-000006",
+     "form": "10-Q",
+     "depose_le": "2026-01-30"
+    }
+   ],
+   "exercices": [
+    {
+     "debut": "2025-09-28",
+     "fin": "2026-09-26",
+     "ca": 478834000000,
+     "resultat_net": 132175000000,
+     "bpa_dilue": 8.98,
+     "depot": "0000320193-26-000026",
+     "depose_le": "2026-11-03"
+    },
+    {
+     "debut": "2024-09-29",
+     "fin": "2025-09-27",
+     "ca": 416161000000,
+     "resultat_net": 112010000000,
+     "bpa_dilue": 7.46,
+     "depot": "0000320193-26-000026",
+     "depose_le": "2026-11-03"
+    }
+   ],
+   "previsions": null,
+   "lien": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=320193&type=10-Q&owner=include&count=10"
+  },
+  {
+   "ticker": "MSFT",
+   "cik": 789019,
+   "nom": "MICROSOFT CORP",
+   "concepts": {
+    "ca": "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "resultat_net": "NetIncomeLoss",
+    "bpa": "EarningsPerShareDiluted"
+   },
+   "trimestres": [
+    {
+     "debut": "2026-07-01",
+     "fin": "2026-09-30",
+     "ca": 92279000000,
+     "ca_calcule": false,
+     "resultat_net": 36629000000,
+     "rn_calcule": false,
+     "bpa_dilue": 4.92,
+     "depot": "0001193125-26-436133",
+     "form": "10-Q",
+     "depose_le": "2026-10-28"
+    },
+    {
+     "debut": "2026-04-01",
+     "fin": "2026-06-30",
+     "ca": 90007000000,
+     "ca_calcule": true,
+     "resultat_net": 35766000000,
+     "rn_calcule": true,
+     "bpa_dilue": null,
+     "depot": "0001193125-26-323660",
+     "form": "10-K",
+     "depose_le": "2026-07-29"
+    },
+    {
+     "debut": "2026-01-01",
+     "fin": "2026-03-31",
+     "ca": 82886000000,
+     "ca_calcule": false,
+     "resultat_net": 31778000000,
+     "rn_calcule": false,
+     "bpa_dilue": 4.27,
+     "depot": "0001193125-26-191507",
+     "form": "10-Q",
+     "depose_le": "2026-04-29"
+    },
+    {
+     "debut": "2025-10-01",
+     "fin": "2025-12-31",
+     "ca": 81273000000,
+     "ca_calcule": false,
+     "resultat_net": 38458000000,
+     "rn_calcule": false,
+     "bpa_dilue": 5.16,
+     "depot": "0001193125-26-027207",
+     "form": "10-Q",
+     "depose_le": "2026-01-28"
+    },
+    {
+     "debut": "2025-07-01",
+     "fin": "2025-09-30",
+     "ca": 77673000000,
+     "ca_calcule": false,
+     "resultat_net": 27747000000,
+     "rn_calcule": false,
+     "bpa_dilue": 3.72,
+     "depot": "0001193125-26-436133",
+     "form": "10-Q",
+     "depose_le": "2026-10-28"
+    },
+    {
+     "debut": "2025-04-01",
+     "fin": "2025-06-30",
+     "ca": 76441000000,
+     "ca_calcule": true,
+     "resultat_net": 27233000000,
+     "rn_calcule": true,
+     "bpa_dilue": null,
+     "depot": "0001193125-26-323660",
+     "form": "10-K",
+     "depose_le": "2026-07-29"
+    },
+    {
+     "debut": "2025-01-01",
+     "fin": "2025-03-31",
+     "ca": 70066000000,
+     "ca_calcule": false,
+     "resultat_net": 25824000000,
+     "rn_calcule": false,
+     "bpa_dilue": 3.46,
+     "depot": "0001193125-26-191507",
+     "form": "10-Q",
+     "depose_le": "2026-04-29"
+    },
+    {
+     "debut": "2024-10-01",
+     "fin": "2024-12-31",
+     "ca": 69632000000,
+     "ca_calcule": false,
+     "resultat_net": 24108000000,
+     "rn_calcule": false,
+     "bpa_dilue": 3.23,
+     "depot": "0001193125-26-027207",
+     "form": "10-Q",
+     "depose_le": "2026-01-28"
+    }
+   ],
+   "exercices": [
+    {
+     "debut": "2025-07-01",
+     "fin": "2026-06-30",
+     "ca": 331839000000,
+     "resultat_net": 133749000000,
+     "bpa_dilue": 17.95,
+     "depot": "0001193125-26-323660",
+     "depose_le": "2026-07-29"
+    },
+    {
+     "debut": "2024-07-01",
+     "fin": "2025-06-30",
+     "ca": 281724000000,
+     "resultat_net": 101832000000,
+     "bpa_dilue": 13.64,
+     "depot": "0001193125-26-323660",
+     "depose_le": "2026-07-29"
+    }
+   ],
+   "previsions": null,
+   "lien": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=789019&type=10-Q&owner=include&count=10"
+  },
+  {
+   "ticker": "NVDA",
+   "cik": 1045810,
+   "nom": "NVIDIA CORP",
+   "concepts": {
+    "ca": "Revenues",
+    "resultat_net": "NetIncomeLoss",
+    "bpa": "EarningsPerShareDiluted"
+   },
+   "trimestres": [
+    {
+     "debut": "2026-07-27",
+     "fin": "2026-10-25",
+     "ca": 115844000000,
+     "ca_calcule": false,
+     "resultat_net": 65287000000,
+     "rn_calcule": false,
+     "bpa_dilue": 2.7,
+     "depot": "0001045810-26-000101",
+     "form": "10-Q",
+     "depose_le": "2026-12-09"
+    },
+    {
+     "debut": "2026-04-27",
+     "fin": "2026-07-26",
+     "ca": 96221000000,
+     "ca_calcule": false,
+     "resultat_net": 59688000000,
+     "rn_calcule": false,
+     "bpa_dilue": 2.46,
+     "depot": "0001045810-26-000075",
+     "form": "10-Q",
+     "depose_le": "2026-08-26"
+    },
+    {
+     "debut": "2026-01-26",
+     "fin": "2026-04-26",
+     "ca": 81615000000,
+     "ca_calcule": false,
+     "resultat_net": 58321000000,
+     "rn_calcule": false,
+     "bpa_dilue": 2.39,
+     "depot": "0001045810-26-000052",
+     "form": "10-Q",
+     "depose_le": "2026-05-20"
+    },
+    {
+     "debut": "2025-10-27",
+     "fin": "2026-01-25",
+     "ca": 68127000000,
+     "ca_calcule": true,
+     "resultat_net": 42960000000,
+     "rn_calcule": true,
+     "bpa_dilue": null,
+     "depot": "0001045810-26-000021",
+     "form": "10-K",
+     "depose_le": "2026-02-25"
+    },
+    {
+     "debut": "2025-07-28",
+     "fin": "2025-10-26",
+     "ca": 57006000000,
+     "ca_calcule": false,
+     "resultat_net": 31910000000,
+     "rn_calcule": false,
+     "bpa_dilue": 1.3,
+     "depot": "0001045810-26-000101",
+     "form": "10-Q",
+     "depose_le": "2026-12-09"
+    },
+    {
+     "debut": "2025-04-28",
+     "fin": "2025-07-27",
+     "ca": 46743000000,
+     "ca_calcule": false,
+     "resultat_net": 26422000000,
+     "rn_calcule": false,
+     "bpa_dilue": 1.08,
+     "depot": "0001045810-26-000075",
+     "form": "10-Q",
+     "depose_le": "2026-08-26"
+    },
+    {
+     "debut": "2025-01-27",
+     "fin": "2025-04-27",
+     "ca": 44062000000,
+     "ca_calcule": false,
+     "resultat_net": 18775000000,
+     "rn_calcule": false,
+     "bpa_dilue": 0.76,
+     "depot": "0001045810-26-000052",
+     "form": "10-Q",
+     "depose_le": "2026-05-20"
+    },
+    {
+     "debut": "2024-10-28",
+     "fin": "2025-01-26",
+     "ca": 39331000000,
+     "ca_calcule": true,
+     "resultat_net": 22091000000,
+     "rn_calcule": true,
+     "bpa_dilue": null,
+     "depot": "0001045810-26-000021",
+     "form": "10-K",
+     "depose_le": "2026-02-25"
+    }
+   ],
+   "exercices": [
+    {
+     "debut": "2025-01-27",
+     "fin": "2026-01-25",
+     "ca": 215938000000,
+     "resultat_net": 120067000000,
+     "bpa_dilue": 4.9,
+     "depot": "0001045810-26-000021",
+     "depose_le": "2026-02-25"
+    },
+    {
+     "debut": "2024-01-29",
+     "fin": "2025-01-26",
+     "ca": 130497000000,
+     "resultat_net": 72880000000,
+     "bpa_dilue": 2.94,
+     "depot": "0001045810-26-000021",
+     "depose_le": "2026-02-25"
+    }
+   ],
+   "previsions": null,
+   "lien": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1045810&type=10-Q&owner=include&count=10"
+  },
+  {
+   "ticker": "AMZN",
+   "cik": 1018724,
+   "nom": "AMAZON COM INC",
+   "concepts": {
+    "ca": "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "resultat_net": "NetIncomeLoss",
+    "bpa": "EarningsPerShareDiluted"
+   },
+   "trimestres": [
+    {
+     "debut": "2026-07-01",
+     "fin": "2026-09-30",
+     "ca": 201944000000,
+     "ca_calcule": false,
+     "resultat_net": 20685000000,
+     "rn_calcule": false,
+     "bpa_dilue": 1.89,
+     "depot": "0001018724-26-000040",
+     "form": "10-Q",
+     "depose_le": "2026-10-30"
+    },
+    {
+     "debut": "2026-04-01",
+     "fin": "2026-06-30",
+     "ca": 200606000000,
+     "ca_calcule": false,
+     "resultat_net": 62647000000,
+     "rn_calcule": false,
+     "bpa_dilue": 5.75,
+     "depot": "0001018724-26-000026",
+     "form": "10-Q",
+     "depose_le": "2026-07-31"
+    },
+    {
+     "debut": "2026-01-01",
+     "fin": "2026-03-31",
+     "ca": 181519000000,
+     "ca_calcule": false,
+     "resultat_net": 30255000000,
+     "rn_calcule": false,
+     "bpa_dilue": 2.78,
+     "depot": "0001018724-26-000014",
+     "form": "10-Q",
+     "depose_le": "2026-04-30"
+    },
+    {
+     "debut": "2025-10-01",
+     "fin": "2025-12-31",
+     "ca": 213386000000,
+     "ca_calcule": true,
+     "resultat_net": 21192000000,
+     "rn_calcule": true,
+     "bpa_dilue": null,
+     "depot": "0001018724-26-000004",
+     "form": "10-K",
+     "depose_le": "2026-02-06"
+    },
+    {
+     "debut": "2025-07-01",
+     "fin": "2025-09-30",
+     "ca": 180169000000,
+     "ca_calcule": false,
+     "resultat_net": 21187000000,
+     "rn_calcule": false,
+     "bpa_dilue": 1.95,
+     "depot": "0001018724-26-000040",
+     "form": "10-Q",
+     "depose_le": "2026-10-30"
+    },
+    {
+     "debut": "2025-04-01",
+     "fin": "2025-06-30",
+     "ca": 167702000000,
+     "ca_calcule": false,
+     "resultat_net": 18164000000,
+     "rn_calcule": false,
+     "bpa_dilue": 1.68,
+     "depot": "0001018724-26-000026",
+     "form": "10-Q",
+     "depose_le": "2026-07-31"
+    },
+    {
+     "debut": "2025-01-01",
+     "fin": "2025-03-31",
+     "ca": 155667000000,
+     "ca_calcule": false,
+     "resultat_net": 17127000000,
+     "rn_calcule": false,
+     "bpa_dilue": 1.59,
+     "depot": "0001018724-26-000014",
+     "form": "10-Q",
+     "depose_le": "2026-04-30"
+    },
+    {
+     "debut": "2024-10-01",
+     "fin": "2024-12-31",
+     "ca": 187792000000,
+     "ca_calcule": true,
+     "resultat_net": 20004000000,
+     "rn_calcule": true,
+     "bpa_dilue": null,
+     "depot": "0001018724-26-000004",
+     "form": "10-K",
+     "depose_le": "2026-02-06"
+    }
+   ],
+   "exercices": [
+    {
+     "debut": "2025-01-01",
+     "fin": "2025-12-31",
+     "ca": 716924000000,
+     "resultat_net": 77670000000,
+     "bpa_dilue": 7.17,
+     "depot": "0001018724-26-000004",
+     "depose_le": "2026-02-06"
+    },
+    {
+     "debut": "2024-01-01",
+     "fin": "2024-12-31",
+     "ca": 637959000000,
+     "resultat_net": 59248000000,
+     "bpa_dilue": 5.53,
+     "depot": "0001018724-26-000004",
+     "depose_le": "2026-02-06"
+    }
+   ],
+   "previsions": null,
+   "lien": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1018724&type=10-Q&owner=include&count=10"
+  },
+  {
+   "ticker": "GOOGL",
+   "cik": 1652044,
+   "nom": "Alphabet Inc.",
+   "concepts": {
+    "ca": "Revenues",
+    "resultat_net": "NetIncomeLoss",
+    "bpa": "EarningsPerShareDiluted"
+   },
+   "trimestres": [
+    {
+     "debut": "2026-07-01",
+     "fin": "2026-09-30",
+     "ca": 127577000000,
+     "ca_calcule": false,
+     "resultat_net": 26468000000,
+     "rn_calcule": false,
+     "bpa_dilue": 2.12,
+     "depot": "0001652044-26-000084",
+     "form": "10-Q",
+     "depose_le": "2026-10-29"
+    },
+    {
+     "debut": "2026-04-01",
+     "fin": "2026-06-30",
+     "ca": 119796000000,
+     "ca_calcule": false,
+     "resultat_net": 112193000000,
+     "rn_calcule": false,
+     "bpa_dilue": 9.11,
+     "depot": "0001652044-26-000071",
+     "form": "10-Q",
+     "depose_le": "2026-07-23"
+    },
+    {
+     "debut": "2026-01-01",
+     "fin": "2026-03-31",
+     "ca": 109896000000,
+     "ca_calcule": false,
+     "resultat_net": 62578000000,
+     "rn_calcule": false,
+     "bpa_dilue": 5.11,
+     "depot": "0001652044-26-000048",
+     "form": "10-Q",
+     "depose_le": "2026-04-30"
+    },
+    {
+     "debut": "2025-10-01",
+     "fin": "2025-12-31",
+     "ca": 113829000000,
+     "ca_calcule": true,
+     "resultat_net": 34455000000,
+     "rn_calcule": true,
+     "bpa_dilue": null,
+     "depot": "0001652044-26-000018",
+     "form": "10-K",
+     "depose_le": "2026-02-05"
+    },
+    {
+     "debut": "2025-07-01",
+     "fin": "2025-09-30",
+     "ca": 102346000000,
+     "ca_calcule": false,
+     "resultat_net": 34979000000,
+     "rn_calcule": false,
+     "bpa_dilue": 2.87,
+     "depot": "0001652044-26-000084",
+     "form": "10-Q",
+     "depose_le": "2026-10-29"
+    },
+    {
+     "debut": "2025-04-01",
+     "fin": "2025-06-30",
+     "ca": 96428000000,
+     "ca_calcule": false,
+     "resultat_net": 28196000000,
+     "rn_calcule": false,
+     "bpa_dilue": 2.31,
+     "depot": "0001652044-26-000071",
+     "form": "10-Q",
+     "depose_le": "2026-07-23"
+    },
+    {
+     "debut": "2025-01-01",
+     "fin": "2025-03-31",
+     "ca": 90234000000,
+     "ca_calcule": false,
+     "resultat_net": 34540000000,
+     "rn_calcule": false,
+     "bpa_dilue": 2.81,
+     "depot": "0001652044-26-000048",
+     "form": "10-Q",
+     "depose_le": "2026-04-30"
+    },
+    {
+     "debut": "2024-10-01",
+     "fin": "2024-12-31",
+     "ca": 96469000000,
+     "ca_calcule": true,
+     "resultat_net": 26536000000,
+     "rn_calcule": true,
+     "bpa_dilue": null,
+     "depot": "0001652044-26-000018",
+     "form": "10-K",
+     "depose_le": "2026-02-05"
+    }
+   ],
+   "exercices": [
+    {
+     "debut": "2025-01-01",
+     "fin": "2025-12-31",
+     "ca": 402836000000,
+     "resultat_net": 132170000000,
+     "bpa_dilue": 10.81,
+     "depot": "0001652044-26-000018",
+     "depose_le": "2026-02-05"
+    },
+    {
+     "debut": "2024-01-01",
+     "fin": "2024-12-31",
+     "ca": 350018000000,
+     "resultat_net": 100118000000,
+     "bpa_dilue": 8.04,
+     "depot": "0001652044-26-000018",
+     "depose_le": "2026-02-05"
+    }
+   ],
+   "previsions": null,
+   "lien": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1652044&type=10-Q&owner=include&count=10"
+  },
+  {
+   "ticker": "META",
+   "cik": 1326801,
+   "nom": "Meta Platforms, Inc.",
+   "concepts": {
+    "ca": "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "resultat_net": "NetIncomeLoss",
+    "bpa": "EarningsPerShareDiluted"
+   },
+   "trimestres": [
+    {
+     "debut": "2026-07-01",
+     "fin": "2026-09-30",
+     "ca": 64601000000,
+     "ca_calcule": false,
+     "resultat_net": 9860000000,
+     "rn_calcule": false,
+     "bpa_dilue": 3.83,
+     "depot": "0001628280-26-066773",
+     "form": "10-Q",
+     "depose_le": "2026-10-22"
+    },
+    {
+     "debut": "2026-04-01",
+     "fin": "2026-06-30",
+     "ca": 60801000000,
+     "ca_calcule": false,
+     "resultat_net": 15848000000,
+     "rn_calcule": false,
+     "bpa_dilue": 6.18,
+     "depot": "0001628280-26-050705",
+     "form": "10-Q",
+     "depose_le": "2026-07-30"
+    },
+    {
+     "debut": "2026-01-01",
+     "fin": "2026-03-31",
+     "ca": 56311000000,
+     "ca_calcule": false,
+     "resultat_net": 26773000000,
+     "rn_calcule": false,
+     "bpa_dilue": 10.44,
+     "depot": "0001628280-26-028526",
+     "form": "10-Q",
+     "depose_le": "2026-04-30"
+    },
+    {
+     "debut": "2025-10-01",
+     "fin": "2025-12-31",
+     "ca": 59893000000,
+     "ca_calcule": true,
+     "resultat_net": 22768000000,
+     "rn_calcule": true,
+     "bpa_dilue": null,
+     "depot": "0001628280-26-003942",
+     "form": "10-K",
+     "depose_le": "2026-01-29"
+    },
+    {
+     "debut": "2025-07-01",
+     "fin": "2025-09-30",
+     "ca": 51242000000,
+     "ca_calcule": false,
+     "resultat_net": 2709000000,
+     "rn_calcule": false,
+     "bpa_dilue": 1.05,
+     "depot": "0001628280-26-066773",
+     "form": "10-Q",
+     "depose_le": "2026-10-22"
+    },
+    {
+     "debut": "2025-04-01",
+     "fin": "2025-06-30",
+     "ca": 47516000000,
+     "ca_calcule": false,
+     "resultat_net": 18337000000,
+     "rn_calcule": false,
+     "bpa_dilue": 7.14,
+     "depot": "0001628280-26-050705",
+     "form": "10-Q",
+     "depose_le": "2026-07-30"
+    },
+    {
+     "debut": "2025-01-01",
+     "fin": "2025-03-31",
+     "ca": 42314000000,
+     "ca_calcule": false,
+     "resultat_net": 16644000000,
+     "rn_calcule": false,
+     "bpa_dilue": 6.43,
+     "depot": "0001628280-26-028526",
+     "form": "10-Q",
+     "depose_le": "2026-04-30"
+    },
+    {
+     "debut": "2024-10-01",
+     "fin": "2024-12-31",
+     "ca": 48385000000,
+     "ca_calcule": true,
+     "resultat_net": 20838000000,
+     "rn_calcule": true,
+     "bpa_dilue": null,
+     "depot": "0001628280-26-003942",
+     "form": "10-K",
+     "depose_le": "2026-01-29"
+    }
+   ],
+   "exercices": [
+    {
+     "debut": "2025-01-01",
+     "fin": "2025-12-31",
+     "ca": 200966000000,
+     "resultat_net": 60458000000,
+     "bpa_dilue": 23.49,
+     "depot": "0001628280-26-003942",
+     "depose_le": "2026-01-29"
+    },
+    {
+     "debut": "2024-01-01",
+     "fin": "2024-12-31",
+     "ca": 164501000000,
+     "resultat_net": 62360000000,
+     "bpa_dilue": 23.86,
+     "depot": "0001628280-26-003942",
+     "depose_le": "2026-01-29"
+    }
+   ],
+   "previsions": null,
+   "lien": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1326801&type=10-Q&owner=include&count=10"
+  },
+  {
+   "ticker": "TSLA",
+   "cik": 1318605,
+   "nom": "Tesla, Inc.",
+   "concepts": {
+    "ca": "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "resultat_net": "NetIncomeLoss",
+    "bpa": "EarningsPerShareDiluted"
+   },
+   "trimestres": [
+    {
+     "debut": "2026-07-01",
+     "fin": "2026-09-30",
+     "ca": 28046000000,
+     "ca_calcule": false,
+     "resultat_net": 787000000,
+     "rn_calcule": false,
+     "bpa_dilue": 0.22,
+     "depot": "0001628280-26-066775",
+     "form": "10-Q",
+     "depose_le": "2026-10-22"
+    },
+    {
+     "debut": "2026-04-01",
+     "fin": "2026-06-30",
+     "ca": 28236000000,
+     "ca_calcule": false,
+     "resultat_net": 1114000000,
+     "rn_calcule": false,
+     "bpa_dilue": 0.32,
+     "depot": "0001628280-26-049270",
+     "form": "10-Q",
+     "depose_le": "2026-07-23"
+    },
+    {
+     "debut": "2026-01-01",
+     "fin": "2026-03-31",
+     "ca": 22387000000,
+     "ca_calcule": false,
+     "resultat_net": 477000000,
+     "rn_calcule": false,
+     "bpa_dilue": 0.13,
+     "depot": "0001628280-26-026673",
+     "form": "10-Q",
+     "depose_le": "2026-04-23"
+    },
+    {
+     "debut": "2025-10-01",
+     "fin": "2025-12-31",
+     "ca": 24901000000,
+     "ca_calcule": true,
+     "resultat_net": 840000000,
+     "rn_calcule": true,
+     "bpa_dilue": null,
+     "depot": "0001628280-26-003952",
+     "form": "10-K",
+     "depose_le": "2026-01-29"
+    },
+    {
+     "debut": "2025-07-01",
+     "fin": "2025-09-30",
+     "ca": 28095000000,
+     "ca_calcule": false,
+     "resultat_net": 1373000000,
+     "rn_calcule": false,
+     "bpa_dilue": 0.39,
+     "depot": "0001628280-26-066775",
+     "form": "10-Q",
+     "depose_le": "2026-10-22"
+    },
+    {
+     "debut": "2025-04-01",
+     "fin": "2025-06-30",
+     "ca": 22496000000,
+     "ca_calcule": false,
+     "resultat_net": 1172000000,
+     "rn_calcule": false,
+     "bpa_dilue": 0.33,
+     "depot": "0001628280-26-049270",
+     "form": "10-Q",
+     "depose_le": "2026-07-23"
+    },
+    {
+     "debut": "2025-01-01",
+     "fin": "2025-03-31",
+     "ca": 19335000000,
+     "ca_calcule": false,
+     "resultat_net": 409000000,
+     "rn_calcule": false,
+     "bpa_dilue": 0.12,
+     "depot": "0001628280-26-026673",
+     "form": "10-Q",
+     "depose_le": "2026-04-23"
+    },
+    {
+     "debut": "2024-10-01",
+     "fin": "2024-12-31",
+     "ca": 25707000000,
+     "ca_calcule": true,
+     "resultat_net": 2128000000,
+     "rn_calcule": true,
+     "bpa_dilue": null,
+     "depot": "0001628280-26-003952",
+     "form": "10-K",
+     "depose_le": "2026-01-29"
+    }
+   ],
+   "exercices": [
+    {
+     "debut": "2025-01-01",
+     "fin": "2025-12-31",
+     "ca": 94827000000,
+     "resultat_net": 3794000000,
+     "bpa_dilue": 1.08,
+     "depot": "0001628280-26-003952",
+     "depose_le": "2026-01-29"
+    },
+    {
+     "debut": "2024-01-01",
+     "fin": "2024-12-31",
+     "ca": 97690000000,
+     "resultat_net": 7091000000,
+     "bpa_dilue": 2.04,
+     "depot": "0001628280-26-003952",
+     "depose_le": "2026-01-29"
+    }
+   ],
+   "previsions": null,
+   "lien": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1318605&type=10-Q&owner=include&count=10"
+  },
+  {
+   "ticker": "AMD",
+   "cik": 2488,
+   "nom": "ADVANCED MICRO DEVICES INC",
+   "concepts": {
+    "ca": "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "resultat_net": "NetIncomeLoss",
+    "bpa": "EarningsPerShareDiluted"
+   },
+   "trimestres": [
+    {
+     "debut": "2026-06-28",
+     "fin": "2026-09-26",
+     "ca": 13377000000,
+     "ca_calcule": false,
+     "resultat_net": 2428000000,
+     "rn_calcule": false,
+     "bpa_dilue": 1.46,
+     "depot": "0000002488-26-000191",
+     "form": "10-Q",
+     "depose_le": "2026-11-04"
+    },
+    {
+     "debut": "2026-03-29",
+     "fin": "2026-06-27",
+     "ca": 11536000000,
+     "ca_calcule": false,
+     "resultat_net": 2297000000,
+     "rn_calcule": false,
+     "bpa_dilue": 1.38,
+     "depot": "0000002488-26-000123",
+     "form": "10-Q",
+     "depose_le": "2026-08-05"
+    },
+    {
+     "debut": "2025-12-28",
+     "fin": "2026-03-28",
+     "ca": 10253000000,
+     "ca_calcule": false,
+     "resultat_net": 1383000000,
+     "rn_calcule": false,
+     "bpa_dilue": 0.84,
+     "depot": "0000002488-26-000076",
+     "form": "10-Q",
+     "depose_le": "2026-05-06"
+    },
+    {
+     "debut": "2025-09-28",
+     "fin": "2025-12-27",
+     "ca": 10270000000,
+     "ca_calcule": true,
+     "resultat_net": 1511000000,
+     "rn_calcule": true,
+     "bpa_dilue": null,
+     "depot": "0000002488-26-000018",
+     "form": "10-K",
+     "depose_le": "2026-02-04"
+    },
+    {
+     "debut": "2025-06-29",
+     "fin": "2025-09-27",
+     "ca": 9246000000,
+     "ca_calcule": false,
+     "resultat_net": 1243000000,
+     "rn_calcule": false,
+     "bpa_dilue": 0.75,
+     "depot": "0000002488-26-000191",
+     "form": "10-Q",
+     "depose_le": "2026-11-04"
+    },
+    {
+     "debut": "2025-03-30",
+     "fin": "2025-06-28",
+     "ca": 7685000000,
+     "ca_calcule": false,
+     "resultat_net": 872000000,
+     "rn_calcule": false,
+     "bpa_dilue": 0.54,
+     "depot": "0000002488-26-000123",
+     "form": "10-Q",
+     "depose_le": "2026-08-05"
+    },
+    {
+     "debut": "2024-12-29",
+     "fin": "2025-03-29",
+     "ca": 7438000000,
+     "ca_calcule": false,
+     "resultat_net": 709000000,
+     "rn_calcule": false,
+     "bpa_dilue": 0.44,
+     "depot": "0000002488-26-000076",
+     "form": "10-Q",
+     "depose_le": "2026-05-06"
+    },
+    {
+     "debut": "2024-09-29",
+     "fin": "2024-12-28",
+     "ca": 7658000000,
+     "ca_calcule": true,
+     "resultat_net": 482000000,
+     "rn_calcule": true,
+     "bpa_dilue": null,
+     "depot": "0000002488-26-000018",
+     "form": "10-K",
+     "depose_le": "2026-02-04"
+    }
+   ],
+   "exercices": [
+    {
+     "debut": "2024-12-29",
+     "fin": "2025-12-27",
+     "ca": 34639000000,
+     "resultat_net": 4335000000,
+     "bpa_dilue": 2.65,
+     "depot": "0000002488-26-000018",
+     "depose_le": "2026-02-04"
+    },
+    {
+     "debut": "2023-12-31",
+     "fin": "2024-12-28",
+     "ca": 25785000000,
+     "resultat_net": 1641000000,
+     "bpa_dilue": 1,
+     "depot": "0000002488-26-000018",
+     "depose_le": "2026-02-04"
+    }
+   ],
+   "previsions": null,
+   "lien": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2488&type=10-Q&owner=include&count=10"
+  },
+  {
+   "ticker": "NFLX",
+   "cik": 1065280,
+   "nom": "NETFLIX INC",
+   "concepts": {
+    "ca": "Revenues",
+    "resultat_net": "NetIncomeLoss",
+    "bpa": "EarningsPerShareDiluted"
+   },
+   "trimestres": [
+    {
+     "debut": "2026-07-01",
+     "fin": "2026-09-30",
+     "ca": 12874176000,
+     "ca_calcule": false,
+     "resultat_net": 3663927000,
+     "rn_calcule": false,
+     "bpa_dilue": 0.87,
+     "depot": "0001065280-26-000291",
+     "form": "10-Q",
+     "depose_le": "2026-10-21"
+    },
+    {
+     "debut": "2026-04-01",
+     "fin": "2026-06-30",
+     "ca": 12559938000,
+     "ca_calcule": false,
+     "resultat_net": 3401414000,
+     "rn_calcule": false,
+     "bpa_dilue": 0.8,
+     "depot": "0001065280-26-000212",
+     "form": "10-Q",
+     "depose_le": "2026-07-17"
+    },
+    {
+     "debut": "2026-01-01",
+     "fin": "2026-03-31",
+     "ca": 12249757000,
+     "ca_calcule": false,
+     "resultat_net": 5282791000,
+     "rn_calcule": false,
+     "bpa_dilue": 1.23,
+     "depot": "0001065280-26-000138",
+     "form": "10-Q",
+     "depose_le": "2026-04-17"
+    },
+    {
+     "debut": "2025-10-01",
+     "fin": "2025-12-31",
+     "ca": 12050762000,
+     "ca_calcule": true,
+     "resultat_net": 2418521000,
+     "rn_calcule": true,
+     "bpa_dilue": null,
+     "depot": "0001065280-26-000034",
+     "form": "10-K",
+     "depose_le": "2026-01-23"
+    },
+    {
+     "debut": "2025-07-01",
+     "fin": "2025-09-30",
+     "ca": 11510307000,
+     "ca_calcule": false,
+     "resultat_net": 2546916000,
+     "rn_calcule": false,
+     "bpa_dilue": 0.59,
+     "depot": "0001065280-26-000291",
+     "form": "10-Q",
+     "depose_le": "2026-10-21"
+    },
+    {
+     "debut": "2025-04-01",
+     "fin": "2025-06-30",
+     "ca": 11079166000,
+     "ca_calcule": false,
+     "resultat_net": 3125413000,
+     "rn_calcule": false,
+     "bpa_dilue": 0.72,
+     "depot": "0001065280-26-000212",
+     "form": "10-Q",
+     "depose_le": "2026-07-17"
+    },
+    {
+     "debut": "2025-01-01",
+     "fin": "2025-03-31",
+     "ca": 10542801000,
+     "ca_calcule": false,
+     "resultat_net": 2890351000,
+     "rn_calcule": false,
+     "bpa_dilue": 0.66,
+     "depot": "0001065280-26-000138",
+     "form": "10-Q",
+     "depose_le": "2026-04-17"
+    },
+    {
+     "debut": "2024-10-01",
+     "fin": "2024-12-31",
+     "ca": 10246513000,
+     "ca_calcule": true,
+     "resultat_net": 1868607000,
+     "rn_calcule": true,
+     "bpa_dilue": null,
+     "depot": "0001065280-26-000034",
+     "form": "10-K",
+     "depose_le": "2026-01-23"
+    }
+   ],
+   "exercices": [
+    {
+     "debut": "2025-01-01",
+     "fin": "2025-12-31",
+     "ca": 45183036000,
+     "resultat_net": 10981201000,
+     "bpa_dilue": 2.53,
+     "depot": "0001065280-26-000034",
+     "depose_le": "2026-01-23"
+    },
+    {
+     "debut": "2024-01-01",
+     "fin": "2024-12-31",
+     "ca": 39000966000,
+     "resultat_net": 8711631000,
+     "bpa_dilue": 1.98,
+     "depot": "0001065280-26-000034",
+     "depose_le": "2026-01-23"
+    }
+   ],
+   "previsions": null,
+   "lien": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1065280&type=10-Q&owner=include&count=10"
+  },
+  {
+   "ticker": "KO",
+   "cik": 21344,
+   "nom": "COCA COLA CO",
+   "concepts": {
+    "ca": "Revenues",
+    "resultat_net": "NetIncomeLoss",
+    "bpa": "EarningsPerShareDiluted"
+   },
+   "trimestres": [
+    {
+     "debut": "2026-07-04",
+     "fin": "2026-10-02",
+     "ca": 13380000000,
+     "ca_calcule": false,
+     "resultat_net": 4009000000,
+     "rn_calcule": false,
+     "bpa_dilue": 0.93,
+     "depot": "0001628280-26-067844",
+     "form": "10-Q",
+     "depose_le": "2026-10-28"
+    },
+    {
+     "debut": "2026-04-04",
+     "fin": "2026-07-03",
+     "ca": 13380000000,
+     "ca_calcule": false,
+     "resultat_net": 4425000000,
+     "rn_calcule": false,
+     "bpa_dilue": 1.03,
+     "depot": "0001628280-26-050503",
+     "form": "10-Q",
+     "depose_le": "2026-07-29"
+    },
+    {
+     "debut": "2026-01-01",
+     "fin": "2026-04-03",
+     "ca": 12472000000,
+     "ca_calcule": false,
+     "resultat_net": 3924000000,
+     "rn_calcule": false,
+     "bpa_dilue": 0.91,
+     "depot": "0001628280-26-028802",
+     "form": "10-Q",
+     "depose_le": "2026-04-30"
+    },
+    {
+     "debut": "2025-09-27",
+     "fin": "2025-12-31",
+     "ca": 11822000000,
+     "ca_calcule": true,
+     "resultat_net": 2271000000,
+     "rn_calcule": true,
+     "bpa_dilue": null,
+     "depot": "0001628280-26-010047",
+     "form": "10-K",
+     "depose_le": "2026-02-20"
+    },
+    {
+     "debut": "2025-06-28",
+     "fin": "2025-09-26",
+     "ca": 12455000000,
+     "ca_calcule": false,
+     "resultat_net": 3696000000,
+     "rn_calcule": false,
+     "bpa_dilue": 0.86,
+     "depot": "0001628280-26-067844",
+     "form": "10-Q",
+     "depose_le": "2026-10-28"
+    },
+    {
+     "debut": "2025-03-29",
+     "fin": "2025-06-27",
+     "ca": 12535000000,
+     "ca_calcule": false,
+     "resultat_net": 3810000000,
+     "rn_calcule": false,
+     "bpa_dilue": 0.88,
+     "depot": "0001628280-26-050503",
+     "form": "10-Q",
+     "depose_le": "2026-07-29"
+    },
+    {
+     "debut": "2025-01-01",
+     "fin": "2025-03-28",
+     "ca": 11129000000,
+     "ca_calcule": false,
+     "resultat_net": 3330000000,
+     "rn_calcule": false,
+     "bpa_dilue": 0.77,
+     "depot": "0001628280-26-028802",
+     "form": "10-Q",
+     "depose_le": "2026-04-30"
+    },
+    {
+     "debut": "2024-09-28",
+     "fin": "2024-12-31",
+     "ca": 11544000000,
+     "ca_calcule": true,
+     "resultat_net": 2195000000,
+     "rn_calcule": true,
+     "bpa_dilue": null,
+     "depot": "0001628280-26-010047",
+     "form": "10-K",
+     "depose_le": "2026-02-20"
+    }
+   ],
+   "exercices": [
+    {
+     "debut": "2025-01-01",
+     "fin": "2025-12-31",
+     "ca": 47941000000,
+     "resultat_net": 13107000000,
+     "bpa_dilue": 3.04,
+     "depot": "0001628280-26-010047",
+     "depose_le": "2026-02-20"
+    },
+    {
+     "debut": "2024-01-01",
+     "fin": "2024-12-31",
+     "ca": 47061000000,
+     "resultat_net": 10631000000,
+     "bpa_dilue": 2.46,
+     "depot": "0001628280-26-010047",
+     "depose_le": "2026-02-20"
+    }
+   ],
+   "previsions": null,
+   "lien": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=21344&type=10-Q&owner=include&count=10"
+  }
+ ],
+ "updated": "2026-12-30T12:14:28Z",
+ "last_attempt": "2026-12-30T12:14:28Z",
+ "last_error": null
 }
