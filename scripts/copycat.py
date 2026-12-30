@@ -6,6 +6,7 @@ The 13F has no ticker: the ticker is matched on the issuer name against the SEC'
 company_tickers.json and left empty when the match is not exact or is ambiguous.
 """
 import re
+import statistics
 import sys
 import xml.etree.ElementTree as ET
 
@@ -63,6 +64,13 @@ def info_table(cik, accession):
     raise RuntimeError("information table not found in " + folder)
 
 
+def filed_in_thousands(rows):
+    """Some managers still file values in thousands of $ (rule before 2023). Then the median
+    value / share is far below 1 $ (e.g. 0.25 instead of 250). Needs 5 share lines to decide."""
+    p = [a["value"] / a["shares"] for a in rows if a["share_type"] == "SH" and not a["put_call"] and a["shares"] > 0 and a["value"] > 0]
+    return len(p) >= 5 and statistics.median(p) < 1
+
+
 def one(g, tick_idx):
     cik = int(g["cik"])
     name_sec, f = latest_13f(cik)
@@ -79,6 +87,10 @@ def one(g, tick_idx):
                                  "put_call": key[1] or None, "share_type": child(it, "sshPrnamtType"), "value": 0.0, "shares": 0.0})
         a["value"] += val
         a["shares"] += shares
+    fixed = not in_thousands and filed_in_thousands(agg.values())
+    if fixed:
+        for a in agg.values():
+            a["value"] *= 1000
     total = sum(a["value"] for a in agg.values())
     rows = sorted(agg.values(), key=lambda a: -a["value"])
     for a in rows:
@@ -93,7 +105,7 @@ def one(g, tick_idx):
         "nom": g["nom"], "cik": cik, "nom_sec": name_sec, "form": "13F-HR", "accession": acc,
         "depose_le": f["filed"], "periode": f["period"],
         "lien": f"https://www.sec.gov/Archives/edgar/data/{cik}/{acc.replace('-', '')}/{acc}-index.htm",
-        "valeur_totale": round(total), "nb_lignes": len(rows), "lignes": rows[:TOP],
+        "valeur_totale": round(total), "milliers_convertis": fixed, "nb_lignes": len(rows), "lignes": rows[:TOP],
     }
 
 
