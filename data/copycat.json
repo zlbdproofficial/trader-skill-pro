@@ -1264,9 +1264,9 @@
       "WFC-PL",
       "WFC-PC",
       "WFC-PD",
-      "WFC-PZ",
       "WFCNP",
-      "WFC-PA"
+      "WFC-PA",
+      "WFC-PZ"
      ]
     }
    ]
@@ -2296,8 +2296,11 @@
      "value": 219980000,
      "shares": 2000000.0,
      "pct": 4.794,
-     "ticker": "FLEX",
-     "ticker_candidates": []
+     "ticker": null,
+     "ticker_candidates": [
+      "FLEX",
+      "FLEXV"
+     ]
     },
     {
      "name": "CAPITAL ONE FINL CORP",
@@ -4816,7 +4819,7 @@
    ]
   }
  ],
- "updated": "2026-12-30T14:37:58Z",
- "last_attempt": "2026-12-30T14:37:58Z",
+ "updated": "2026-12-31T14:49:17Z",
+ "last_attempt": "2026-12-31T14:49:17Z",
  "last_error": null
 }

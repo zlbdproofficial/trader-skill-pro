@@ -8,8 +8,8 @@
    "type": "eco",
    "ticker": null,
    "url": "https://www.federalreserve.gov/feeds/press_all.xml",
-   "updated": "2026-12-30T14:38:42Z",
-   "last_attempt": "2026-12-30T14:38:42Z",
+   "updated": "2026-12-31T14:49:58Z",
+   "last_attempt": "2026-12-31T14:49:58Z",
    "erreur": null,
    "nb": 15
   },
@@ -19,8 +19,8 @@
    "type": "eco",
    "ticker": null,
    "url": "https://www.ecb.europa.eu/rss/press.html",
-   "updated": "2026-12-30T14:38:42Z",
-   "last_attempt": "2026-12-30T14:38:42Z",
+   "updated": "2026-12-31T14:49:58Z",
+   "last_attempt": "2026-12-31T14:49:58Z",
    "erreur": null,
    "nb": 15
   },
@@ -30,8 +30,8 @@
    "type": "eco",
    "ticker": null,
    "url": "https://apps.bea.gov/rss/rss.xml",
-   "updated": "2026-12-30T14:38:43Z",
-   "last_attempt": "2026-12-30T14:38:43Z",
+   "updated": "2026-12-31T14:49:59Z",
+   "last_attempt": "2026-12-31T14:49:59Z",
    "erreur": null,
    "nb": 9
   },
@@ -41,8 +41,8 @@
    "type": "eco",
    "ticker": null,
    "url": "https://www.eia.gov/rss/press_rss.xml",
-   "updated": "2026-12-30T14:38:43Z",
-   "last_attempt": "2026-12-30T14:38:43Z",
+   "updated": "2026-12-31T14:49:59Z",
+   "last_attempt": "2026-12-31T14:49:59Z",
    "erreur": null,
    "nb": 2
   },
@@ -52,8 +52,8 @@
    "type": "societe",
    "ticker": "AAPL",
    "url": "https://www.apple.com/newsroom/rss-feed.rss",
-   "updated": "2026-12-30T14:38:44Z",
-   "last_attempt": "2026-12-30T14:38:44Z",
+   "updated": "2026-12-31T14:50:00Z",
+   "last_attempt": "2026-12-31T14:50:00Z",
    "erreur": null,
    "nb": 15
   },
@@ -63,8 +63,8 @@
    "type": "societe",
    "ticker": "NVDA",
    "url": "https://nvidianews.nvidia.com/releases.xml",
-   "updated": "2026-12-30T14:38:44Z",
-   "last_attempt": "2026-12-30T14:38:44Z",
+   "updated": "2026-12-31T14:50:00Z",
+   "last_attempt": "2026-12-31T14:50:00Z",
    "erreur": null,
    "nb": 15
   },
@@ -74,8 +74,8 @@
    "type": "societe",
    "ticker": "MSFT",
    "url": "https://news.microsoft.com/source/feed/",
-   "updated": "2026-12-30T14:38:45Z",
-   "last_attempt": "2026-12-30T14:38:45Z",
+   "updated": "2026-12-31T14:50:01Z",
+   "last_attempt": "2026-12-31T14:50:01Z",
    "erreur": null,
    "nb": 10
   },
@@ -85,8 +85,8 @@
    "type": "societe",
    "ticker": "GOOGL",
    "url": "https://blog.google/rss/",
-   "updated": "2026-12-30T14:38:45Z",
-   "last_attempt": "2026-12-30T14:38:45Z",
+   "updated": "2026-12-31T14:50:01Z",
+   "last_attempt": "2026-12-31T14:50:01Z",
    "erreur": null,
    "nb": 15
   },
@@ -96,8 +96,8 @@
    "type": "societe",
    "ticker": "META",
    "url": "https://about.fb.com/news/feed/",
-   "updated": "2026-12-30T14:38:46Z",
-   "last_attempt": "2026-12-30T14:38:46Z",
+   "updated": "2026-12-31T14:50:02Z",
+   "last_attempt": "2026-12-31T14:50:02Z",
    "erreur": null,
    "nb": 10
   },
@@ -107,8 +107,8 @@
    "type": "societe",
    "ticker": "AMD",
    "url": "https://ir.amd.com/news-events/press-releases/rss",
-   "updated": "2026-12-30T14:38:46Z",
-   "last_attempt": "2026-12-30T14:38:46Z",
+   "updated": "2026-12-31T14:50:02Z",
+   "last_attempt": "2026-12-31T14:50:02Z",
    "erreur": null,
    "nb": 7
   },
@@ -118,8 +118,8 @@
    "type": "societe",
    "ticker": "KO",
    "url": "https://investors.coca-colacompany.com/news-events/press-releases/rss",
-   "updated": "2026-12-30T14:38:47Z",
-   "last_attempt": "2026-12-30T14:38:47Z",
+   "updated": "2026-12-31T14:50:02Z",
+   "last_attempt": "2026-12-31T14:50:02Z",
    "erreur": null,
    "nb": 5
   },
@@ -129,13 +129,20 @@
    "type": "societe",
    "ticker": null,
    "url": "https://www.sec.gov/edgar/search/",
-   "updated": "2026-12-30T14:38:47Z",
-   "last_attempt": "2026-12-30T14:38:47Z",
+   "updated": "2026-12-31T14:50:03Z",
+   "last_attempt": "2026-12-31T14:50:03Z",
    "erreur": null,
    "nb": 25
   }
  ],
  "articles": [
+  {
+   "source": "fed",
+   "ticker": null,
+   "titre": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+   "lien": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+   "date": "2026-12-30T19:00:00Z"
+  },
   {
    "source": "msft",
    "ticker": "MSFT",
@@ -916,15 +923,15 @@
   {
    "source": "fed",
    "ticker": null,
-   "titre": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-   "lien": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+   "titre": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+   "lien": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
    "date": "2026-11-25T20:00:00Z"
   },
   {
    "source": "fed",
    "ticker": null,
-   "titre": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-   "lien": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+   "titre": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+   "lien": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
    "date": "2026-11-25T20:00:00Z"
   },
   {
@@ -982,13 +989,6 @@
    "titre": "AMD · 8-K : statuts modifiés",
    "date": "2026-11-20T21:19:32Z",
    "lien": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000218/0000002488-26-000218-index.htm"
-  },
-  {
-   "source": "fed",
-   "ticker": null,
-   "titre": "Federal Reserve announces College Fed Challenge winners",
-   "lien": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
-   "date": "2026-11-20T21:15:00Z"
   },
   {
    "source": "bea",
@@ -1138,7 +1138,7 @@
    "lien": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000024/0000320193-26-000024-index.htm"
   }
  ],
- "updated": "2026-12-30T14:38:49Z",
- "last_attempt": "2026-12-30T14:38:49Z",
+ "updated": "2026-12-31T14:50:04Z",
+ "last_attempt": "2026-12-31T14:50:04Z",
  "last_error": null
 }

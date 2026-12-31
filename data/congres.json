@@ -1,7 +1,7 @@
 {
  "source": "Clerk de la Chambre des représentants (disclosures-clerk.house.gov), déclarations PTR",
  "note": "Déclarations des 45 derniers jours. Une transaction n'est publiée que si toute la ligne a été lue (titre avec symbole, sens, dates, tranche). Les autres lignes (obligations, fonds, PDF scannés) : ouvrir le PDF officiel. Sénat non inclus.",
- "depuis": "2026-11-15",
+ "depuis": "2026-11-16",
  "stats": {
   "declarations": 66,
   "pdf_texte": 51,
@@ -49081,7 +49081,7 @@
    "pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035811.pdf"
   }
  ],
- "updated": "2026-12-30T14:38:42Z",
- "last_attempt": "2026-12-30T14:38:42Z",
+ "updated": "2026-12-31T14:49:58Z",
+ "last_attempt": "2026-12-31T14:49:58Z",
  "last_error": null
 }
