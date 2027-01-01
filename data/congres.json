@@ -49082,6 +49082,6 @@
   }
  ],
  "updated": "2026-12-31T14:49:58Z",
- "last_attempt": "2026-12-31T14:49:58Z",
- "last_error": null
+ "last_attempt": "2027-01-01T15:15:36Z",
+ "last_error": "Clerk index: HTTP 404 on https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2027FD.zip"
 }

@@ -245,7 +245,6 @@
      "ticker": null,
      "ticker_candidates": [
       "LLYVA",
-      "LLYVB",
       "LLYVK"
      ]
     },
@@ -297,7 +296,6 @@
      "ticker": null,
      "ticker_candidates": [
       "LLYVA",
-      "LLYVB",
       "LLYVK"
      ]
     },
@@ -501,20 +499,8 @@
      "pct": 6.077,
      "ticker": null,
      "ticker_candidates": [
-      "BAMGF",
-      "BAMKF",
-      "BKAMF",
-      "BKFAF",
       "BNH",
-      "BRPSF",
-      "BRFCF",
-      "BRFAF",
-      "BRCFF",
-      "BKFDF",
-      "BKFOF",
-      "BNJ",
-      "BROXF",
-      "BXDIF"
+      "BNJ"
      ]
     },
     {
@@ -745,11 +731,8 @@
      "value": 242638682,
      "shares": 2103682.0,
      "pct": 1.056,
-     "ticker": null,
-     "ticker_candidates": [
-      "NEM",
-      "NEMCL"
-     ]
+     "ticker": "NEM",
+     "ticker_candidates": []
     },
     {
      "name": "AMAZON COM INC",
@@ -1161,7 +1144,7 @@
      "value": 92940826,
      "shares": 1183658.0,
      "pct": 0.404,
-     "ticker": "VALWF",
+     "ticker": null,
      "ticker_candidates": []
     },
     {
@@ -1264,7 +1247,6 @@
       "WFC-PL",
       "WFC-PC",
       "WFC-PD",
-      "WFCNP",
       "WFC-PA",
       "WFC-PZ"
      ]
@@ -1435,11 +1417,8 @@
      "value": 515295457,
      "shares": 21399313.0,
      "pct": 0.702,
-     "ticker": null,
-     "ticker_candidates": [
-      "KGC",
-      "KGCRF"
-     ]
+     "ticker": "KGC",
+     "ticker_candidates": []
     },
     {
      "name": "SEAGATE TECHNOLOGY HLDNGS PL",
@@ -1828,7 +1807,6 @@
      "ticker": null,
      "ticker_candidates": [
       "GS",
-      "GSCE",
       "GS-PA",
       "GS-PC",
       "GS-PD"
@@ -2101,11 +2079,8 @@
      "value": 117731000,
      "shares": 3769818.0,
      "pct": 2.333,
-     "ticker": null,
-     "ticker_candidates": [
-      "GDS",
-      "GDHLF"
-     ]
+     "ticker": "GDS",
+     "ticker_candidates": []
     },
     {
      "name": "SITEONE LANDSCAPE SUPPLY INC",
@@ -2269,11 +2244,8 @@
      "value": 233825400,
      "shares": 3180000.0,
      "pct": 5.095,
-     "ticker": null,
-     "ticker_candidates": [
-      "XYZ",
-      "BSQKZ"
-     ]
+     "ticker": "XYZ",
+     "ticker_candidates": []
     },
     {
      "name": "MICROSOFT CORP",
@@ -3215,11 +3187,8 @@
      "value": 14313419,
      "shares": 482746.0,
      "pct": 0.403,
-     "ticker": null,
-     "ticker_candidates": [
-      "LKFT",
-      "GLPGF"
-     ]
+     "ticker": "LKFT",
+     "ticker_candidates": []
     },
     {
      "name": "COYA THERAPEUTICS INC",
@@ -3565,11 +3534,8 @@
      "value": 268938475,
      "shares": 3657534.0,
      "pct": 1.333,
-     "ticker": null,
-     "ticker_candidates": [
-      "XYZ",
-      "BSQKZ"
-     ]
+     "ticker": "XYZ",
+     "ticker_candidates": []
     },
     {
      "name": "FERRARI N V",
@@ -3763,11 +3729,8 @@
      "value": 5359900,
      "shares": 201500.0,
      "pct": 0.027,
-     "ticker": null,
-     "ticker_candidates": [
-      "JD",
-      "JDCMF"
-     ]
+     "ticker": "JD",
+     "ticker_candidates": []
     },
     {
      "name": "DOORDASH INC",
@@ -3802,11 +3765,8 @@
      "value": 2029277,
      "shares": 310287.0,
      "pct": 0.01,
-     "ticker": null,
-     "ticker_candidates": [
-      "PONY",
-      "PYAIF"
-     ]
+     "ticker": "PONY",
+     "ticker_candidates": []
     },
     {
      "name": "ACCELERANT HOLDINGS",
@@ -4039,11 +3999,8 @@
      "value": 86197000,
      "shares": 1615380.0,
      "pct": 1.928,
-     "ticker": null,
-     "ticker_candidates": [
-      "STM",
-      "STMEF"
-     ]
+     "ticker": "STM",
+     "ticker_candidates": []
     },
     {
      "name": "Newamsterdam Pharma Company",
@@ -4102,11 +4059,8 @@
      "value": 43875000,
      "shares": 380400.0,
      "pct": 0.981,
-     "ticker": null,
-     "ticker_candidates": [
-      "NEM",
-      "NEMCL"
-     ]
+     "ticker": "NEM",
+     "ticker_candidates": []
     },
     {
      "name": "Barrick Mng Corp",
@@ -4129,11 +4083,8 @@
      "value": 42345000,
      "shares": 231050.0,
      "pct": 0.947,
-     "ticker": null,
-     "ticker_candidates": [
-      "AEM",
-      "AEMRF"
-     ]
+     "ticker": "AEM",
+     "ticker_candidates": []
     },
     {
      "name": "Bitdeer Technologies Group",
@@ -4650,12 +4601,8 @@
      "value": 198949000,
      "shares": 1850000.0,
      "pct": 2.632,
-     "ticker": null,
-     "ticker_candidates": [
-      "BABA",
-      "BABAF",
-      "BBAAY"
-     ]
+     "ticker": "BABA",
+     "ticker_candidates": []
     },
     {
      "name": "ORACLE CORP",
@@ -4747,11 +4694,8 @@
      "value": 95557000,
      "shares": 1100000.0,
      "pct": 1.264,
-     "ticker": null,
-     "ticker_candidates": [
-      "BIDU",
-      "BAIDF"
-     ]
+     "ticker": "BIDU",
+     "ticker_candidates": []
     },
     {
      "name": "MODINE MFG CO",
@@ -4819,7 +4763,7 @@
    ]
   }
  ],
- "updated": "2026-12-31T14:49:17Z",
- "last_attempt": "2026-12-31T14:49:17Z",
+ "updated": "2027-01-01T15:15:34Z",
+ "last_attempt": "2027-01-01T15:15:34Z",
  "last_error": null
 }
